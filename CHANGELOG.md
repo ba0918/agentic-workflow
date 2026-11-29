@@ -19,6 +19,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   Reasoning, memory, an unchecked report and an interpretation of the person's words are
   inference and do not earn a recommendation: the skill verifies first (reads, prototypes,
   measures, looks up current information), and the cost of verifying is not a reason to skip it.
+  What verifying settles is not asked, unless a clue says the person cares about the point: that
+  is still asked, with what was verified as the recommendation's basis.
   What still cannot be settled is asked with concrete options and no recommendation, with the
   reason and what would settle it. A term-confirmation question shows the reading as one option,
   not as the recommendation, and the usage-example question is asked the same way, with no

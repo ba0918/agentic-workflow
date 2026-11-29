@@ -47,7 +47,8 @@ stated intent or condition used as stated — and say which. Your reasoning, mem
 report or handoff note, your interpretation of the person's words, and a conclusion drawn from
 related facts are inference; never recommend on inference alone. Verify first: read, build a
 throwaway prototype, measure, look up current information. When that settles the matter, do not
-ask; put the finding in the background of the questions it bears on. The cost of verifying is
+ask; put the finding in the background of the questions it bears on — unless a clue says the
+person cares about the point: then ask it, with the finding as the recommendation's basis. The cost of verifying is
 never a reason to skip it. Ask with no recommendation only what the person's answer alone settles
 (preference, how they use it, what their words mean) or what this session's means cannot verify —
 then name the missing means. Counter-examples: a recommendation with no basis stated; one resting
