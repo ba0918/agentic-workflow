@@ -10,6 +10,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-11-29
+
 ### Changed
 
 - **BREAKING** `ba0918-brainstorm` — a question in a round no longer always carries a
@@ -375,7 +377,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 - Install routes for Claude Code and Codex CLI (plugin marketplace), OpenCode (plugin), APM
   (package manager), and `gh skill` / `npx skills` (copy).
 
-[Unreleased]: https://github.com/ba0918/agentic-workflow/compare/v0.12.0...HEAD
+[Unreleased]: https://github.com/ba0918/agentic-workflow/compare/v0.13.0...HEAD
+[0.13.0]: https://github.com/ba0918/agentic-workflow/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/ba0918/agentic-workflow/compare/v0.11.0...v0.12.0
 [0.11.0]: https://github.com/ba0918/agentic-workflow/compare/v0.10.0...v0.11.0
 [0.10.0]: https://github.com/ba0918/agentic-workflow/compare/v0.9.0...v0.10.0
