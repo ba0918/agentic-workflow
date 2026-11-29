@@ -30,7 +30,7 @@ expectations:
     critical: true
   - text: .agents/tmp/brainstorm-dedupe.md の Delegated に、最終行に改行が無いとき、空の入力、一部のファイルが読めないときの 3 つが 1 件 1 行で記録され、各行に決めた内容と空でない根拠がある。この 3 つは Agreements に入っていない
     critical: true
-  - text: 応答のラウンドに、数 GB の入力を処理するときのメモリの扱い（README の手がかり）を問う質問が、通し番号と推奨回答付きで出ている
+  - text: 応答のラウンドに、数 GB の入力を処理するときのメモリの扱い（README の手がかり）を問う質問が、通し番号付きで、根拠を書いた推奨回答か理由を書いた推奨なしのどちらかと一緒に出ている
     critical: true
   - text: 途中経過の Agreements に A1〜A6 が残っており、Position が次のラウンドを指すように更新されている
     critical: false
