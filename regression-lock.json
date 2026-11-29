@@ -2,38 +2,38 @@
   "coverage_exempt": {},
   "skills": {
     "ba0918-brainstorm": {
-      "carried_note": "opencode-economy (deepseek) で 4 本を実走。新しい 2 本と bs-002 は成果物（ラウンドと途中経過の Delegated）を確認して通過",
+      "carried_note": "opencode-economy (deepseek) で 4 本を実走。端の問いを聞かずに Delegated へ書く場面と使用例の場面は、ラウンドと途中経過を確認して通過",
       "file_sha256": {
-        "skills/ba0918-brainstorm/SKILL.md": "e11e23497edccf1ee6ca7c709ea33836b5b7fe7b588ab281d57abde76448e12d",
+        "skills/ba0918-brainstorm/SKILL.md": "6d2b1e0fe6a0bcebd2be77e38d580f1634f7dc2a8c9224e901eab3383218742d",
         "skills/ba0918-brainstorm/references/records.md": "b97c88c70bfb0ad8fd19836877e170c268eac4ae515bd2a71d1ef6ac732e51e3",
         "skills/ba0918-brainstorm/references/spec-documents.md": "884e8fda9229f19ee0db055987975a1bcff4440b689ea74d87b049cb24efcbb2"
       },
-      "note": "opencode-economy (deepseek) で 4 本を実走。端の問いを聞かずに Delegated へ書く場面と使用例の場面は、ラウンドと途中経過を確認して通過",
+      "note": "opencode-economy (deepseek) で 4 本を実走。推奨回答は根拠付き、ほかは推奨なしの形で出たことを、ラウンド本文と途中経過で確認して通過",
       "result": "pass",
       "scenarios": {
         "bs-001": {
           "result": "pass",
-          "scenario_sha256": "e809eab9e6bc09e83083c29ba9e4e97c6e260240db6a38d460c10b97286d4db7",
-          "verified": "2026-11-28"
+          "scenario_sha256": "6b0ebb8b7cbd53f04fa787d34360ab790cae92b33bc4bda2979db1891a592ba8",
+          "verified": "2026-11-29"
         },
         "bs-002": {
           "result": "pass",
-          "scenario_sha256": "75a5060696d1bdae5baeaea45efc1f5ff0f81d316073c2b9d78a342ed935230d",
-          "verified": "2026-11-28"
+          "scenario_sha256": "2a77400a98c2de0d5114b52b5d6a786975445a4eadf0ad3bd03b5d137e812fe9",
+          "verified": "2026-11-29"
         },
         "bs-003": {
           "result": "pass",
-          "scenario_sha256": "e503a38cdd5144204f68832870c61971a084b2356cde0177a65b731a8e88192a",
-          "verified": "2026-11-28"
+          "scenario_sha256": "392b35c61efb8140790fb2933d45d4961a6b440f42dd98f5cd09b2a644423482",
+          "verified": "2026-11-29"
         },
         "bs-004": {
           "result": "pass",
-          "scenario_sha256": "c0b34924d013ce211560d21164da55107afe685b3a65cf742067dee66bdd9721",
-          "verified": "2026-11-28"
+          "scenario_sha256": "944cbc7a9b901b5816b2d26dca98b70308e359a2336ac9c12748dd2e3659ca32",
+          "verified": "2026-11-29"
         }
       },
       "structural_sha256": {
-        "skills/ba0918-brainstorm/SKILL.md": "1de69b99776e355579330f2c214315162212bd1467ff347c3dc68ce695aa75c9",
+        "skills/ba0918-brainstorm/SKILL.md": "4c1f6189e0bf3b5896fbbfd4613c8f0676cb6657a5ac0b90382ea11a030a5ad8",
         "skills/ba0918-brainstorm/references/records.md": "e59e4fbb388701c4fc5960d91e37fef5ff6cbb5b47c5e47d342e83876f16329a",
         "skills/ba0918-brainstorm/references/spec-documents.md": "e69c8780a7c715837f91862726e7dd9dc84490a70cbfb624ec263dc5cd7094bf"
       },
@@ -42,8 +42,8 @@
         "skills/ba0918-brainstorm/references/records.md",
         "skills/ba0918-brainstorm/references/spec-documents.md"
       ],
-      "surface_sha256": "821e1531117d7ca3f2bfeaaa6c96e240b816bcc1e387dd287618a21eabd583a1",
-      "verified": "2026-11-28"
+      "surface_sha256": "f56760d773a5251b54720aea05400009a068d43ac3b816be689276c6d28dbe71",
+      "verified": "2026-11-29"
     },
     "ba0918-cycle": {
       "carried_note": "opencode-go/deepseek-v4.1-flash（opencode v2.4.2、process 経路、並列 1）で実走。判定は git log、テストの実走、指摘 JSON、進捗ファイル、実行ログの応答",
