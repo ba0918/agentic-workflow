@@ -24,7 +24,7 @@ There is no runtime, no state store and no script.
 
 | Skill | Role |
 |---|---|
-| `ba0918-brainstorm` | Asks the person numbered rounds of questions, each with a recommended answer, until both sides understand the request the same way. Then writes the specification, and once the person approves it, starts cycle without waiting. Say "specification only" to stop at the specification |
+| `ba0918-brainstorm` | Asks the person numbered rounds of questions, each with a recommended answer where one is grounded in what was read, run or stated, until both sides understand the request the same way. Then writes the specification, and once the person approves it, starts cycle without waiting. Say "specification only" to stop at the specification |
 | `ba0918-plan` | Turns an approved specification into one Markdown plan when cycle finds the work too large for one implementer or knows a person will take over midway. A person can also call it directly. The plan links to sections of the specification instead of copying them, gives each step its completion evidence and stop conditions, and is committed on the work branch without approval |
 | `ba0918-cycle` | A small orchestrator. Takes an approved specification, its approval commit and a branch, hands implementation, review and fixing to agents with separate contexts, and repeats until the success conditions are confirmed and the findings converge. The report ends with what to look at first |
 | `ba0918-implement` | Builds the requirements of the specification, following a plan when there is one. Writes tests first for code and makes one commit per concern. When nothing approved settles a decision, it picks a provisional answer and reports where its evidence is and what would overturn it |

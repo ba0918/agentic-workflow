@@ -24,8 +24,9 @@ changed. One session may change several specifications. Progress lives in
 
 Every decision has prerequisites (decisions made before it) and, once made, branches into
 smaller decisions. Work the tree in rounds: collect the questions whose prerequisites are all
-settled; number them; give each concrete options and, where grounded, one recommended answer (the
-person should not have to answer from a blank page outside their expertise); present the round;
+settled; number them; give each a recommended answer where one is grounded, and concrete options
+with no recommendation where none is (the person should not have to answer from a blank page
+outside their expertise); present the round;
 recompute the tree from the answers; repeat.
 
 ```
@@ -89,7 +90,7 @@ where a clue says the person cares; deciding without asking and not recording it
 ### Terms and scenarios
 
 When a word can be read two ways and its reading is one of the three kinds, ask "does *X* mean
-this?" in the normal round, your reading shown as one option and not recommended (the person's
+this?" in the normal round with no recommendation, your reading shown as one option (the person's
 answer settles it); otherwise decide the
 reading and record it as delegated. Settled definitions go into the glossary (the
 repository's `CONTEXT.md`): what the term *is*, and the words not to use for it. Only words
@@ -118,7 +119,7 @@ that are one of the three kinds are asked in ordinary rounds. When any of it was
 asking, the last round before approval shows one **usage example** of ordinary use and asks
 whether it is right: for a command, the command itself, the first lines of output, the exit code,
 and the files written; for anything else, the call and what comes back. The example is what was
-decided, so it carries no recommended answer. Edge behavior the example
+decided, so ask it with no recommendation: the person's answer settles it. Edge behavior the example
 does not show (which exit code wins when errors combine, which inputs are errors) is not asked
 and stays delegated. What the person accepts or corrects becomes an agreement; what they leave to
 you stays delegated. Note in the progress file's position that the example was shown. When more

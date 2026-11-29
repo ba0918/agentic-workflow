@@ -21,7 +21,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   measures, looks up current information), and the cost of verifying is not a reason to skip it.
   What still cannot be settled is asked with concrete options and no recommendation, with the
   reason and what would settle it. A term-confirmation question shows the reading as one option,
-  not as the recommendation, and the usage-example question carries no recommended answer.
+  not as the recommendation, and the usage-example question is asked the same way, with no
+  recommendation.
 
 ## [0.12.0] - 2026-11-28
 
