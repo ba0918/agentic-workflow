@@ -24,15 +24,35 @@ changed. One session may change several specifications. Progress lives in
 
 Every decision has prerequisites (decisions made before it) and, once made, branches into
 smaller decisions. Work the tree in rounds: collect the questions whose prerequisites are all
-settled; number them; attach a recommended answer to each (the person should not have to answer
-from a blank page outside their expertise); present the round; recompute the tree from the
-answers; repeat.
+settled; number them; give each a recommended answer where one is grounded, and concrete options
+with no recommendation where none is (the person should not have to answer from a blank page
+outside their expertise); present the round;
+recompute the tree from the answers; repeat.
 
 ```
 Q1: <question>
 
 A. <recommended answer>
+Basis: <what you read, ran, measured or looked up in this session, or the person's stated condition>
+
+Q2: <question>
+
+No recommendation: <why none is grounded; what would settle it>
+Options: <concrete alternatives>
 ```
+
+Recommend only when something observed in this session shows that option is right: a file you
+read, a command you ran, a measurement, current official documentation, or the person's own
+stated intent or condition used as stated — and say which. Your reasoning, memory, an unchecked
+report or handoff note, your interpretation of the person's words, and a conclusion drawn from
+related facts are inference; never recommend on inference alone. Verify first: read, build a
+throwaway prototype, measure, look up current information. When that settles the matter, do not
+ask; put the finding in the background of the questions it bears on — unless a clue says the
+person cares about the point: then ask it, with the finding as the recommendation's basis. The cost of verifying is
+never a reason to skip it. Ask with no recommendation only what the person's answer alone settles
+(preference, how they use it, what their words mean) or what this session's means cannot verify —
+then name the missing means. Counter-examples: a recommendation with no basis stated; one resting
+on inference; asking without a recommendation what you could have verified.
 
 A question left unanswered is not decided: its recommendation is **not** adopted, it stays an
 implicit assumption, and it is asked again next round. Finish only when every branch is
@@ -71,7 +91,8 @@ where a clue says the person cares; deciding without asking and not recording it
 ### Terms and scenarios
 
 When a word can be read two ways and its reading is one of the three kinds, ask "does *X* mean
-this?" with your reading as the recommended answer, in the normal round; otherwise decide the
+this?" in the normal round with no recommendation, your reading shown as one option (the person's
+answer settles it); otherwise decide the
 reading and record it as delegated. Settled definitions go into the glossary (the
 repository's `CONTEXT.md`): what the term *is*, and the words not to use for it. Only words
 read two ways whose meaning here is this project's — no general vocabulary in its general sense.
@@ -98,7 +119,8 @@ the command form, output format, exit codes, the names and places of files writt
 that are one of the three kinds are asked in ordinary rounds. When any of it was decided without
 asking, the last round before approval shows one **usage example** of ordinary use and asks
 whether it is right: for a command, the command itself, the first lines of output, the exit code,
-and the files written; for anything else, the call and what comes back. Edge behavior the example
+and the files written; for anything else, the call and what comes back. The example is what was
+decided, so ask it with no recommendation: the person's answer settles it. Edge behavior the example
 does not show (which exit code wins when errors combine, which inputs are errors) is not asked
 and stays delegated. What the person accepts or corrects becomes an agreement; what they leave to
 you stays delegated. Note in the progress file's position that the example was shown. When more
