@@ -23,6 +23,17 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   the comparison reviewer is never an optional seat or counted among them. The screen agreement
   counts as a specification for the evidence conditions, so the comparison check and the code
   for a screen's layout and appearance are not proposed for deletion.
+- **BREAKING** `ba0918-implement` — given a screen agreement and its screen samples, it first
+  adds a comparison check for each screen agreed to appearance: the product's screen rendered with
+  the sample's content and size in the same environment, compared with the sample image by machine,
+  with the pixel differences written to `evidence/`. The check reports differences and is not a
+  failing-first test. It then builds the screens and puts an image of every built screen in
+  `evidence/` (a saved text screen for a TUI), taken again after every change. A condition with no
+  image is returned unverified; judging the differences is left to the comparison reviewer. The
+  baseline is the sample image the person saw; when re-rendering it here does not match, the
+  re-rendered image is used and reported as a provisional answer, as are the capture and comparison
+  tools chosen. Everything the comparison needs stays in `visual-check/` or in reported paths, with
+  how to revert any other lasting change, so the comparison can be deleted later.
 
 ## [0.13.0] - 2026-11-29
 

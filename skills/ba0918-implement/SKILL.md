@@ -11,10 +11,11 @@ be written directly. The person sees the result at the end of the cycle, not per
 ## Inputs and outputs
 
 In: the worktree path, the specification paths, the scope (the requirements to build), the
-branch, and the plan path when there is one; work only inside that worktree. Build only the
-scope's requirements. With a plan, carry out its steps in the order written; a step names the
-specification sections it rests on. Without one, read the scope's requirements and choose the
-order yourself. Read whatever else in the repository the work needs. Nothing else is handed to
+branch, the plan path when there is one, and the screen agreement's path and its `sample/` path
+when the branch holds one (read `references/screens.md` before building); work only inside that
+worktree. Build only the scope's requirements. With a plan, carry out its steps in the order
+written; a step names the specification sections it rests on. Without one, read the scope's
+requirements and choose the order yourself. Read whatever else in the repository the work needs. Nothing else is handed to
 you — the repository is the context.
 Out: commits on that branch and the verification result of each success condition in the scope.
 
