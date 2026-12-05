@@ -43,8 +43,6 @@ and style system may differ — and only once the person or the existing code ha
 technology. A sample in another technology agrees no appearance: agreeing a desktop app's
 appearance from an HTML sample is a counter-example. For layout only, any technology will do.
 Show a sample by at least writing the image's path in the question; display it when your tool can.
-Keep samples (code and images) in `.agents/tmp/` until approval. An earlier sample may be read from
-history for reference, but only the samples agreed in this request are compared against.
 
 ## Where it is written
 

@@ -24,7 +24,7 @@ screen with no image in `evidence/` cannot be compared: say so, and never judge 
   baseline.
 
 A drift to fix is a finding: profile `Code`, perspective `comparison`, severity `warn` or higher,
-action `fix_and_verify`, raised at `light` strength too. Its oracle: re-run the comparison check
+action `fix_and_verify`. Its oracle: re-run the comparison check
 and the difference is gone or judged outside the agreement (layout: the re-taken image judged
 again). A difference judged outside the agreement is not a finding: return it, with its reason,
 in `judgments`. Comparison passes when every difference has a

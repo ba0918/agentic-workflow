@@ -186,8 +186,8 @@ expensive model-running verification only when the person asks.
 3. Stage the specifications and the glossary change, give the paths, the diff command, the
    judgment points, and every Delegated line decided without asking, not a selection of them —
    the person cannot overturn a line they were not shown. Never give the full text, and never a
-   summary as the thing approved. With a screen agreement, also give its path and the sample
-   images' paths. The person commits or says to. Then delete the progress file.
+   summary as the thing approved. With a screen agreement, also give the paths
+   `references/screens.md` names. The person commits or says to. Then delete the progress file.
 4. Unless the person said "specification only", the main session creates the implementation
    branch and its worktree (the branch named for the specification, or for the topic when several
    changed), states the one-line declaration in ba0918-using-workflow's form from the approval
