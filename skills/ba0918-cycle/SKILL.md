@@ -35,7 +35,8 @@ passes that path with the commits that added or replaced it; a start given no pa
 iterate, a later "implement it", a direct call) looks in the same place. Those commits are
 approval commits; when they are not at hand, the main session finds them in the agreement path's
 history on the branch: the commits that add or change `agreement.md` or `sample/`, never one that
-touches only `check/` or `evidence/`, nor the deleting commit. Then read `references/screens.md`:
+touches only `check/` or `evidence/`, nor the deleting commit; when it cannot, it stops and asks
+the person. Then read `references/screens.md`:
 it adds a reviewer, a loop form, delegated paths, and a deleting commit.
 
 The caller's one-line reason, in ba0918-using-workflow's form, is an input too. When the

@@ -54,7 +54,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   (the directory holding `agreement.md` and `sample/`, in `visual-check/<name>/` unless the
   project's instructions give another place, looked up there when no path is passed), counts every
   commit that added or replaced it as an approval commit (found, when not at hand, from that
-  path's history as the commits that add or change `agreement.md` or `sample/`), and launches a
+  path's history as the commits that add or change `agreement.md` or `sample/`, stopping to ask
+  the person when they cannot be found), and launches a
   comparison reviewer in every full and diff review apart from the caller's one-line reason. When
   the reason adds no review, cycle now runs a third form, comparison only: the comparison reviewer
   alone, with a findings file and the diff loop, but no quality reviewer, no optional seats and no
