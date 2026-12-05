@@ -132,8 +132,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   whose only reason to add review is still several interdependent change sites. A cycle whose
   declaration adds no review then runs the comparison reviewer alone. A change contradicting what
   the specification says a screen shows adds brainstorm too, and a direct edit never changes the
-  specification. The one-line declaration is put in the conversation as a line the person sees,
-  before acting.
+  specification, not even to record a layout or appearance change made as specified. The
+  one-line declaration is put in the conversation as a line the person sees, before acting.
 
 ## [0.13.0] - 2026-11-29
 

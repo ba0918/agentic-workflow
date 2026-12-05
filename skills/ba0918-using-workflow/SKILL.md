@@ -31,7 +31,7 @@ outside reach · interdependent change sites · what would notice a mistake → 
 
 | Station | Added when |
 |---|---|
-| brainstorm | a medium-or-larger change (a specification decision, or impact that cannot be read), no grounds to judge by, or the request reads two ways and one or two exchanges cannot settle it; a change to the screen list or the navigation between screens is one, and so is a change contradicting what the specification says a screen shows (wording, data, order, the condition for showing it) |
+| brainstorm | a medium-or-larger change (a specification decision, or impact that cannot be read), no grounds to judge by, or the request reads two ways and one or two exchanges cannot settle it; a change to the screen list or the navigation between screens is one, and so is a change contradicting a shown-content requirement (what the specification says a screen shows: wording, data, order, the condition for showing it) |
 | delegated implementation | enough volume to pollute this session's context |
 | review | several interdependent change sites, so the implementation can contradict itself |
 | the loop | a fix can spread beyond where it was made |
@@ -70,8 +70,9 @@ Rows below the first fire only for what the line named. A small task is ba0918-i
 definition; an unreadable impact or a specification decision makes a change medium or larger. A
 small task whose line adds no review never enters ba0918-iterate: this session edits directly,
 delegating implementation only for volume. A direct edit, like a small task, never changes the
-specification: only brainstorm does. Changing, as a direct edit, the wording the specification
-states for a screen ("Check" on rows with a missed clock-in) is a counter-example. ba0918-cycle entered from an approved specification runs
+specification: only brainstorm does; a layout or appearance change made as specified does not
+write the position or colour there either. Changing, as a direct edit, wording a shown-content
+requirement states ("Check" on rows with a missed clock-in) is a counter-example. ba0918-cycle entered from an approved specification runs
 no review when the line adds none, converging on the success conditions alone — with a screen
 agreement on the branch, only the comparison reviewer. Before starting
 ba0918-cycle, after an approval or when the person calls it directly, state the line from the
