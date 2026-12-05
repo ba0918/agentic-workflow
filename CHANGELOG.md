@@ -80,7 +80,10 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   `agreement.md` among the specification paths; implement and the fixers sent for findings or
   conditions get the agreement path, and those fixers also get implement's screen rules, so they
   take the evidence again and rerun the comparison check after every change to a screen; the fixer
-  making the deleting commit gets only the path to delete. Comparison findings keep their
+  making the deleting commit gets the agreement path and the deleting rule (read `removal.md`,
+  remove the agreement path and the paths under **Created**, revert the changes under
+  **Changed**, finish with every project check passing) but not those screen rules, so it takes
+  no evidence again. Comparison findings keep their
   severity, action and oracle.
   Cycle commits the reviewer's per-difference judgments into `evidence/` and lists the differences
   judged outside the agreement in the report. An agreement condition with no screen image goes to

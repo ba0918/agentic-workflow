@@ -42,7 +42,10 @@ report then also lists the inherited findings that reviewer evaluated.
   paths. implement and every fixer sent for findings or conditions get the agreement path; paste
   into that fixer's prompt the ba0918-implement skill's `references/screens.md`, whose
   **Evidence** rule sets when evidence is taken again. The fixer making the deleting commit gets
-  only the path to delete, never that reference.
+  the fixer contract, the agreement path, and the rule of **Deleting the agreement path** below
+  (read `removal.md` there; remove the agreement path and the paths under **Created**; revert
+  each change under **Changed** as written; done only with every project check passing), never
+  that reference, so it takes no evidence again.
 - A comparison finding keeps its severity (`warn` or higher), its `fix_and_verify`, and its oracle:
   the forcing in **Judgment stays here** does not apply to it, except for the missing-image
   finding of a screen whose image was returned as impossible to produce (below).
