@@ -33,10 +33,12 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   the sample's content and size in the same environment, compared with the sample image by machine,
   with the pixel differences written to `evidence/`. The check reports differences and is not a
   failing-first test, and comes first whatever order a plan gives. It then builds the screens and puts an image of every built screen in
-  `evidence/` (a saved text screen for a TUI), taken again after every change. A condition with no
+  `evidence/` (a saved text screen for a TUI), taken again after every change, with the comparison check rerun so the pixel differences are
+  regenerated. A condition with no
   image is returned unverified; judging the differences is left to the comparison reviewer. The
-  baseline is the sample image the person saw; when re-rendering it here does not match, the
-  re-rendered image is used and reported as a provisional answer, as are the capture and comparison
+  check first renders the sample again in the working environment: the baseline is the sample
+  image the person saw, and when the re-rendered one does not match, the re-rendered image is kept
+  in `evidence/`, used as the baseline and reported as a provisional answer, as are the capture and comparison
   tools chosen. Everything the comparison needs stays in the agreement's directory or in reported
   paths, and a list of those paths and of any other lasting change, with how to revert it, is
   committed in the agreement's directory, so whoever deletes the comparison later can read it.

@@ -15,22 +15,27 @@ This order holds whatever order a plan gives.
 
 ## The comparison check
 
-For each screen agreed to appearance: render the product's screen with the same content as its
-screen sample — the same display data and the same size — in the environment the sample is
-rendered in, capture it, compare it with the sample image by machine, and write the pixel
-differences to `evidence/`. It is a check that reports differences, not a test made to fail and
-then pass: no RED → GREEN. Choose the capture and comparison tools for this project and report the
-choice as a provisional answer.
+For each screen agreed to appearance, the check does these in order:
 
-The baseline is the image in `sample/`, the one the person saw. When rendering the sample again
-here does not match it, report that, go on with the re-rendered image as the baseline, and report
-it as a provisional answer.
+1. Render the screen sample again from its code in `sample/`, in the working environment. The
+   baseline is the image in `sample/`, the one the person saw. When the re-rendered image differs
+   from it, report that, keep the re-rendered image in `evidence/` as the baseline, and report it
+   as a provisional answer.
+2. Render the product's screen with the same content as the sample — the same display data and
+   the same size — in that same environment, and capture it.
+3. Compare the capture with the baseline by machine and write the pixel differences to
+   `evidence/`.
+
+It is a check that reports differences, not a test made to fail and then pass: no RED → GREEN.
+Choose the capture and comparison tools for this project and report the choice as a provisional
+answer.
 
 ## Evidence
 
 For every screen in the agreement, put an image of the built screen in `evidence/` (a TUI: the
-screen saved as text, with colour and emphasis when appearance was agreed). Take it again after
-every change to a screen. Return each of the agreement's success conditions with its evidence
+screen saved as text, with colour and emphasis when appearance was agreed). After every change to
+a screen, take its image again and rerun the comparison check, so the pixel differences are
+regenerated. Return each of the agreement's success conditions with its evidence
 paths; whether a difference is a drift is the comparison reviewer's judgment, not yours, and
 "compared with the sample" without an image confirms nothing. When you cannot produce the image,
 return the condition unverified with why.

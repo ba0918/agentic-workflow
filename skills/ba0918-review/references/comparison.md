@@ -6,7 +6,7 @@ paths of the agreement, `sample/`, and `evidence/`, and with the `judgments` sha
 
 **Comparison** checks that the built screens match what the person agreed: the screen agreement
 and its screen samples. The baseline is the images in `sample/`, the ones the person saw (or the
-re-rendered image implement reported as a provisional answer). Read the agreement, those images,
+re-rendered one in `evidence/` that implement reported as a provisional answer). Read the agreement, those images,
 and what implement put in `evidence/`: an image of each built screen (a TUI: the screen saved as
 text) and, for a screen agreed to appearance, the pixel differences the comparison check found.
 You check the agreement's success conditions only, never the specification's requirements. A
