@@ -87,12 +87,13 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   with unverified remaining and is not merged. On convergence, and on unverified remaining when
   only specification conditions are unverified and the comparison passed, a fixer deletes the
   agreement path (and the paths under **Created** in its `removal.md`, with the changes under
-  **Changed** reverted) in a commit with every project check passing, and the report names the commit before
-  it as where the evidence is; an unverified agreement condition and the other endings keep it
-  until the person accepts the rest, and then the main session makes the same deleting commit,
-  reading the same `removal.md`. In the merge conditions, a comparison-only run is judged by its findings
-  file. When the conversation holds no one-line declaration as cycle starts, cycle puts one there
-  as a line the person sees.
+  **Changed** reverted) in a commit with every project check passing, and the report names the
+  commit before it as where the evidence is. Unverified remaining with an agreement condition
+  unverified, and the other endings, keep it: the report says it remains, and when the person
+  accepts the rest the main session makes the same deleting commit, reading the same
+  `removal.md`. In the merge conditions, a comparison-only run is judged by its findings file.
+  When the conversation holds no one-line declaration as cycle starts, cycle puts one there as a
+  line the person sees.
 - **BREAKING** `ba0918-brainstorm` — a request that adds, changes or removes a GUI or TUI screen
   (not a one-shot command's output) now always asks for the affected screens and the navigation
   between them in rounds, with a flow diagram and a list of what each screen lets the person do,

@@ -63,10 +63,11 @@ skill's `references/screens.md` defines it). The commit removes the agreement pa
 under **Created**, reverts each change under **Changed** as written there, and is done only when
 every project check passes afterwards.
 
-On ending 1, delegate that commit to a fixer, under its contract, then write the terminal report,
-naming the commit before the deletion as where the evidence is. With unverified remaining this
-holds only when every unverified condition is the specification's and the comparison passed; when
-an agreement success condition is unverified, keep the agreement path. Other endings keep it too;
-the report says it remains, and when the person accepts the rest the main session makes the
-deleting commit the same way. Counter-examples: keeping it when only specification conditions are
-unverified and the comparison passed; deleting it while an agreement condition is unverified.
+On ending 1, and on unverified remaining when every unverified condition is the specification's
+and the comparison passed, delegate that commit to a fixer, under its contract, then write the
+terminal report, naming the commit before the deletion as where the evidence is. Every other case
+— unverified remaining with an agreement success condition unverified, or any other ending — keeps
+the agreement path: the report says it remains, and when the person accepts the rest the main
+session makes the deleting commit the same way. Counter-examples: keeping it when only
+specification conditions are unverified and the comparison passed; deleting it while an agreement
+condition is unverified.
