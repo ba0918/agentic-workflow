@@ -10,8 +10,8 @@ success conditions are in the scope.
 Every full review and every diff review gets one comparison reviewer (the ba0918-review skill's
 `references/comparison.md`, read before the first review), whatever the caller's reason says: the
 reason does not name it. Give it the agreement, `sample/`, and `evidence/` paths. In a diff
-review each open finding gets its verdict from the reviewer of its own perspective: the comparison
-reviewer receives only comparison findings, and the other reviewers never receive those.
+review the comparison reviewer receives only comparison findings, and the other reviewers never
+receive those.
 
 **Comparison-only form**, when the caller's reason added no review: step 2 launches the comparison
 reviewer alone and a findings file is created; its visible findings go through step 3's diff loop,

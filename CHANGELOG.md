@@ -52,8 +52,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   review; the specification's success conditions follow the path of a run with no review in full
   (an unmet one goes to a fixer without a finding ID, and the same one unmet twice ends the run as
   no progress), and the terminal report says in its body that no quality review was run and why. A
-  resume picks its form the same way as a start. In a diff review each open finding is judged by
-  the reviewer of its own perspective; a comparison-only resume that inherits open visible
+  resume picks its form the same way as a start. In a diff review comparison findings go to the
+  comparison reviewer only, and other findings never go to it; a comparison-only resume that inherits open visible
   findings of another perspective adds a reviewer of that perspective to the diff reviews until
   they are closed. Plan (when one is written), implement and fixers get the agreement and sample
   paths, and fixers also get implement's screen rules. Comparison findings keep their severity,
