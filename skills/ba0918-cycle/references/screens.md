@@ -21,7 +21,10 @@ findings (on the resume below, also the inherited findings of another perspectiv
 findings file, the diff loop, and the assumption check. The specification's success conditions
 take a run with no review's path in full: one unmet goes to a fixer as a
 condition without a finding ID and is confirmed from the fixer's results, the same one unmet twice
-ends the run as no progress at once (ending 3), and "run more" sends it to a fixer again.
+ends the run as no progress at once (ending 3), and "run more" sends it to a fixer again. When
+such a fixer returns commits that took a screen's evidence again, run a diff review with the
+comparison reviewer alone before confirming the agreement's success conditions or making the
+deleting commit; its findings go through the diff loop above.
 The terminal report says in its body, never under **look here first**, "no full quality review
 was run" and why the reason added none.
 
