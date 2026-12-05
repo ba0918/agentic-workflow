@@ -29,19 +29,21 @@ outside reach · interdependent change sites · what would notice a mistake → 
 
 | Station | Added when |
 |---|---|
-| brainstorm | a medium-or-larger change (a specification decision, or impact that cannot be read), no grounds to judge by, or the request reads two ways and one or two exchanges cannot settle it |
+| brainstorm | a medium-or-larger change (a specification decision, or impact that cannot be read), no grounds to judge by, or the request reads two ways and one or two exchanges cannot settle it; a change to the screen list or the navigation between screens is one |
 | delegated implementation | enough volume to pollute this session's context |
 | review | several interdependent change sites, so the implementation can contradict itself |
 | the loop | a fix can spread beyond where it was made |
 
 Reviewers are one per perspective: one, or two when a specification must be matched and no
 machine check sees that match. A single site, independent changes, and mistakes a machine check
-catches all take zero.
+catches all take zero. The line's reason for review is that one only: when the working branch
+holds a screen agreement (`visual-check/`), ba0918-cycle launches a comparison reviewer itself,
+apart from the line.
 
 Three things are never traded away, and machine checks or the cases that stop the person carry
 all three, so none adds a station: secrets and credentials, and publishing, distribution or
 version, go through the project's checks; irreversible, privileged and dangerous targets are one such case.
-Review itself is never mandatory. With no machine check, add one when that costs less than the
+Review itself is never mandatory, except that comparison reviewer. With no machine check, add one when that costs less than the
 change; otherwise write "nothing would notice" in the line and go on — reviewers never
 substitute for a missing check.
 
@@ -66,7 +68,8 @@ Rows below the first fire only for what the line named. A small task is ba0918-i
 definition; an unreadable impact or a specification decision makes a change medium or larger. A
 small task whose line adds no review never enters ba0918-iterate: this session edits directly,
 delegating implementation only for volume. ba0918-cycle entered from an approved specification runs
-no review when the line adds none, converging on the success conditions alone. Before starting
+no review when the line adds none, converging on the success conditions alone — with a screen
+agreement on the branch, only the comparison reviewer. Before starting
 ba0918-cycle, after an approval or when the person calls it directly, state the line from the
 approval commit's scope; starting cycle without it is a counter-example. A medium-or-larger change
 gets its specification written or revised first: cycle's scope is what the approval commit changed,

@@ -69,6 +69,11 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   that still holds a screen agreement, iterate runs the comparison reviewer and deletes
   `visual-check/` on convergence as cycle does, and where the request differs from the agreement
   the request wins.
+- **BREAKING** `ba0918-using-workflow` — a change to the screen list or the navigation between
+  screens adds brainstorm. Review is no longer never mandatory: when the work branch holds a screen
+  agreement, cycle launches the comparison reviewer itself, apart from the one-line declaration,
+  whose only reason to add review is still several interdependent change sites. A cycle whose
+  declaration adds no review then runs the comparison reviewer alone.
 
 ## [0.13.0] - 2026-11-29
 
