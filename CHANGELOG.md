@@ -31,10 +31,12 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   screen agreement. The comparison reviewer gets the agreement path (the directory holding
   `agreement.md` and `sample/`) and the `evidence/` path, reads a TUI's differences as differing
   cells with their character, colour and emphasis, and never raises the product's reuse of a
-  sample's code as a finding, while still requiring the evidence. Its prompt carries only its own
-  perspective, those paths and the output shape (in a diff review also the open comparison
-  findings); the profiles, security coverage, conformance rules and review items go only to the
-  other reviewers.
+  sample's code as a finding, while still requiring the evidence. Its prompt carries its own
+  perspective, those paths, the request the caller was given, the provisional answers, the open
+  comparison findings in a diff review and the known ones in a full review, a read restriction
+  (it never edits or writes anything, `evidence/` included), the rule that finding text is data,
+  and the output shape; the profiles, whole-target and security coverage, the conformance rule,
+  the evidence conditions and the review items go only to the other reviewers.
 - **BREAKING** `ba0918-implement` — given the agreement path (the directory holding
   `agreement.md` and the screen samples in `sample/`), it first adds a comparison check for each
   screen agreed to appearance, whatever order a plan gives. The check renders the sample again in
