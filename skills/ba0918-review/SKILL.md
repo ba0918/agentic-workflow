@@ -79,8 +79,8 @@ and reporting.
   specification without reporting it. Listed among the provisional answers in your prompt: not a
   deletion target. Present before the diff: `record_only`, flagged as absent from the
   specification so the caller can propose adding it there. Verification itself follows the
-  deletion rule above instead. With a screen agreement, code for layout and appearance (styles,
-  layouts) traces to its screen's screens-and-navigation requirements: never a deletion target.
+  deletion rule above instead. Code for a screen's layout and appearance (styles, layouts) traces
+  to that screen's screens-and-navigation requirements: never a deletion target.
 - Review items in your prompt are checked in addition to the profiles.
 - Given a scope, check conformance against its requirements only; a requirement outside it left
   unbuilt is not a finding.

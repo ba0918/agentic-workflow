@@ -21,8 +21,10 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   `light` strength too; a difference outside the agreement is returned with its reason in a new
   `judgments` list instead of as a finding. Findings gain the perspective value `comparison`, and
   the comparison reviewer is never an optional seat or counted among them. The screen agreement
-  counts as a specification for the evidence conditions, so the comparison check and the code
-  for a screen's layout and appearance are not proposed for deletion.
+  counts as a specification for the evidence conditions, so the comparison check is not proposed
+  for deletion. Code for a screen's layout and appearance traces to that screen's
+  screens-and-navigation requirements and is never proposed for deletion as missing from the
+  specification, with or without a screen agreement.
 - **BREAKING** `ba0918-implement` — given a screen agreement and its screen samples, it first
   adds a comparison check for each screen agreed to appearance: the product's screen rendered with
   the sample's content and size in the same environment, compared with the sample image by machine,
