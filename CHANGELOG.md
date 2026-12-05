@@ -34,6 +34,22 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   re-rendered image is used and reported as a provisional answer, as are the capture and comparison
   tools chosen. Everything the comparison needs stays in `visual-check/` or in reported paths, with
   how to revert any other lasting change, so the comparison can be deleted later.
+- **BREAKING** `ba0918-cycle` — when the branch holds a screen agreement, cycle takes its path,
+  counts the commit that added it as an approval commit, and launches a comparison reviewer in
+  every full and diff review apart from the caller's one-line reason. When the reason adds no
+  review, cycle now runs a third form, comparison only: the comparison reviewer alone, with a
+  findings file and the diff loop, but no quality reviewer, no optional seats and no second full
+  review; the specification's success conditions are still confirmed from the implementer's
+  results, and the terminal report says in its body that no quality review was run and why. A
+  resume picks its form the same way as a start. Implement and fixers get the agreement and sample
+  paths, and fixers also get implement's screen rules. Comparison findings keep their severity,
+  action and oracle. Cycle commits the reviewer's per-difference judgments into `evidence/` and
+  lists the differences judged outside the agreement in the report. An agreement condition with
+  no screen image stays unverified, so the run is not merged. On convergence, unless an agreement
+  condition is unverified, a fixer deletes `visual-check/` (and the paths the comparison needed
+  outside it) in a commit with every project check passing, and the report names the commit
+  before it as where the evidence is; other endings keep it until the person accepts the rest. In
+  the merge conditions, a comparison-only run is judged by its findings file.
 
 ## [0.13.0] - 2026-11-29
 

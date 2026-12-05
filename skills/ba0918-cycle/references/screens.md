@@ -1,0 +1,45 @@
+# Screen agreement
+
+Read when the branch holds a screen agreement (`visual-check/<name>/agreement.md`), at a start and
+on a resume. It is an approved specification living only on this branch: the commit that added it
+(the branch's first) is an approval commit, so its success conditions are in the scope.
+
+## The comparison reviewer
+
+Every full review and every diff review gets one comparison reviewer (the ba0918-review skill's
+`references/comparison.md`, read before the first review), whatever the caller's reason says: the
+reason does not name it. Give it the agreement, `sample/`, and `evidence/` paths. It is not an
+optional seat, and no optional seat compares.
+
+**Comparison-only form**, when the caller's reason added no review: step 2 launches the comparison
+reviewer alone and a findings file is created; its visible findings go through step 3's diff loop,
+the comparison reviewer looking again after each fix. No quality reviewer, no optional seats, no
+step 4. The comparison reviewer confirms the agreement's success conditions only; the
+specification's are confirmed from implement's and fixers' results, as in a run with no review.
+The terminal report says in its body, never under **look here first**, "no quality review was run"
+and why the reason added none.
+
+On a resume, the form is decided as at a start, from this start's reason and the agreement on the
+branch; the findings file does not record it. Inherited open findings are evaluated either way.
+
+## Delegations and findings
+
+- implement and every fixer get the agreement path and the `sample/` path; paste into the fixer's
+  prompt the ba0918-implement skill's `references/screens.md` as well.
+- A comparison finding keeps its severity (`warn` or higher), its `fix_and_verify`, and its oracle:
+  the forcing in **Judgment stays here** does not apply to it.
+- Write the comparison reviewer's per-difference `judgments` into a list in `evidence/` and commit
+  it. Put the differences judged outside the agreement, with their reasons, in the terminal report
+  body.
+- An agreement success condition is confirmed only with the built screen's image in `evidence/`.
+  Without it the condition is unverified, so the run ends with unverified remaining, never
+  converged, and is not merged.
+
+## Deleting `visual-check/`
+
+On ending 1, unless an agreement success condition is unverified, delegate to a fixer, under its
+contract, a commit deleting `visual-check/` and the paths implement reported outside it, with the
+reported changes reverted and every project check passing afterwards; then write the terminal
+report, naming the commit before the deletion as where the evidence is. Other endings, and an
+unverified agreement condition, keep `visual-check/`; the report says it remains, and when the
+person accepts the rest the main session adds the deleting commit.
