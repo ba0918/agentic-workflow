@@ -17,8 +17,9 @@ receive those.
 reviewer alone and a findings file is created; its visible findings go through step 3's diff loop,
 the comparison reviewer looking again after each fix. No quality reviewer (except the resume case
 below), no optional seats, no step 4. Only the agreement's success conditions and comparison
-findings use the findings file, the diff loop, and the assumption check. The specification's
-success conditions take a run with no review's path in full: one unmet goes to a fixer as a
+findings (on the resume below, also the inherited findings of another perspective) use the
+findings file, the diff loop, and the assumption check. The specification's success conditions
+take a run with no review's path in full: one unmet goes to a fixer as a
 condition without a finding ID and is confirmed from the fixer's results, the same one unmet twice
 ends the run as no progress at once (ending 3), and "run more" sends it to a fixer again.
 The terminal report says in its body, never under **look here first**, "no full quality review
@@ -39,8 +40,8 @@ report then also lists the inherited findings that reviewer evaluated.
   ba0918-implement skill's `references/screens.md` and tell it to take the evidence again and
   rerun the comparison check (where there is one) after every change it makes.
 - A comparison finding keeps its severity (`warn` or higher), its `fix_and_verify`, and its oracle:
-  the forcing in **Judgment stays here** does not apply to it, except for the one missing-image
-  finding below.
+  the forcing in **Judgment stays here** does not apply to it, except for the missing-image
+  finding of a screen whose image was returned as impossible to produce (below).
 - Write the comparison reviewer's per-difference `judgments` into a list in `evidence/` and commit
   it. Put the differences judged outside the agreement, with their reasons, in the terminal report
   body.
