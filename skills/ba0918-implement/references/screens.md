@@ -2,8 +2,7 @@
 
 Read when you were given a screen agreement (`visual-check/<name>/agreement.md`) and its
 `sample/` path. The agreement is an approved specification living only on this branch: its
-success conditions are in your scope, and it counts as the specification in the Evidence
-conditions. Each screen in it is agreed to **layout** or to **appearance**.
+success conditions are in your scope. Each screen in it is agreed to **layout** or to **appearance**.
 
 ## Order
 

@@ -2,7 +2,8 @@
 
 Read by the caller when the working branch holds a **screen agreement**
 (`visual-check/<name>/agreement.md`); paste it into the comparison reviewer's prompt with the
-paths of the agreement, `sample/`, and `evidence/`.
+paths of the agreement, `sample/`, and `evidence/`, and with the `judgments` shape from
+`references/finding-schema.md`.
 
 **Comparison** checks that the built screens match what the person agreed: the screen agreement
 and its screen samples. The baseline is the images in `sample/`, the ones the person saw (or the
@@ -27,5 +28,5 @@ A drift to fix is a finding: profile `Code`, perspective `comparison`, severity 
 action `fix_and_verify`, raised at `light` strength too. Its oracle: re-run the comparison check
 and the difference is gone or judged outside the agreement (layout: the re-taken image judged
 again). A difference judged outside the agreement is not a finding: return it, with its reason,
-in `judgments` (`references/finding-schema.md`). Comparison passes when every difference has a
+in `judgments`. Comparison passes when every difference has a
 judgment and no drift remains. In a diff review, judge again from the re-taken evidence.

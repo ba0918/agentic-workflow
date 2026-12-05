@@ -8,8 +8,7 @@ on a resume. It is an approved specification living only on this branch: the com
 
 Every full review and every diff review gets one comparison reviewer (the ba0918-review skill's
 `references/comparison.md`, read before the first review), whatever the caller's reason says: the
-reason does not name it. Give it the agreement, `sample/`, and `evidence/` paths. It is not an
-optional seat, and no optional seat compares.
+reason does not name it. Give it the agreement, `sample/`, and `evidence/` paths.
 
 **Comparison-only form**, when the caller's reason added no review: step 2 launches the comparison
 reviewer alone and a findings file is created; its visible findings go through step 3's diff loop,
@@ -32,8 +31,9 @@ branch; the findings file does not record it. Inherited open findings are evalua
   it. Put the differences judged outside the agreement, with their reasons, in the terminal report
   body.
 - An agreement success condition is confirmed only with the built screen's image in `evidence/`.
-  Without it the condition is unverified, so the run ends with unverified remaining, never
-  converged, and is not merged.
+  A missing image goes to a fixer like any unchecked condition; one that cannot be produced leaves
+  the condition unverified, so the run ends with unverified remaining, never converged, and is not
+  merged.
 
 ## Deleting `visual-check/`
 
