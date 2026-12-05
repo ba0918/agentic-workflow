@@ -1,7 +1,6 @@
 # Screen agreement
 
-Read when you were given a screen agreement's path: the directory holding `agreement.md` and
-`sample/`. The agreement is an approved specification living only on this branch: its
+Read when you were given a screen agreement's path. The agreement is an approved specification living only on this branch: its
 success conditions are in your scope. Each screen in it is agreed to **layout** or to **appearance**.
 
 ## Order

@@ -96,7 +96,6 @@ problem in a function you added this time: fix it without asking.
 
 An approved specification with requirements not yet implemented, or work with in-progress
 records, is not rewound; it enters from where it left off, and its skill's resume rules own the
-records. "Implement it" on a specification left at "specification only" is ba0918-cycle, on the branch
-brainstorm returned when it holds a screen agreement — implementing by hand there is a
-counter-example. A skill outside the table fires on its own
+records. "Implement it" on a specification left at "specification only" is ba0918-cycle —
+implementing by hand there is a counter-example. A skill outside the table fires on its own
 description.
