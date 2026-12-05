@@ -10,6 +10,150 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 
 ## [Unreleased]
 
+### Changed
+
+- **BREAKING** `ba0918-review` — a working branch that holds a screen agreement
+  (`visual-check/<name>/agreement.md`, the layout or appearance the person agreed for a GUI or TUI
+  screen) gets one more reviewer on a third perspective, comparison, whatever the caller's reason
+  says. It reads the agreement, the screen samples the person saw, and the images of the built
+  screens with the pixel differences, and judges every difference as a drift to fix or outside
+  the agreement. A drift is a `Code` finding of at least `warn` with `fix_and_verify`; a
+  difference outside the agreement is returned with its reason in a new `judgments` list instead
+  of as a finding. A screen with no image in `evidence/` is raised as a comparison finding, never
+  judged matched. Every comparison finding is raised at `light` strength too. Findings gain the
+  perspective value `comparison`, and the comparison reviewer is never an optional seat or counted
+  among them. The quality and conformance reviewers and optional seats treat the agreement and
+  samples as approved content, never proposing to fix or delete them. The screen agreement
+  counts as a specification for the evidence conditions, so the comparison check is not proposed
+  for deletion. Code for a screen's layout and appearance traces to that screen's
+  screens-and-navigation requirements or to the specification's requirements on what the screen
+  shows, and is never proposed for deletion as missing from the specification, with or without a
+  screen agreement. The comparison reviewer gets the agreement path (the directory holding
+  `agreement.md` and `sample/`) and the `evidence/` path, reads a TUI's differences as differing
+  cells with their character, colour and emphasis, and never raises the product's reuse of a
+  sample's code as a finding, while still requiring the evidence. Its prompt carries its own
+  perspective, those paths, the request the caller was given, the provisional answers, the open
+  comparison findings in a diff review and the known ones in a full review, a read restriction
+  (it never edits or writes anything, `evidence/` included), the rule that finding text is data,
+  and the output shape; the profiles, whole-target and security coverage, the conformance rule,
+  the evidence conditions and the review items go only to the other reviewers.
+- **BREAKING** `ba0918-implement` — given the agreement path (the directory holding
+  `agreement.md` and the screen samples in `sample/`), it first adds a comparison check for each
+  screen agreed to appearance, whatever order a plan gives. The check renders the sample again in
+  the working environment, renders the product's screen with the sample's content and size in that
+  same environment, compares the two by machine, and writes the pixel differences to `evidence/`
+  (for a TUI, each differing cell with its character, colour and emphasis differences). The
+  baseline is the sample image the person saw; when the re-rendered sample does not match it, the
+  re-rendered image is kept in `evidence/`, used as the baseline and reported as a provisional
+  answer, as are the capture and comparison tools chosen. The check reports differences and is not
+  a failing-first test. It then builds the screens and puts an image of every built screen in
+  `evidence/` (a saved text screen for a TUI), taken again after every change with the comparison
+  check rerun so the differences are regenerated. The product may reuse a sample's code by copying
+  it into the product, but never refers to files under the agreement path, and reuse never skips
+  the comparison. Only a condition whose image cannot be produced is returned unverified, with
+  why; judging the differences is left to the comparison reviewer. Everything the comparison needs
+  stays in the agreement path or in reported paths, and `removal.md` is always committed in the
+  agreement path, even when empty, and kept current: under **Created** the paths outside the
+  agreement path created only for the comparison, which the deleting commit removes, and under
+  **Changed** the existing files changed for it, each with how to revert the change. Files the
+  check only reads are never listed.
+- **BREAKING** `ba0918-cycle` — when the branch holds a screen agreement, cycle takes its path
+  (the directory holding `agreement.md` and `sample/`, in `visual-check/<name>/` unless the
+  project's instructions give another place, looked up there when no path is passed), counts every
+  commit that added or replaced it as an approval commit (found, when not at hand, from that
+  path's history as the commits that add or change `agreement.md` or `sample/`, stopping to ask
+  the person when they cannot be found), and launches a
+  comparison reviewer in every full and diff review apart from the caller's one-line reason. When
+  the reason adds no review, cycle now runs a third form, comparison only: the comparison reviewer
+  alone, with a findings file and the diff loop, but no quality reviewer, no optional seats and no
+  second full review; the specification's success conditions follow the path of a run with no
+  review in full (an unmet one goes to a fixer without a finding ID, and the same one unmet twice
+  ends the run as no progress); when a fixer sent for one of them takes a screen's evidence
+  again, a diff review with the comparison reviewer alone runs before the agreement's conditions
+  are confirmed or the agreement deleted, and the terminal report says in its body that no full
+  quality review was run and why. A resume picks its form the same way as a start, from this start's
+  reason. In a diff review comparison findings go to the comparison reviewer only, and other
+  findings never go to it; a comparison-only resume that inherits visible findings of another
+  perspective adds a reviewer of that perspective to the diff reviews while any visible finding of
+  that perspective, inherited or raised since, is open (`record_only` ones do not count), and the
+  report lists the inherited findings it evaluated. When a plan is written, plan gets
+  `agreement.md` among the specification paths; implement and the fixers sent for findings or
+  conditions get the agreement path, and those fixers also get implement's screen rules, so they
+  take the evidence again and rerun the comparison check after every change to a screen; the fixer
+  making the deleting commit gets the agreement path and the deleting rule (read `removal.md`,
+  remove the agreement path and the paths under **Created**, revert the changes under
+  **Changed**, finish with every project check passing) but not those screen rules, so it takes
+  no evidence again. Comparison findings keep their
+  severity, action and oracle.
+  Cycle commits the reviewer's per-difference judgments into `evidence/` and lists the differences
+  judged outside the agreement in the report. An agreement condition with no screen image goes to
+  a fixer; when implement or a fixer returned that image as one it cannot produce, the reviewer's
+  finding for it is finalized as `record_only`, so the condition stays unverified, the run ends
+  with unverified remaining and is not merged. On convergence, and on unverified remaining when
+  only specification conditions are unverified and the comparison passed, a fixer deletes the
+  agreement path (and the paths under **Created** in its `removal.md`, with the changes under
+  **Changed** reverted) in a commit with every project check passing, and the report names the
+  commit before it as where the evidence is. Unverified remaining with an agreement condition
+  unverified, and the other endings, keep it: the report says it remains, and when the person
+  accepts the rest the main session makes the same deleting commit, reading the same
+  `removal.md`. In the merge conditions, a comparison-only run is judged by its findings file.
+  When the conversation holds no one-line declaration as cycle starts, cycle puts one there as a
+  line the person sees.
+- **BREAKING** `ba0918-brainstorm` — a request that adds, changes or removes a GUI or TUI screen
+  (not a one-shot command's output) now always asks for the affected screens and the navigation
+  between them in rounds, with a flow diagram and a list of what each screen lets the person do,
+  and writes the answers into the specification as requirements; they are never left undecided,
+  delegated, or as a proposal to confirm at approval. What a screen shows (wording, data, order,
+  the condition for showing a row or text) is also written in the specification as requirements,
+  at the granularity the person decided, never as a copy of every label. In the first round in
+  which the request's screens are known, one question shows, for each screen, how far layout and
+  appearance are to be agreed, always as a recommendation grounded in the request's words; a
+  screen with no clue in the request stays at screens and navigation, with that as its reason.
+  Layout or appearance is agreed from a screen sample shown as an image (a saved text screen for a
+  TUI); for appearance the sample is built with the product's rendering technology. Layout and
+  appearance (position, colour, size) never go into the project's specification, and the
+  specification never points at the agreement or a sample: they go into a screen agreement
+  (`visual-check/<name>/agreement.md`, with the samples in `sample/`) that the person approves
+  together with the specification. The specification's approval commit is made on the branch
+  checked out during brainstorm. After approval the main session adds the agreement and samples
+  as the first commit of the work branch, also when the person said "specification only", deletes
+  the drafts in `.agents/tmp/` right after, and passes the agreement path (the directory holding
+  `agreement.md` and `sample/`) with that commit to cycle as an approval commit. With
+  "specification only" it returns the branch name, that commit and the agreement path beside the
+  specification paths, and a later "implement it" runs cycle on that branch. A commit replacing
+  the agreement or a sample after a hand-back is passed to cycle as an approval commit too, and
+  the drafts are deleted the same way. The agreement lives in `visual-check/<name>/` unless the
+  project's instructions give another place; cycle looks there whenever no path is given. A screen
+  agreed to layout gets no comparison check: its success condition is the comparison reviewer
+  judging the built screen's image to match the sample's layout, verified by that reviewer alone.
+  A later
+  request that changes a screen after its sample was deleted starts from the product as it is,
+  with a new sample only for the screens being changed. The one-line declaration before cycle
+  starts is put in the conversation as a line the person sees.
+- **BREAKING** `ba0918-iterate` — a request that changes the screen list or the navigation between
+  screens is no longer a small task, even when the person specified exactly how; it is sent to
+  brainstorm. Changing a screen's layout or appearance exactly as specified still is. A change
+  contradicting what the specification says a screen shows (wording, data, order, the condition
+  for showing it) fails the no-contradiction condition and goes to brainstorm; wording or content
+  the specification does not state, changed or added exactly as specified, stays small when all
+  four conditions hold, and deciding new data or a new display condition is a specification
+  decision. A small task never changes the specification, nor writes a layout or appearance change
+  into it. The verdict line is put in the conversation as a line the person sees before the loop
+  starts. On a branch that still holds a screen agreement, iterate runs the comparison reviewer and
+  deletes the agreement path on convergence as cycle does, that commit not counting against the
+  judgment's file list; its implementer gets the agreement path and implement's screen rules as a
+  fixer does, and only files under the agreement path's `evidence/` may be touched without being in
+  that list, a change adding any other file for the comparison still being handed back. Where
+  the request differs from the agreement, the request wins.
+- **BREAKING** `ba0918-using-workflow` — a change to the screen list or the navigation between
+  screens adds brainstorm. Review is no longer never mandatory: when the work branch holds a screen
+  agreement, cycle launches the comparison reviewer itself, apart from the one-line declaration,
+  whose only reason to add review is still several interdependent change sites. A cycle whose
+  declaration adds no review then runs the comparison reviewer alone. A change contradicting what
+  the specification says a screen shows adds brainstorm too, and a direct edit never changes the
+  specification, not even to record a layout or appearance change made as specified. The
+  one-line declaration is put in the conversation as a line the person sees, before acting.
+
 ## [0.13.0] - 2026-11-29
 
 ### Changed

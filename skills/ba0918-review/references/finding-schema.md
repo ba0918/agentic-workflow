@@ -57,7 +57,7 @@ fills those.
 | `action` | `auto_fix` / `fix_and_verify` / `record_only` (reviewer proposal; caller decides) |
 | `provisional_answer` | only on a finding whose fix needs a judgment about meaning; `answer` and `overturned_if` (reviewer proposal; caller decides). Omitted otherwise |
 | `profile` | `Code` / `Document` / `Skill` |
-| `perspective` | `quality` / `conformance` |
+| `perspective` | `quality` / `conformance` / `comparison` |
 | `oracle.measured` | `fails_now` / `not_run` (unsafe; reason in note) / `not_applicable` (`info`, or no machine can check it; reason and the points a person reads in note) |
 | `status.state` | `open` / `closed`; `closed_reason` is `fixed` or `accepted` |
 | `commits` | commit hashes the fixer reported for this finding |
@@ -65,3 +65,8 @@ fills those.
 | `assumption_attempts` | one per assumption check cycle ran: the round and condition that triggered it, the comparison base then, the stack top-first with `lives_in` `implementation` / `plan` / `specification`, the swapped assumption and its replacement, and `sent_to` `fixer` or `ended`. No per-fix record is kept: which commits addressed which finding lives on the finding |
 
 Diff-review return shape: `{"verdicts": [{"id": 7, "verdict": "still_present"}], "new": [ ...findings... ]}`.
+
+The comparison reviewer also returns a judgment for every difference, as
+`{"findings": [...], "judgments": [...]}` from a full review and with `"judgments"` added to the
+diff-review shape. Each judgment: `{"screen": "settings", "where": "region or coordinates",
+"judgment": "drift" | "outside_agreement", "reason": "..."}`; a `drift` also has its finding.

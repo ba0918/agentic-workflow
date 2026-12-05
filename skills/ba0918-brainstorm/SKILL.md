@@ -128,6 +128,15 @@ interface is decided after it, in a round or not, ask again the same way before 
 nothing decided without asking, do not ask. Listing an unasked command form only as a delegated
 line and going to approval is a counter-example.
 
+### Screens
+
+A **screen request** adds, changes, or removes a GUI screen (web or desktop app) or a TUI screen
+(an app drawing on the whole terminal); a one-shot command's output is an external interface
+instead. Applying none of this to a request for eight new screens because it has no command is a
+counter-example. For a screen request, read `references/screens.md` before the first round: it
+adds questions that are always asked, where shown content is written, a screen agreement,
+and steps at approval.
+
 ## Records
 
 Six kinds, kept in the progress file: agreement, prohibition, undecided (with who decides),
@@ -178,11 +187,15 @@ expensive model-running verification only when the person asks.
 3. Stage the specifications and the glossary change, give the paths, the diff command, the
    judgment points, and every Delegated line decided without asking, not a selection of them —
    the person cannot overturn a line they were not shown. Never give the full text, and never a
-   summary as the thing approved. The person
-   commits or says to. Then delete the progress file.
+   summary as the thing approved. With a screen agreement, also give the paths
+   `references/screens.md` names. The person commits, or says to, on the branch checked out during
+   this brainstorm (the parent); the implementation branch comes after. Then delete the progress
+   file.
 4. Unless the person said "specification only", the main session creates the implementation
    branch and its worktree (the branch named for the specification, or for the topic when several
-   changed), states the one-line declaration in ba0918-using-workflow's form from the approval
-   commit's scope, and starts ba0918-cycle with the specification paths and the approval commit,
+   changed), puts the one-line declaration in ba0918-using-workflow's form, from the approval
+   commit's scope, in the conversation as a line the person sees, and starts ba0918-cycle with the specification paths and the approval commit,
    without waiting for "implement it"; starting cycle without it is a counter-example. With
-   "specification only", return the specification paths and end.
+   "specification only", return the specification paths and end. With a screen agreement, the
+   branch also gets its first commit, "specification only" included, and what goes to cycle or is
+   returned follows `references/screens.md`.

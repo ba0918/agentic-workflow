@@ -8,7 +8,7 @@ instructions list optional seats.
   skill of its own.
 - **How many.** The person's word for this run ("one seat this time", "all seats", "only gpt")
   or the caller's one-line reason overrides the count; otherwise run every seat on the list. The
-  count includes the required quality reviewer and never the conformance reviewer: "one seat"
+  count includes the required quality reviewer and never the conformance or comparison reviewer: "one seat"
   means no optional seat. A word may name seats; a count without names takes optional seats in
   the order the list gives them.
 - **Which reviews.** A review another station runs on its own, not through this skill, gets none.
