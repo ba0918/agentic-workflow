@@ -36,15 +36,15 @@ outside reach · interdependent change sites · what would notice a mistake → 
 
 Reviewers are one per perspective: one, or two when a specification must be matched and no
 machine check sees that match. A single site, independent changes, and mistakes a machine check
-catches all take zero. The line's reason for review is that one only: when the working branch
-holds a screen agreement, ba0918-cycle launches a comparison reviewer itself,
-apart from the line.
+catches all take zero. Several interdependent change sites stay the line's only reason for
+review. Apart from the line, ba0918-cycle launches a comparison reviewer itself when the working
+branch holds a screen agreement.
 
 Three things are never traded away, and machine checks or the cases that stop the person carry
 all three, so none adds a station: secrets and credentials, and publishing, distribution or
 version, go through the project's checks; irreversible, privileged and dangerous targets are one such case.
-Review itself is never mandatory, except that comparison reviewer. With no machine check, add one when that costs less than the
-change; otherwise write "nothing would notice" in the line and go on — reviewers never
+Apart from that comparison reviewer, review itself is never mandatory. With no machine check, add
+a machine check when that costs less than the change; otherwise write "nothing would notice" in the line and go on — reviewers never
 substitute for a missing check.
 
 A review left out can be asked for afterwards: the line is also how the person notices none ran,
