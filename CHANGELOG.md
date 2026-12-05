@@ -55,8 +55,9 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   resume picks its form the same way as a start. In a diff review comparison findings go to the
   comparison reviewer only, and other findings never go to it; a comparison-only resume that inherits open visible
   findings of another perspective adds a reviewer of that perspective to the diff reviews until
-  they are closed. Plan (when one is written), implement and fixers get the agreement and sample
-  paths, and fixers also get implement's screen rules. Comparison findings keep their severity,
+  they are closed. When a plan is written, plan gets `agreement.md` among the specification
+  paths; implement and fixers get the agreement path and its `sample/`, and fixers also get
+  implement's screen rules. Comparison findings keep their severity,
   action and oracle. Cycle commits the reviewer's per-difference judgments into `evidence/` and
   lists the differences judged outside the agreement in the report. An agreement condition with
   no screen image goes to a fixer; when implement or a fixer returned that image as one it cannot
