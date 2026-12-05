@@ -47,7 +47,7 @@ which ran. When the working branch holds a screen agreement (ba0918-cycle's **In
 lives), the caller adds one reviewer on a third perspective, **comparison**, apart from its reason, as
 `references/comparison.md` says; it runs alone only in ba0918-cycle's comparison-only form. Then
 tell the quality and conformance reviewers, in full and diff reviews alike (so the optional seats
-too), that `agreement.md` and `sample/` in the agreement's directory are approved content, never a
+too), that `agreement.md` and `sample/` in the agreement path are approved content, never a
 fix or deletion target.
 Each reviewer prompt is self-contained: target, the text of every applicable profile,
 strength, counterpart, the scope, review items and provisional answers when given, the reviewer rules
@@ -83,7 +83,8 @@ and reporting.
   deletion target. Present before the diff: `record_only`, flagged as absent from the
   specification so the caller can propose adding it there. Verification itself follows the
   deletion rule above instead. Code for a screen's layout and appearance (styles, layouts) traces
-  to that screen's screens-and-navigation requirements: never a deletion target.
+  to that screen's screens-and-navigation or shown-content requirements (what the screen shows:
+  wording, data, order, the condition for showing it): never a deletion target.
 - Review items in your prompt are checked in addition to the profiles.
 - Given a scope, check conformance against its requirements only; a requirement outside it left
   unbuilt is not a finding.

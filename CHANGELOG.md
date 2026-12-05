@@ -26,8 +26,12 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   samples as approved content, never proposing to fix or delete them. The screen agreement
   counts as a specification for the evidence conditions, so the comparison check is not proposed
   for deletion. Code for a screen's layout and appearance traces to that screen's
-  screens-and-navigation requirements and is never proposed for deletion as missing from the
-  specification, with or without a screen agreement.
+  screens-and-navigation requirements or to the specification's requirements on what the screen
+  shows, and is never proposed for deletion as missing from the specification, with or without a
+  screen agreement. The comparison reviewer gets the agreement path (the directory holding
+  `agreement.md` and `sample/`) and the `evidence/` path, reads a TUI's differences as differing
+  cells with their character, colour and emphasis, and never raises the product's reuse of a
+  sample's code as a finding, while still requiring the evidence.
 - **BREAKING** `ba0918-implement` — given a screen agreement's path (the directory holding
   `agreement.md` and the screen samples in `sample/`), it first adds a comparison check for each
   screen agreed to appearance, whatever order a plan gives. The check renders the sample again in
