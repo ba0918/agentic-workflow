@@ -82,7 +82,9 @@ specification diff; what is approved is the content of the files shown. After ap
 session creates the branch, adds the agreement and `sample/`, unchanged, in that place as the
 branch's first commit, and passes that commit, as an approval commit too, and the agreement's path
 to ba0918-cycle. The approval commit on the parent branch never holds them. With
-"specification only", it still creates the branch and that commit, then ends: a sample left in
-`.agents/tmp/` is lost to a later "implement it" in another session. When a brainstorm after a
-hand-back changes the agreement or a sample, the main session adds a commit replacing them on the
-existing branch.
+"specification only", it still creates the branch and that commit, then ends, returning the branch
+name and that commit beside the specification paths; a later "implement it" runs ba0918-cycle on
+that branch, never a new one. A sample left in `.agents/tmp/` is lost to a later "implement it" in
+another session. When a brainstorm after a hand-back changes the agreement or a sample, the main
+session adds a commit replacing them on the existing branch and passes it to ba0918-cycle as an
+approval commit too.

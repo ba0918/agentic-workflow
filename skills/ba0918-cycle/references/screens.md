@@ -1,8 +1,9 @@
 # Screen agreement
 
 Read when the branch holds a screen agreement (at the agreement path SKILL.md's **Inputs** gives),
-at a start and on a resume. It is an approved specification living only on this branch: the commit that added it
-(the branch's first) is an approval commit, so its success conditions are in the scope.
+at a start and on a resume. It is an approved specification living only on this branch: every
+commit that added or replaced it (the first is the branch's first) is an approval commit, so its
+success conditions are in the scope.
 
 ## The comparison reviewer
 

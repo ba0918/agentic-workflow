@@ -18,9 +18,10 @@ except in the cases below.
 
 Required: the approved specification paths (one or more), the approval commit (or commits), and
 the branch with its worktree path. The main session creates the branch and worktree before cycle
-starts; the branch name contains the specification's name (the brainstorm topic's name when
-several changed). When no approval commit is given, the main session finds it in the `git log`
-of the specification paths and passes it; when it cannot, it stops and asks the person.
+starts, reusing the branch brainstorm returned when it already holds a screen agreement; the
+branch name contains the specification's name (the brainstorm topic's name when several changed).
+When no approval commit is given, the main session finds it in the `git log` of the specification
+paths and passes it; when it cannot, it stops and asks the person.
 Optional: round-trip limit (default none: loop until convergence), review strength (the
 person's choice, default `standard`), comparison base (default: merge-base with the branch's
 parent), profiles (default: chosen from changed paths by the review skill's path mapping),
@@ -28,8 +29,8 @@ optional seats (the person's word, such as "one seat this time"; default: the li
 user-scope instructions, as the review skill's **Optional seats** says), review items (what the
 person or caller wants every review to check besides the profiles; default none).
 When the branch holds a screen agreement, the **agreement path** is an input too: the directory
-holding `agreement.md` and `sample/`, passed by brainstorm with the commit that added it. On a
-resume or in iterate, when none is given, it is the place the project's instructions give, else
+holding `agreement.md` and `sample/`, passed by brainstorm with the commits that added or
+replaced it. On a resume or in iterate, when none is given, it is the place the project's instructions give, else
 `visual-check/<name>/` (the name the branch contains). Then read `references/screens.md`: it adds
 a reviewer, a loop form, delegated paths, and a deleting commit.
 
