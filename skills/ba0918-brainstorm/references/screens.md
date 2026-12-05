@@ -30,7 +30,8 @@ reasons, how far layout and appearance are agreed for each screen; they pass it 
 Deciding it and only writing a delegated line ("an internal tool, so appearance is not agreed") is
 a counter-example. When the product's technology cannot render a screen to an image, say in that
 question that appearance cannot be agreed, and why. For a TUI, appearance can be agreed only when
-a tool that saves the screen with its colour and emphasis has been verified in this brainstorm;
+a tool that saves the screen with its colour and emphasis and compares saved screens has been
+verified in this brainstorm;
 otherwise say it cannot. When the person specifies layout or appearance in a round for a screen not
 agreed that far, raise the screen's level and make a screen sample.
 
