@@ -10,6 +10,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 
 ## [Unreleased]
 
+## [0.14.0] - 2026-12-06
+
 ### Changed
 
 - **BREAKING** `ba0918-review` — a working branch that holds a screen agreement
@@ -521,7 +523,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 - Install routes for Claude Code and Codex CLI (plugin marketplace), OpenCode (plugin), APM
   (package manager), and `gh skill` / `npx skills` (copy).
 
-[Unreleased]: https://github.com/ba0918/agentic-workflow/compare/v0.13.0...HEAD
+[Unreleased]: https://github.com/ba0918/agentic-workflow/compare/v0.14.0...HEAD
+[0.14.0]: https://github.com/ba0918/agentic-workflow/compare/v0.13.0...v0.14.0
 [0.13.0]: https://github.com/ba0918/agentic-workflow/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/ba0918/agentic-workflow/compare/v0.11.0...v0.12.0
 [0.11.0]: https://github.com/ba0918/agentic-workflow/compare/v0.10.0...v0.11.0
