@@ -35,14 +35,15 @@ until those findings are closed.
   paths. implement and every fixer get the agreement path and the `sample/` path in it; paste into
   the fixer's prompt the ba0918-implement skill's `references/screens.md` as well.
 - A comparison finding keeps its severity (`warn` or higher), its `fix_and_verify`, and its oracle:
-  the forcing in **Judgment stays here** does not apply to it.
+  the forcing in **Judgment stays here** does not apply to it, except for a missing image below.
 - Write the comparison reviewer's per-difference `judgments` into a list in `evidence/` and commit
   it. Put the differences judged outside the agreement, with their reasons, in the terminal report
   body.
 - An agreement success condition is confirmed only with the built screen's image in `evidence/`.
-  A missing image goes to a fixer like any unchecked condition; one that cannot be produced leaves
-  the condition unverified, so the run ends with unverified remaining, never converged, and is not
-  merged.
+  A missing image goes to a fixer like any unchecked condition. When implement or a fixer returned
+  that screen's image as one it cannot produce, finalize the reviewer's finding for the missing
+  image as `record_only` (open for the terminal report, not visible): the condition stays
+  unverified, so the run ends with unverified remaining, never converged, and is not merged.
 
 ## Deleting the agreement path
 

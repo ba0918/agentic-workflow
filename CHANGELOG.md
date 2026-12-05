@@ -59,8 +59,9 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   paths, and fixers also get implement's screen rules. Comparison findings keep their severity,
   action and oracle. Cycle commits the reviewer's per-difference judgments into `evidence/` and
   lists the differences judged outside the agreement in the report. An agreement condition with
-  no screen image goes to a fixer; one whose image cannot be produced stays unverified, so the run
-  ends with unverified remaining and is not merged. On convergence, unless an agreement condition
+  no screen image goes to a fixer; when implement or a fixer returned that image as one it cannot
+  produce, the reviewer's finding for it is kept as `record_only`, so the condition stays
+  unverified, the run ends with unverified remaining and is not merged. On convergence, unless an agreement condition
   is unverified, a fixer deletes the agreement's directory (and the paths outside it in
   implement's committed list, with the listed changes reverted) in a commit with every project
   check passing, and the report names the commit before it as where the evidence is; other
