@@ -81,7 +81,9 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   screens is no longer a small task, even when the person specified exactly how; it is sent to
   brainstorm. Changing a screen's layout or appearance exactly as specified still is. On a branch
   that still holds a screen agreement, iterate runs the comparison reviewer and deletes
-  the agreement's directory on convergence as cycle does, and where the request differs from the agreement
+  the agreement's directory on convergence as cycle does; its implementer gets the agreement,
+  the samples and implement's screen rules as a fixer does, and may retake the images in
+  `evidence/` without them being in the judgment's file list. Where the request differs from the agreement
   the request wins.
 - **BREAKING** `ba0918-using-workflow` — a change to the screen list or the navigation between
   screens adds brainstorm. Review is no longer never mandatory: when the work branch holds a screen
