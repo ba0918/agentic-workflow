@@ -54,8 +54,8 @@ specification is a counter-example. They go in the **screen agreement**, written
 agreed to layout or appearance; with screens and navigation only, there is none.
 
 The screen agreement is approved like a specification but lives only on the working branch, as
-`agreement.md` in the place the project's instructions give, else in `visual-check/<name>/` (the
-name the branch contains), beside `sample/` holding the samples' code and the images shown. Draft both in
+`agreement.md` in the agreement path (the ba0918-cycle skill's **Inputs** says where it is),
+beside `sample/` holding the samples' code and the images shown. Draft both in
 `.agents/tmp/` until approval. For each screen:
 
 ```markdown
