@@ -17,10 +17,10 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   screen) gets one more reviewer on a third perspective, comparison, whatever the caller's reason
   says. It reads the agreement, the screen samples the person saw, and the images of the built
   screens with the pixel differences, and judges every difference as a drift to fix or outside
-  the agreement. A drift is a `Code` finding of at least `warn` with `fix_and_verify`, raised at
-  `light` strength too; a difference outside the agreement is returned with its reason in a new
-  `judgments` list instead of as a finding. A screen with no image in `evidence/` is raised as a
-  comparison finding, never judged matched. Findings gain the perspective value `comparison`, and
+  the agreement. A drift is a `Code` finding of at least `warn` with `fix_and_verify`; a
+  difference outside the agreement is returned with its reason in a new `judgments` list instead
+  of as a finding. A screen with no image in `evidence/` is raised as a comparison finding, never
+  judged matched. Every comparison finding is raised at `light` strength too. Findings gain the perspective value `comparison`, and
   the comparison reviewer is never an optional seat or counted among them. Everything in the
   agreement's directory is outside the quality and conformance reviewers' and optional seats'
   target: the agreement and samples are approved content, never fixed or deleted, and the

@@ -95,7 +95,8 @@ and reporting.
   `security` candidates, is mandatory; a review that could not complete that coverage is not
   successful — say so and name what blocked it.
 - `light` covers only `security` and `critical` candidates, but still covers what the profile
-  lists under "light review still checks" and a comparison drift.
+  lists under "light review still checks" and every comparison finding (a drift and a screen with
+  no image).
 - A diff review returns, for every open finding it was given, `still_present` or
   `no_longer_visible`, plus any new findings introduced by the diff. Serious regressions
   introduced by fixes are findings; unrelated minor observations are `info` findings, which the
