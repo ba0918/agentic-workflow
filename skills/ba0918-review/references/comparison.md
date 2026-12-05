@@ -1,0 +1,31 @@
+# Comparison perspective
+
+Read by the caller when the working branch holds a **screen agreement**
+(`visual-check/<name>/agreement.md`); paste it into the comparison reviewer's prompt with the
+paths of the agreement, `sample/`, and `evidence/`.
+
+**Comparison** checks that the built screens match what the person agreed: the screen agreement
+and its screen samples. The baseline is the images in `sample/`, the ones the person saw (or the
+re-rendered image implement reported as a provisional answer). Read the agreement, those images,
+and what implement put in `evidence/`: an image of each built screen (a TUI: the screen saved as
+text) and, for a screen agreed to appearance, the pixel differences the comparison check found.
+You check the agreement's success conditions only, never the specification's requirements. A
+screen with no image in `evidence/` cannot be compared: say so, and never judge it matched.
+
+- **Appearance.** Every place the comparison check marks as different gets a judgment: a drift to
+  fix, or outside the agreement (placeholder content the agreement lists, or something it does not
+  cover). A pixel-exact match is not required. Counter-examples: comparing the two images by eye in
+  place of the check's differences; leaving a difference without a judgment.
+- **Layout.** No pixel differences exist; compare the built screen's image with the sample and
+  judge whether the layout matches.
+- Where the request you were given differs from the agreement, the request wins: those differences
+  are outside the agreement.
+- Compare only with the samples on this branch; an earlier sample in history is never the
+  baseline.
+
+A drift to fix is a finding: profile `Code`, perspective `comparison`, severity `warn` or higher,
+action `fix_and_verify`, raised at `light` strength too. Its oracle: re-run the comparison check
+and the difference is gone or judged outside the agreement (layout: the re-taken image judged
+again). A difference judged outside the agreement is not a finding: return it, with its reason,
+in `judgments` (`references/finding-schema.md`). Comparison passes when every difference has a
+judgment and no drift remains. In a diff review, judge again from the re-taken evidence.

@@ -10,6 +10,20 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 
 ## [Unreleased]
 
+### Changed
+
+- **BREAKING** `ba0918-review` — a working branch that holds a screen agreement
+  (`visual-check/<name>/agreement.md`, the layout or appearance the person agreed for a GUI or TUI
+  screen) gets one more reviewer on a third perspective, comparison, whatever the caller's reason
+  says. It reads the agreement, the screen samples the person saw, and the images of the built
+  screens with the pixel differences, and judges every difference as a drift to fix or outside
+  the agreement. A drift is a `Code` finding of at least `warn` with `fix_and_verify`, raised at
+  `light` strength too; a difference outside the agreement is returned with its reason in a new
+  `judgments` list instead of as a finding. Findings gain the perspective value `comparison`, and
+  the comparison reviewer is never an optional seat or counted among them. The screen agreement
+  counts as a specification for the evidence conditions, so the comparison check and the code
+  for a screen's layout and appearance are not proposed for deletion.
+
 ## [0.13.0] - 2026-11-29
 
 ### Changed
