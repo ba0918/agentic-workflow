@@ -30,21 +30,22 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   screens-and-navigation requirements and is never proposed for deletion as missing from the
   specification, with or without a screen agreement.
 - **BREAKING** `ba0918-implement` — given a screen agreement and its screen samples, it first
-  adds a comparison check for each screen agreed to appearance: the product's screen rendered with
-  the sample's content and size in the same environment, compared with the sample image by machine,
-  with the pixel differences written to `evidence/`. The check reports differences and is not a
-  failing-first test, and comes first whatever order a plan gives. It then builds the screens and puts an image of every built screen in
-  `evidence/` (a saved text screen for a TUI), taken again after every change, with the comparison check rerun so the pixel differences are
-  regenerated. A condition with no
-  image is returned unverified; judging the differences is left to the comparison reviewer. The
-  check first renders the sample again in the working environment: the baseline is the sample
-  image the person saw, and when the re-rendered one does not match, the re-rendered image is kept
-  in `evidence/`, used as the baseline and reported as a provisional answer, as are the capture and comparison
-  tools chosen. Everything the comparison needs stays in the agreement's directory or in reported
-  paths, and a list of those paths and of any other lasting change, with how to revert it, is
-  committed in the agreement's directory, so whoever deletes the comparison later can read it.
+  adds a comparison check for each screen agreed to appearance, whatever order a plan gives. The
+  check renders the sample again in the working environment, renders the product's screen with the
+  sample's content and size in that same environment, compares the two by machine, and writes the
+  pixel differences to `evidence/`. The baseline is the sample image the person saw; when the
+  re-rendered sample does not match it, the re-rendered image is kept in `evidence/`, used as the
+  baseline and reported as a provisional answer, as are the capture and comparison tools chosen.
+  The check reports differences and is not a failing-first test. It then builds the screens and
+  puts an image of every built screen in `evidence/` (a saved text screen for a TUI), taken again
+  after every change with the comparison check rerun so the pixel differences are regenerated.
+  Only a condition whose image cannot be produced is returned unverified, with why; judging the
+  differences is left to the comparison reviewer. Everything the comparison needs stays in the
+  agreement's directory or in reported paths, and a list of those paths and of any other lasting
+  change, with how to revert it, is committed in the agreement's directory, so whoever deletes the
+  comparison later can read it.
 - **BREAKING** `ba0918-cycle` — when the branch holds a screen agreement, cycle takes its path,
-  counts the commit that added it as an approval commit, and launches a comparison reviewer in
+  counts every commit that added or replaced it as an approval commit, and launches a comparison reviewer in
   every full and diff review apart from the caller's one-line reason. When the reason adds no
   review, cycle now runs a third form, comparison only: the comparison reviewer alone, with a
   findings file and the diff loop, but no quality reviewer, no optional seats and no second full
@@ -54,17 +55,18 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   resume picks its form the same way as a start. In a diff review each open finding is judged by
   the reviewer of its own perspective; a comparison-only resume that inherits open visible
   findings of another perspective adds a reviewer of that perspective to the diff reviews until
-  they are closed. Plan (when one is written), implement and fixers get the
-  agreement and sample paths, and fixers also get implement's screen rules. Comparison findings keep their severity,
+  they are closed. Plan (when one is written), implement and fixers get the agreement and sample
+  paths, and fixers also get implement's screen rules. Comparison findings keep their severity,
   action and oracle. Cycle commits the reviewer's per-difference judgments into `evidence/` and
   lists the differences judged outside the agreement in the report. An agreement condition with
-  no screen image stays unverified, so the run is not merged. On convergence, unless an agreement
-  condition is unverified, a fixer deletes the agreement's directory (and the paths outside it in
+  no screen image goes to a fixer; one whose image cannot be produced stays unverified, so the run
+  ends with unverified remaining and is not merged. On convergence, unless an agreement condition
+  is unverified, a fixer deletes the agreement's directory (and the paths outside it in
   implement's committed list, with the listed changes reverted) in a commit with every project
-  check passing, and the report names the commit
-  before it as where the evidence is; other endings keep it until the person accepts the rest, and then the main session makes the
-  same deleting commit, reading the same list. In
-  the merge conditions, a comparison-only run is judged by its findings file.
+  check passing, and the report names the commit before it as where the evidence is; other
+  endings keep it until the person accepts the rest, and then the main session makes the same
+  deleting commit, reading the same list. In the merge conditions, a comparison-only run is judged
+  by its findings file.
 - **BREAKING** `ba0918-brainstorm` — a request that adds, changes or removes a GUI or TUI screen
   (not a one-shot command's output) now always asks for the affected screens and the navigation
   between them in rounds, with a flow diagram and a list of what each screen lets the person do,
@@ -86,10 +88,10 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 - **BREAKING** `ba0918-iterate` — a request that changes the screen list or the navigation between
   screens is no longer a small task, even when the person specified exactly how; it is sent to
   brainstorm. Changing a screen's layout or appearance exactly as specified still is. On a branch
-  that still holds a screen agreement, iterate runs the comparison reviewer and deletes
-  the agreement's directory on convergence as cycle does; its implementer gets the agreement,
-  the samples and implement's screen rules as a fixer does, and may retake the images in
-  `evidence/` without them being in the judgment's file list. Where the request differs from the agreement
+  that still holds a screen agreement, iterate runs the comparison reviewer and deletes the
+  agreement's directory on convergence as cycle does; its implementer gets the agreement, the
+  samples and implement's screen rules as a fixer does, and may retake the images in `evidence/`
+  without them being in the judgment's file list. Where the request differs from the agreement,
   the request wins.
 - **BREAKING** `ba0918-using-workflow` — a change to the screen list or the navigation between
   screens adds brainstorm. Review is no longer never mandatory: when the work branch holds a screen
