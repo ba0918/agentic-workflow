@@ -105,6 +105,10 @@ Placeholder content: list row text, account name
 - Verification: the comparison check in check/, and the comparison reviewer
 ```
 
+A screen agreed to layout gets no comparison check: its success condition is that the comparison
+reviewer judges the built screen's image to match the sample's layout, and its verification names
+the comparison reviewer alone.
+
 ## Approval and the branch
 
 Ask approval for the agreement and the sample images, giving their paths, together with the

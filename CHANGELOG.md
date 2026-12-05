@@ -111,7 +111,10 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   specification paths, and a later "implement it" runs cycle on that branch. A commit replacing
   the agreement or a sample after a hand-back is passed to cycle as an approval commit too, and
   the drafts are deleted the same way. The agreement lives in `visual-check/<name>/` unless the
-  project's instructions give another place; cycle looks there whenever no path is given. A later
+  project's instructions give another place; cycle looks there whenever no path is given. A screen
+  agreed to layout gets no comparison check: its success condition is the comparison reviewer
+  judging the built screen's image to match the sample's layout, verified by that reviewer alone.
+  A later
   request that changes a screen after its sample was deleted starts from the product as it is,
   with a new sample only for the screens being changed. The one-line declaration before cycle
   starts is put in the conversation as a line the person sees.
