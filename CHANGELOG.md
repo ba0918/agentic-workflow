@@ -71,9 +71,10 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   perspective adds a reviewer of that perspective to the diff reviews while any visible finding of
   that perspective, inherited or raised since, is open (`record_only` ones do not count), and the
   report lists the inherited findings it evaluated. When a plan is written, plan gets
-  `agreement.md` among the specification paths; implement and fixers get the agreement path, and
-  fixers also get implement's screen rules and are told to take the evidence again and rerun the
-  comparison check after every change. Comparison findings keep their severity, action and oracle.
+  `agreement.md` among the specification paths; implement and the fixers sent for findings or
+  conditions get the agreement path, and those fixers also get implement's screen rules, so they
+  take the evidence again and rerun the comparison check after every change to a screen; the fixer
+  making the deleting commit gets only the path to delete. Comparison findings keep their severity, action and oracle.
   Cycle commits the reviewer's per-difference judgments into `evidence/` and lists the differences
   judged outside the agreement in the report. An agreement condition with no screen image goes to
   a fixer; when implement or a fixer returned that image as one it cannot produce, the reviewer's

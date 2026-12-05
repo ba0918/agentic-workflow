@@ -36,9 +36,10 @@ report then also lists the inherited findings that reviewer evaluated.
 ## Delegations and findings
 
 - When a plan is written, plan gets `agreement.md` in the agreement path among the specification
-  paths. implement and every fixer get the agreement path; paste into the fixer's prompt the
-  ba0918-implement skill's `references/screens.md` and tell it to take the evidence again and
-  rerun the comparison check (where there is one) after every change it makes.
+  paths. implement and every fixer sent for findings or conditions get the agreement path; paste
+  into that fixer's prompt the ba0918-implement skill's `references/screens.md`, whose
+  **Evidence** rule sets when evidence is taken again. The fixer making the deleting commit gets
+  only the path to delete, never that reference.
 - A comparison finding keeps its severity (`warn` or higher), its `fix_and_verify`, and its oracle:
   the forcing in **Judgment stays here** does not apply to it, except for the missing-image
   finding of a screen whose image was returned as impossible to produce (below).
