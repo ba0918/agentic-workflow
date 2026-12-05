@@ -134,7 +134,7 @@ A **screen request** adds, changes, or removes a GUI screen (web or desktop app)
 (an app drawing on the whole terminal); a one-shot command's output is an external interface
 instead. Applying none of this to a request for eight new screens because it has no command is a
 counter-example. For a screen request, read `references/screens.md` before the first round: it
-adds questions that are always asked, where what a screen shows is written, a screen agreement,
+adds questions that are always asked, where shown content is written, a screen agreement,
 and steps at approval.
 
 ## Records

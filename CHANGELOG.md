@@ -32,7 +32,7 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   `agreement.md` and `sample/`) and the `evidence/` path, reads a TUI's differences as differing
   cells with their character, colour and emphasis, and never raises the product's reuse of a
   sample's code as a finding, while still requiring the evidence.
-- **BREAKING** `ba0918-implement` — given a screen agreement's path (the directory holding
+- **BREAKING** `ba0918-implement` — given the agreement path (the directory holding
   `agreement.md` and the screen samples in `sample/`), it first adds a comparison check for each
   screen agreed to appearance, whatever order a plan gives. The check renders the sample again in
   the working environment, renders the product's screen with the sample's content and size in that
