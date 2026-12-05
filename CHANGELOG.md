@@ -37,8 +37,9 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   image is returned unverified; judging the differences is left to the comparison reviewer. The
   baseline is the sample image the person saw; when re-rendering it here does not match, the
   re-rendered image is used and reported as a provisional answer, as are the capture and comparison
-  tools chosen. Everything the comparison needs stays in the agreement's directory or in reported paths, with
-  how to revert any other lasting change, so the comparison can be deleted later.
+  tools chosen. Everything the comparison needs stays in the agreement's directory or in reported
+  paths, and a list of those paths and of any other lasting change, with how to revert it, is
+  committed in the agreement's directory, so whoever deletes the comparison later can read it.
 - **BREAKING** `ba0918-cycle` — when the branch holds a screen agreement, cycle takes its path,
   counts the commit that added it as an approval commit, and launches a comparison reviewer in
   every full and diff review apart from the caller's one-line reason. When the reason adds no
@@ -55,9 +56,11 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   action and oracle. Cycle commits the reviewer's per-difference judgments into `evidence/` and
   lists the differences judged outside the agreement in the report. An agreement condition with
   no screen image stays unverified, so the run is not merged. On convergence, unless an agreement
-  condition is unverified, a fixer deletes the agreement's directory (and the paths the comparison needed
-  outside it) in a commit with every project check passing, and the report names the commit
-  before it as where the evidence is; other endings keep it until the person accepts the rest. In
+  condition is unverified, a fixer deletes the agreement's directory (and the paths outside it in
+  implement's committed list, with the listed changes reverted) in a commit with every project
+  check passing, and the report names the commit
+  before it as where the evidence is; other endings keep it until the person accepts the rest, and then the main session makes the
+  same deleting commit, reading the same list. In
   the merge conditions, a comparison-only run is judged by its findings file.
 - **BREAKING** `ba0918-brainstorm` — a request that adds, changes or removes a GUI or TUI screen
   (not a one-shot command's output) now always asks for the affected screens and the navigation

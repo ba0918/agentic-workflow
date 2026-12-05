@@ -45,9 +45,12 @@ until those findings are closed.
 
 ## Deleting the agreement path
 
-On ending 1, unless an agreement success condition is unverified, delegate to a fixer, under its
-contract, a commit deleting the agreement path and the paths implement reported outside it, with the
-reported changes reverted and every project check passing afterwards; then write the terminal
-report, naming the commit before the deletion as where the evidence is. Other endings, and an
-unverified agreement condition, keep the agreement path; the report says it remains, and when the
-person accepts the rest the main session adds the deleting commit.
+The deleting commit removes the agreement path and the paths outside it in the list implement
+committed there, reverts the other lasting changes that list names, and is done only when every
+project check passes afterwards; whoever makes it reads that list.
+
+On ending 1, unless an agreement success condition is unverified, delegate that commit to a
+fixer, under its contract; then write the terminal report, naming the commit before the deletion
+as where the evidence is. Other endings, and an unverified agreement condition, keep the agreement
+path; the report says it remains, and when the person accepts the rest the main session makes the
+deleting commit the same way.

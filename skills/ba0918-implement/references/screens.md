@@ -36,6 +36,6 @@ return the condition unverified with why.
 ## Keeping it removable
 
 Everything added for the comparison stays inside the agreement's directory or in paths you report.
-Report every path outside it the check needs, and any lasting change elsewhere (a dependency
-added, test configuration) with how to revert it. Asked to delete the agreement's directory: delete it and
-the reported paths, revert the reported changes, and finish when every project check passes.
+Commit, inside the agreement's directory, a list of every path outside it the check needs and of
+any lasting change elsewhere (a dependency added, test configuration) with how to revert it, and
+report the same in your return: whoever deletes the directory later reads that list.
