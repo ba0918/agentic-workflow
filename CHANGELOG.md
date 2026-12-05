@@ -28,21 +28,24 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   for deletion. Code for a screen's layout and appearance traces to that screen's
   screens-and-navigation requirements and is never proposed for deletion as missing from the
   specification, with or without a screen agreement.
-- **BREAKING** `ba0918-implement` — given a screen agreement and its screen samples, it first
-  adds a comparison check for each screen agreed to appearance, whatever order a plan gives. The
-  check renders the sample again in the working environment, renders the product's screen with the
-  sample's content and size in that same environment, compares the two by machine, and writes the
-  pixel differences to `evidence/`. The baseline is the sample image the person saw; when the
-  re-rendered sample does not match it, the re-rendered image is kept in `evidence/`, used as the
-  baseline and reported as a provisional answer, as are the capture and comparison tools chosen.
-  The check reports differences and is not a failing-first test. It then builds the screens and
-  puts an image of every built screen in `evidence/` (a saved text screen for a TUI), taken again
-  after every change with the comparison check rerun so the pixel differences are regenerated.
-  Only a condition whose image cannot be produced is returned unverified, with why; judging the
-  differences is left to the comparison reviewer. Everything the comparison needs stays in the
-  agreement's directory or in reported paths, and a list of those paths and of any other lasting
-  change, with how to revert it, is committed in the agreement's directory, so whoever deletes the
-  comparison later can read it.
+- **BREAKING** `ba0918-implement` — given a screen agreement's path (the directory holding
+  `agreement.md` and the screen samples in `sample/`), it first adds a comparison check for each
+  screen agreed to appearance, whatever order a plan gives. The check renders the sample again in
+  the working environment, renders the product's screen with the sample's content and size in that
+  same environment, compares the two by machine, and writes the pixel differences to `evidence/`
+  (for a TUI, each differing cell with its character, colour and emphasis differences). The
+  baseline is the sample image the person saw; when the re-rendered sample does not match it, the
+  re-rendered image is kept in `evidence/`, used as the baseline and reported as a provisional
+  answer, as are the capture and comparison tools chosen. The check reports differences and is not
+  a failing-first test. It then builds the screens and puts an image of every built screen in
+  `evidence/` (a saved text screen for a TUI), taken again after every change with the comparison
+  check rerun so the differences are regenerated. The product may reuse a sample's code by copying
+  it into the product, but never refers to files under the agreement path, and reuse never skips
+  the comparison. Only a condition whose image cannot be produced is returned unverified, with
+  why; judging the differences is left to the comparison reviewer. Everything the comparison needs
+  stays in the agreement path or in reported paths, and a list of those paths and of any other
+  lasting change, with how to revert it, is committed in the agreement path, so whoever deletes
+  the comparison later can read it.
 - **BREAKING** `ba0918-cycle` — when the branch holds a screen agreement, cycle takes its path
   (the directory holding `agreement.md` and `sample/`, in `visual-check/<name>/` unless the
   project's instructions give another place, looked up there when no path is passed), counts every

@@ -1,14 +1,15 @@
 # Screen agreement
 
-Read when you were given a screen agreement's path. The agreement is an approved specification living only on this branch: its
-success conditions are in your scope. Each screen in it is agreed to **layout** or to **appearance**.
+Read when you were given an agreement path (the directory holding `agreement.md` and `sample/`).
+The agreement is an approved specification living only on this branch: its success conditions
+are in your scope. Each screen in it is agreed to **layout** or to **appearance**.
 
 ## Order
 
-1. Add the comparison check under `check/` in the agreement's directory, for screens agreed to
+1. Add the comparison check under `check/` in the agreement path, for screens agreed to
    appearance only, and commit it.
 2. Build the screens.
-3. Put the evidence in `evidence/` in the agreement's directory and commit it.
+3. Put the evidence in `evidence/` in the agreement path and commit it.
 
 This order holds whatever order a plan gives.
 
@@ -23,11 +24,21 @@ For each screen agreed to appearance, the check does these in order:
 2. Render the product's screen with the same content as the sample — the same display data and
    the same size — in that same environment, and capture it.
 3. Compare the capture with the baseline by machine and write the pixel differences to
-   `evidence/`.
+   `evidence/`. For a TUI, compare the saved text screens and write each differing cell with its
+   character, colour, and emphasis differences; for a TUI, "pixel differences" everywhere means
+   these cell differences. Giving only the positions of differing cells is a counter-example.
 
 It is a check that reports differences, not a test made to fail and then pass: no RED → GREEN.
 Choose the capture and comparison tools for this project and report the choice as a provisional
 answer.
+
+## Reusing the sample's code
+
+The product may reuse a sample's code (styles, structure) by copying it into the product. The
+product never refers to files under the agreement path: they are deleted at convergence. Product
+styles that load the sample's CSS from the agreement path, so the screen breaks after the deleting
+commit, are a counter-example. Reuse never skips the comparison: the evidence, and for appearance
+the comparison check, are produced as for any screen.
 
 ## Evidence
 
@@ -41,7 +52,7 @@ return the condition unverified with why.
 
 ## Keeping it removable
 
-Everything added for the comparison stays inside the agreement's directory or in paths you report.
-Commit, inside the agreement's directory, a list of every path outside it the check needs and of
+Everything added for the comparison stays inside the agreement path or in paths you report.
+Commit, inside the agreement path, a list of every path outside it the check needs and of
 any lasting change elsewhere (a dependency added, test configuration) with how to revert it, and
-report the same in your return: whoever deletes the directory later reads that list.
+report the same in your return: whoever deletes the agreement path later reads that list.
