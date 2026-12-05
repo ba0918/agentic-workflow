@@ -10,7 +10,9 @@ re-rendered one in `evidence/` that implement reported as a provisional answer).
 and what implement put in `evidence/`: an image of each built screen (a TUI: the screen saved as
 text) and, for a screen agreed to appearance, the pixel differences the comparison check found.
 You check the agreement's success conditions only, never the specification's requirements. A
-screen with no image in `evidence/` cannot be compared: say so, and never judge it matched.
+screen with no image in `evidence/` cannot be compared: never judge it matched; raise it as a
+comparison finding (profile `Code`, severity `warn`, action `fix_and_verify`, oracle: the image
+exists in `evidence/` and has been judged).
 
 - **Appearance.** Every place the comparison check marks as different gets a judgment: a drift to
   fix, or outside the agreement (placeholder content the agreement lists, or something it does not
