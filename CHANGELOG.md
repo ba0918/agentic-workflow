@@ -20,7 +20,10 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   the agreement. A drift is a `Code` finding of at least `warn` with `fix_and_verify`, raised at
   `light` strength too; a difference outside the agreement is returned with its reason in a new
   `judgments` list instead of as a finding. Findings gain the perspective value `comparison`, and
-  the comparison reviewer is never an optional seat or counted among them. The screen agreement
+  the comparison reviewer is never an optional seat or counted among them. Everything in the
+  agreement's directory is outside the quality and conformance reviewers' and optional seats'
+  target: the agreement and samples are approved content, never fixed or deleted, and the
+  comparison check and evidence are read by the comparison reviewer only. The screen agreement
   counts as a specification for the evidence conditions, so the comparison check is not proposed
   for deletion. Code for a screen's layout and appearance traces to that screen's
   screens-and-navigation requirements and is never proposed for deletion as missing from the
