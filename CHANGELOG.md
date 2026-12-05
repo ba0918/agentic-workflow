@@ -72,21 +72,30 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   (not a one-shot command's output) now always asks for the affected screens and the navigation
   between them in rounds, with a flow diagram and a list of what each screen lets the person do,
   and writes the answers into the specification as requirements; they are never left undecided,
-  delegated, or as a proposal to confirm at approval. In the first round after the screens are
-  known, it shows, with reasons, how far layout and appearance are to be agreed. Layout or
-  appearance is agreed from a screen sample shown as an image (a saved text screen for a TUI);
-  for appearance the sample is built with the product's rendering technology. These never go into
-  the project's specification: they go into a screen agreement
+  delegated, or as a proposal to confirm at approval. What a screen shows (wording, data, order,
+  the condition for showing a row or text) is also written in the specification as requirements,
+  at the granularity the person decided, never as a copy of every label. In the first round in
+  which the request's screens are known, one question shows, for each screen, how far layout and
+  appearance are to be agreed, always as a recommendation grounded in the request's words; a
+  screen with no clue in the request stays at screens and navigation, with that as its reason.
+  Layout or appearance is agreed from a screen sample shown as an image (a saved text screen for a
+  TUI); for appearance the sample is built with the product's rendering technology. Layout and
+  appearance (position, colour, size) never go into the project's specification, and the
+  specification never points at the agreement or a sample: they go into a screen agreement
   (`visual-check/<name>/agreement.md`, with the samples in `sample/`) that the person approves
-  together with the specification. After approval the main session adds the agreement and samples
-  as the first commit of the work branch, also when the person said "specification only", and
-  passes that commit to cycle as an approval commit, with the agreement's path. With
-  "specification only" it returns the branch name, that commit and the agreement's path beside the
-  specification paths,
-  and a later "implement it" runs cycle on that branch. A commit replacing the agreement or a
-  sample after a hand-back is passed to cycle as an approval commit too. The agreement lives
-  in `visual-check/<name>/` unless the project's instructions give another place; cycle looks
-  there whenever no path is given.
+  together with the specification. The specification's approval commit is made on the branch
+  checked out during brainstorm. After approval the main session adds the agreement and samples
+  as the first commit of the work branch, also when the person said "specification only", deletes
+  the drafts in `.agents/tmp/` right after, and passes the agreement path (the directory holding
+  `agreement.md` and `sample/`) with that commit to cycle as an approval commit. With
+  "specification only" it returns the branch name, that commit and the agreement path beside the
+  specification paths, and a later "implement it" runs cycle on that branch. A commit replacing
+  the agreement or a sample after a hand-back is passed to cycle as an approval commit too, and
+  the drafts are deleted the same way. The agreement lives in `visual-check/<name>/` unless the
+  project's instructions give another place; cycle looks there whenever no path is given. A later
+  request that changes a screen after its sample was deleted starts from the product as it is,
+  with a new sample only for the screens being changed. The one-line declaration before cycle
+  starts is put in the conversation as a line the person sees.
 - **BREAKING** `ba0918-iterate` — a request that changes the screen list or the navigation between
   screens is no longer a small task, even when the person specified exactly how; it is sent to
   brainstorm. Changing a screen's layout or appearance exactly as specified still is. On a branch
