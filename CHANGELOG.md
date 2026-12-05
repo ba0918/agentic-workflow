@@ -124,8 +124,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   deletes the agreement path on convergence as cycle does, that commit not counting against the
   judgment's file list; its implementer gets the agreement path and implement's screen rules as a
   fixer does, and only files under the agreement path's `evidence/` may be touched without being in
-  that list, any other file added for the comparison still being handed back. Where the request
-  differs from the agreement, the request wins.
+  that list, a change adding any other file for the comparison still being handed back. Where
+  the request differs from the agreement, the request wins.
 - **BREAKING** `ba0918-using-workflow` — a change to the screen list or the navigation between
   screens adds brainstorm. Review is no longer never mandatory: when the work branch holds a screen
   agreement, cycle launches the comparison reviewer itself, apart from the one-line declaration,
