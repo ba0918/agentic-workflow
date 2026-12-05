@@ -50,6 +50,19 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   outside it) in a commit with every project check passing, and the report names the commit
   before it as where the evidence is; other endings keep it until the person accepts the rest. In
   the merge conditions, a comparison-only run is judged by its findings file.
+- **BREAKING** `ba0918-brainstorm` — a request that adds, changes or removes a GUI or TUI screen
+  (not a one-shot command's output) now always asks for the affected screens and the navigation
+  between them in rounds, with a flow diagram and a list of what each screen lets the person do,
+  and writes the answers into the specification as requirements; they are never left undecided,
+  delegated, or as a proposal to confirm at approval. In the first round after the screens are
+  known, it shows, with reasons, how far layout and appearance are to be agreed. Layout or
+  appearance is agreed from a screen sample shown as an image (a saved text screen for a TUI);
+  for appearance the sample is built with the product's rendering technology. These never go into
+  the project's specification: they go into a screen agreement
+  (`visual-check/<name>/agreement.md`, with the samples in `sample/`) that the person approves
+  together with the specification. After approval the main session adds the agreement and samples
+  as the first commit of the work branch, also when the person said "specification only", and
+  passes that commit to cycle as an approval commit.
 
 ## [0.13.0] - 2026-11-29
 
