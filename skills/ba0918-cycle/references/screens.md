@@ -16,8 +16,11 @@ reviewer receives only comparison findings, and the other reviewers never receiv
 **Comparison-only form**, when the caller's reason added no review: step 2 launches the comparison
 reviewer alone and a findings file is created; its visible findings go through step 3's diff loop,
 the comparison reviewer looking again after each fix. No quality reviewer, no optional seats, no
-step 4. The comparison reviewer confirms the agreement's success conditions only; the
-specification's are confirmed from implement's and fixers' results, as in a run with no review.
+step 4. Only the agreement's success conditions and comparison findings use the findings file,
+the diff loop, and the assumption check. The specification's success conditions take a run with
+no review's path in full: one unmet goes to a fixer as a condition without a finding ID and is
+confirmed from the fixer's results, the same one unmet twice ends the run as no progress at once
+(ending 3), and "run more" sends it to a fixer again.
 The terminal report says in its body, never under **look here first**, "no quality review was run"
 and why the reason added none.
 

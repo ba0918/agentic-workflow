@@ -44,8 +44,9 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   every full and diff review apart from the caller's one-line reason. When the reason adds no
   review, cycle now runs a third form, comparison only: the comparison reviewer alone, with a
   findings file and the diff loop, but no quality reviewer, no optional seats and no second full
-  review; the specification's success conditions are still confirmed from the implementer's
-  results, and the terminal report says in its body that no quality review was run and why. A
+  review; the specification's success conditions follow the path of a run with no review in full
+  (an unmet one goes to a fixer without a finding ID, and the same one unmet twice ends the run as
+  no progress), and the terminal report says in its body that no quality review was run and why. A
   resume picks its form the same way as a start. In a diff review each open finding is judged by
   the reviewer of its own perspective; a comparison-only resume that inherits open visible
   findings of another perspective adds a reviewer of that perspective to the diff reviews until
