@@ -9,7 +9,9 @@ success conditions are in the scope.
 
 Every full review and every diff review gets one comparison reviewer (the ba0918-review skill's
 `references/comparison.md`, read before the first review), whatever the caller's reason says: the
-reason does not name it. Give it the agreement, `sample/`, and `evidence/` paths.
+reason does not name it. Give it the agreement, `sample/`, and `evidence/` paths. In a diff
+review each open finding gets its verdict from the reviewer of its own perspective: the comparison
+reviewer receives only comparison findings, and the other reviewers never receive those.
 
 **Comparison-only form**, when the caller's reason added no review: step 2 launches the comparison
 reviewer alone and a findings file is created; its visible findings go through step 3's diff loop,
@@ -20,7 +22,9 @@ The terminal report says in its body, never under **look here first**, "no quali
 and why the reason added none.
 
 On a resume, the form is decided as at a start, from this start's reason and the agreement on the
-branch; the findings file does not record it. Inherited open findings are evaluated either way.
+branch; the findings file does not record it. On a comparison-only resume that inherits open
+visible findings of another perspective, a reviewer of that perspective joins the diff reviews
+until those findings are closed.
 
 ## Delegations and findings
 

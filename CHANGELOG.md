@@ -46,7 +46,10 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   findings file and the diff loop, but no quality reviewer, no optional seats and no second full
   review; the specification's success conditions are still confirmed from the implementer's
   results, and the terminal report says in its body that no quality review was run and why. A
-  resume picks its form the same way as a start. Implement and fixers get the agreement and sample
+  resume picks its form the same way as a start. In a diff review each open finding is judged by
+  the reviewer of its own perspective; a comparison-only resume that inherits open visible
+  findings of another perspective adds a reviewer of that perspective to the diff reviews until
+  they are closed. Implement and fixers get the agreement and sample
   paths, and fixers also get implement's screen rules. Comparison findings keep their severity,
   action and oracle. Cycle commits the reviewer's per-difference judgments into `evidence/` and
   lists the differences judged outside the agreement in the report. An agreement condition with
