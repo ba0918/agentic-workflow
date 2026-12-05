@@ -34,7 +34,7 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   image is returned unverified; judging the differences is left to the comparison reviewer. The
   baseline is the sample image the person saw; when re-rendering it here does not match, the
   re-rendered image is used and reported as a provisional answer, as are the capture and comparison
-  tools chosen. Everything the comparison needs stays in `visual-check/` or in reported paths, with
+  tools chosen. Everything the comparison needs stays in the agreement's directory or in reported paths, with
   how to revert any other lasting change, so the comparison can be deleted later.
 - **BREAKING** `ba0918-cycle` — when the branch holds a screen agreement, cycle takes its path,
   counts the commit that added it as an approval commit, and launches a comparison reviewer in
@@ -48,7 +48,7 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   action and oracle. Cycle commits the reviewer's per-difference judgments into `evidence/` and
   lists the differences judged outside the agreement in the report. An agreement condition with
   no screen image stays unverified, so the run is not merged. On convergence, unless an agreement
-  condition is unverified, a fixer deletes `visual-check/` (and the paths the comparison needed
+  condition is unverified, a fixer deletes the agreement's directory (and the paths the comparison needed
   outside it) in a commit with every project check passing, and the report names the commit
   before it as where the evidence is; other endings keep it until the person accepts the rest. In
   the merge conditions, a comparison-only run is judged by its findings file.
@@ -64,12 +64,14 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   (`visual-check/<name>/agreement.md`, with the samples in `sample/`) that the person approves
   together with the specification. After approval the main session adds the agreement and samples
   as the first commit of the work branch, also when the person said "specification only", and
-  passes that commit to cycle as an approval commit.
+  passes that commit to cycle as an approval commit, with the agreement's path. The agreement lives
+  in `visual-check/<name>/` unless the project's instructions give another place; cycle looks
+  there on a resume or in iterate when no path is given.
 - **BREAKING** `ba0918-iterate` — a request that changes the screen list or the navigation between
   screens is no longer a small task, even when the person specified exactly how; it is sent to
   brainstorm. Changing a screen's layout or appearance exactly as specified still is. On a branch
   that still holds a screen agreement, iterate runs the comparison reviewer and deletes
-  `visual-check/` on convergence as cycle does, and where the request differs from the agreement
+  the agreement's directory on convergence as cycle does, and where the request differs from the agreement
   the request wins.
 - **BREAKING** `ba0918-using-workflow` — a change to the screen list or the navigation between
   screens adds brainstorm. Review is no longer never mandatory: when the work branch holds a screen

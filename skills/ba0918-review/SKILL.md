@@ -43,8 +43,8 @@ specification if one exists.
 Launch one reviewer, with the **quality** perspective (the target on its own terms). Add a second,
 with the **conformance** perspective (against the counterpart), only when a counterpart exists and
 no machine check sees that match. Two perspectives are never the default; the caller's reason names
-which ran. When the working branch holds a screen agreement (`visual-check/<name>/agreement.md`),
-the caller adds one reviewer on a third perspective, **comparison**, apart from its reason, as
+which ran. When the working branch holds a screen agreement (ba0918-cycle's **Inputs** says where it
+lives), the caller adds one reviewer on a third perspective, **comparison**, apart from its reason, as
 `references/comparison.md` says; it runs alone only in ba0918-cycle's comparison-only form.
 Each reviewer prompt is self-contained: target, the text of every applicable profile,
 strength, counterpart, the scope, review items and provisional answers when given, the reviewer rules

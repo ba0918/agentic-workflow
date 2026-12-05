@@ -1,7 +1,7 @@
 # Screen agreement
 
-Read when the branch holds a screen agreement (`visual-check/<name>/agreement.md`), at a start and
-on a resume. It is an approved specification living only on this branch: the commit that added it
+Read when the branch holds a screen agreement (at the agreement path SKILL.md's **Inputs** gives),
+at a start and on a resume. It is an approved specification living only on this branch: the commit that added it
 (the branch's first) is an approval commit, so its success conditions are in the scope.
 
 ## The comparison reviewer
@@ -23,7 +23,7 @@ branch; the findings file does not record it. Inherited open findings are evalua
 
 ## Delegations and findings
 
-- implement and every fixer get the agreement path and the `sample/` path; paste into the fixer's
+- implement and every fixer get the agreement path and the `sample/` path in it; paste into the fixer's
   prompt the ba0918-implement skill's `references/screens.md` as well.
 - A comparison finding keeps its severity (`warn` or higher), its `fix_and_verify`, and its oracle:
   the forcing in **Judgment stays here** does not apply to it.
@@ -35,11 +35,11 @@ branch; the findings file does not record it. Inherited open findings are evalua
   the condition unverified, so the run ends with unverified remaining, never converged, and is not
   merged.
 
-## Deleting `visual-check/`
+## Deleting the agreement path
 
 On ending 1, unless an agreement success condition is unverified, delegate to a fixer, under its
-contract, a commit deleting `visual-check/` and the paths implement reported outside it, with the
+contract, a commit deleting the agreement path and the paths implement reported outside it, with the
 reported changes reverted and every project check passing afterwards; then write the terminal
 report, naming the commit before the deletion as where the evidence is. Other endings, and an
-unverified agreement condition, keep `visual-check/`; the report says it remains, and when the
+unverified agreement condition, keep the agreement path; the report says it remains, and when the
 person accepts the rest the main session adds the deleting commit.

@@ -27,8 +27,11 @@ parent), profiles (default: chosen from changed paths by the review skill's path
 optional seats (the person's word, such as "one seat this time"; default: the list in their
 user-scope instructions, as the review skill's **Optional seats** says), review items (what the
 person or caller wants every review to check besides the profiles; default none).
-When the branch holds a screen agreement (`visual-check/<name>/agreement.md`), read
-`references/screens.md`: it adds a reviewer, a loop form, delegated paths, and a deleting commit.
+When the branch holds a screen agreement, the **agreement path** is an input too: the directory
+holding `agreement.md` and `sample/`, passed by brainstorm with the commit that added it. On a
+resume or in iterate, when none is given, it is the place the project's instructions give, else
+`visual-check/<name>/` (the name the branch contains). Then read `references/screens.md`: it adds
+a reviewer, a loop form, delegated paths, and a deleting commit.
 
 The caller's one-line reason, in ba0918-using-workflow's form, is an input too. When the
 conversation holds none as cycle starts, state it now in that form, from the approval commit's
@@ -269,7 +272,7 @@ reviews that do not directly follow a fix does not count either.
 
 On ending 1 (unverified remaining included), when a plan was written, add a commit on the branch
 that deletes it, then write the terminal report: the merge target never gets the plan, and git
-history keeps it. Other endings keep it for the next run. `visual-check/` follows
+history keeps it. Other endings keep it for the next run. The agreement path follows
 `references/screens.md` instead.
 
 Endings 2–4 add to the terminal report the choice "run more or accept the rest and finish" and

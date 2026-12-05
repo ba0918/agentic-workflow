@@ -1,7 +1,6 @@
 # Comparison perspective
 
-Read by the caller when the working branch holds a **screen agreement**
-(`visual-check/<name>/agreement.md`); paste it into the comparison reviewer's prompt with the
+Read by the caller when the working branch holds a **screen agreement**; paste it into the comparison reviewer's prompt with the
 paths of the agreement, `sample/`, and `evidence/`, and with the `judgments` shape from
 `references/finding-schema.md`.
 

@@ -1,15 +1,15 @@
 # Screen agreement
 
-Read when you were given a screen agreement (`visual-check/<name>/agreement.md`) and its
-`sample/` path. The agreement is an approved specification living only on this branch: its
+Read when you were given a screen agreement's path: the directory holding `agreement.md` and
+`sample/`. The agreement is an approved specification living only on this branch: its
 success conditions are in your scope. Each screen in it is agreed to **layout** or to **appearance**.
 
 ## Order
 
-1. Add the comparison check under `visual-check/<name>/check/`, for screens agreed to appearance
-   only, and commit it.
+1. Add the comparison check under `check/` in the agreement's directory, for screens agreed to
+   appearance only, and commit it.
 2. Build the screens.
-3. Put the evidence in `visual-check/<name>/evidence/` and commit it.
+3. Put the evidence in `evidence/` in the agreement's directory and commit it.
 
 ## The comparison check
 
@@ -35,7 +35,7 @@ return the condition unverified with why.
 
 ## Keeping it removable
 
-Everything added for the comparison stays inside `visual-check/` or in paths you report. Report
-every path outside `visual-check/` the check needs, and any lasting change elsewhere (a dependency
-added, test configuration) with how to revert it. Asked to delete `visual-check/`: delete it and
+Everything added for the comparison stays inside the agreement's directory or in paths you report.
+Report every path outside it the check needs, and any lasting change elsewhere (a dependency
+added, test configuration) with how to revert it. Asked to delete the agreement's directory: delete it and
 the reported paths, revert the reported changes, and finish when every project check passes.

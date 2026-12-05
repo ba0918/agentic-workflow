@@ -54,9 +54,9 @@ change a screen as specified. Writing "this screen looks like the sample in this
 specification is a counter-example. They go in the **screen agreement**, written when any screen is
 agreed to layout or appearance; with screens and navigation only, there is none.
 
-The screen agreement is approved like a specification but lives only on the working branch, at
-`visual-check/<name>/agreement.md` (the name the branch contains; a place the project's instructions
-give wins), beside `sample/` holding the samples' code and the images shown. Draft both in
+The screen agreement is approved like a specification but lives only on the working branch, as
+`agreement.md` in the place the project's instructions give, else in `visual-check/<name>/` (the
+name the branch contains), beside `sample/` holding the samples' code and the images shown. Draft both in
 `.agents/tmp/` until approval. For each screen:
 
 ```markdown
@@ -79,9 +79,9 @@ Placeholder content: list row text, account name
 
 Ask approval for the agreement and the sample images, giving their paths, together with the
 specification diff; what is approved is the content of the files shown. After approval the main
-session creates the branch, adds the agreement and `sample/`, unchanged, under
-`visual-check/<name>/` as the branch's first commit, and passes that commit to ba0918-cycle as an
-approval commit too. The approval commit on the parent branch never holds them. With
+session creates the branch, adds the agreement and `sample/`, unchanged, in that place as the
+branch's first commit, and passes that commit, as an approval commit too, and the agreement's path
+to ba0918-cycle. The approval commit on the parent branch never holds them. With
 "specification only", it still creates the branch and that commit, then ends: a sample left in
 `.agents/tmp/` is lost to a later "implement it" in another session. When a brainstorm after a
 hand-back changes the agreement or a sample, the main session adds a commit replacing them on the

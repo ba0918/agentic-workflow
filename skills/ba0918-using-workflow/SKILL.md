@@ -37,7 +37,7 @@ outside reach · interdependent change sites · what would notice a mistake → 
 Reviewers are one per perspective: one, or two when a specification must be matched and no
 machine check sees that match. A single site, independent changes, and mistakes a machine check
 catches all take zero. The line's reason for review is that one only: when the working branch
-holds a screen agreement (`visual-check/`), ba0918-cycle launches a comparison reviewer itself,
+holds a screen agreement, ba0918-cycle launches a comparison reviewer itself,
 apart from the line.
 
 Three things are never traded away, and machine checks or the cases that stop the person carry
