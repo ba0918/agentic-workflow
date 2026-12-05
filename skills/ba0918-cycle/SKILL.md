@@ -30,9 +30,10 @@ user-scope instructions, as the review skill's **Optional seats** says), review 
 person or caller wants every review to check besides the profiles; default none).
 When the branch holds a screen agreement, the **agreement path** is an input too: the directory
 holding `agreement.md` and `sample/`, passed by brainstorm with the commits that added or
-replaced it. On a resume or in iterate, when none is given, it is the place the project's instructions give, else
-`visual-check/<name>/` (the name the branch contains). Then read `references/screens.md`: it adds
-a reviewer, a loop form, delegated paths, and a deleting commit.
+replaced it. When none is given (a resume, iterate, a later "implement it", a direct call), it
+is the place the project's instructions give, else `visual-check/<name>/` (the name the branch
+contains). Then read `references/screens.md`: it adds a reviewer, a loop form, delegated paths,
+and a deleting commit.
 
 The caller's one-line reason, in ba0918-using-workflow's form, is an input too. When the
 conversation holds none as cycle starts, state it now in that form, from the approval commit's

@@ -80,11 +80,12 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   together with the specification. After approval the main session adds the agreement and samples
   as the first commit of the work branch, also when the person said "specification only", and
   passes that commit to cycle as an approval commit, with the agreement's path. With
-  "specification only" it returns the branch name and that commit beside the specification paths,
+  "specification only" it returns the branch name, that commit and the agreement's path beside the
+  specification paths,
   and a later "implement it" runs cycle on that branch. A commit replacing the agreement or a
   sample after a hand-back is passed to cycle as an approval commit too. The agreement lives
   in `visual-check/<name>/` unless the project's instructions give another place; cycle looks
-  there on a resume or in iterate when no path is given.
+  there whenever no path is given.
 - **BREAKING** `ba0918-iterate` — a request that changes the screen list or the navigation between
   screens is no longer a small task, even when the person specified exactly how; it is sent to
   brainstorm. Changing a screen's layout or appearance exactly as specified still is. On a branch

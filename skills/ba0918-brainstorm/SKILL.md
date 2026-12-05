@@ -194,5 +194,5 @@ expensive model-running verification only when the person asks.
    commit's scope, and starts ba0918-cycle with the specification paths and the approval commit,
    without waiting for "implement it"; starting cycle without it is a counter-example. With
    "specification only", return the specification paths and end. With a screen agreement, the
-   branch also gets its first commit, "specification only" included, as `references/screens.md`
-   says.
+   branch also gets its first commit, "specification only" included, and what goes to cycle or is
+   returned follows `references/screens.md`.
