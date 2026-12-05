@@ -29,15 +29,18 @@ optional seats (the person's word, such as "one seat this time"; default: the li
 user-scope instructions, as the review skill's **Optional seats** says), review items (what the
 person or caller wants every review to check besides the profiles; default none).
 When the branch holds a screen agreement, the **agreement path** is an input too: the directory
-holding `agreement.md` and `sample/`, passed by brainstorm with the commits that added or
-replaced it. When none is given (a resume, iterate, a later "implement it", a direct call), it
-is the place the project's instructions give, else `visual-check/<name>/` (the name the branch
-contains). Then read `references/screens.md`: it adds a reviewer, a loop form, delegated paths,
-and a deleting commit.
+holding `agreement.md` and `sample/`, at the place the project's instructions give, else
+`visual-check/<name>/` (the name the branch contains). Brainstorm writes the agreement there and
+passes that path with the commits that added or replaced it; a start given no path (a resume,
+iterate, a later "implement it", a direct call) looks in the same place. Those commits are
+approval commits; when they are not at hand, the main session finds them in the agreement path's
+history on the branch: the commits that add or change `agreement.md` or `sample/`, never one that
+touches only `check/` or `evidence/`, nor the deleting commit. Then read `references/screens.md`:
+it adds a reviewer, a loop form, delegated paths, and a deleting commit.
 
 The caller's one-line reason, in ba0918-using-workflow's form, is an input too. When the
-conversation holds none as cycle starts, state it now in that form, from the approval commit's
-scope, before step 1; never start the loop without it.
+conversation holds none as cycle starts, put it there now in that form, from the approval commit's
+scope, as a line the person sees, before step 1; never start the loop without it.
 
 Cycle runs only what the caller's one-line reason named: how many reviewer perspectives a review
 launches is the review skill's gate, and a second full review happens only under step 4's
@@ -53,7 +56,7 @@ review's counterpart — never an index or an unrelated specification. A plan, w
 to implement uninterpreted.
 The findings file is `.agents/artifacts/reviews/<branch>.json` (a `/` in the branch name is a
 directory). If it already exists this is a resume, run with review whatever this start's reason
-says (with a screen agreement, in the form `references/screens.md` gives): keep its findings and
+says (with a screen agreement, the form `references/screens.md` gives instead): keep its findings and
 continue round numbers from the inherited maximum; leaving inherited visible findings unevaluated
 as a run without review is a counter-example. Ending 3's three
 streaks — `still_present` two rounds running, the count comparison twice, new findings near a fix

@@ -43,31 +43,39 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   agreement's directory or in reported paths, and a list of those paths and of any other lasting
   change, with how to revert it, is committed in the agreement's directory, so whoever deletes the
   comparison later can read it.
-- **BREAKING** `ba0918-cycle` — when the branch holds a screen agreement, cycle takes its path,
-  counts every commit that added or replaced it as an approval commit, and launches a comparison reviewer in
-  every full and diff review apart from the caller's one-line reason. When the reason adds no
-  review, cycle now runs a third form, comparison only: the comparison reviewer alone, with a
-  findings file and the diff loop, but no quality reviewer, no optional seats and no second full
-  review; the specification's success conditions follow the path of a run with no review in full
-  (an unmet one goes to a fixer without a finding ID, and the same one unmet twice ends the run as
-  no progress), and the terminal report says in its body that no quality review was run and why. A
-  resume picks its form the same way as a start. In a diff review comparison findings go to the
-  comparison reviewer only, and other findings never go to it; a comparison-only resume that inherits open visible
-  findings of another perspective adds a reviewer of that perspective to the diff reviews until
-  they are closed. When a plan is written, plan gets `agreement.md` among the specification
-  paths; implement and fixers get the agreement path and its `sample/`, and fixers also get
-  implement's screen rules. Comparison findings keep their severity,
-  action and oracle. Cycle commits the reviewer's per-difference judgments into `evidence/` and
-  lists the differences judged outside the agreement in the report. An agreement condition with
-  no screen image goes to a fixer; when implement or a fixer returned that image as one it cannot
-  produce, the reviewer's finding for it is kept as `record_only`, so the condition stays
-  unverified, the run ends with unverified remaining and is not merged. On convergence, unless an agreement condition
-  is unverified, a fixer deletes the agreement's directory (and the paths outside it in
-  implement's committed list, with the listed changes reverted) in a commit with every project
-  check passing, and the report names the commit before it as where the evidence is; other
-  endings keep it until the person accepts the rest, and then the main session makes the same
-  deleting commit, reading the same list. In the merge conditions, a comparison-only run is judged
-  by its findings file.
+- **BREAKING** `ba0918-cycle` — when the branch holds a screen agreement, cycle takes its path
+  (the directory holding `agreement.md` and `sample/`, in `visual-check/<name>/` unless the
+  project's instructions give another place, looked up there when no path is passed), counts every
+  commit that added or replaced it as an approval commit (found, when not at hand, from that
+  path's history as the commits that add or change `agreement.md` or `sample/`), and launches a
+  comparison reviewer in every full and diff review apart from the caller's one-line reason. When
+  the reason adds no review, cycle now runs a third form, comparison only: the comparison reviewer
+  alone, with a findings file and the diff loop, but no quality reviewer, no optional seats and no
+  second full review; the specification's success conditions follow the path of a run with no
+  review in full (an unmet one goes to a fixer without a finding ID, and the same one unmet twice
+  ends the run as no progress), and the terminal report says in its body that no full quality
+  review was run and why. A resume picks its form the same way as a start, from this start's
+  reason. In a diff review comparison findings go to the comparison reviewer only, and other
+  findings never go to it; a comparison-only resume that inherits visible findings of another
+  perspective adds a reviewer of that perspective to the diff reviews while any visible finding of
+  that perspective, inherited or raised since, is open (`record_only` ones do not count), and the
+  report lists the inherited findings it evaluated. When a plan is written, plan gets
+  `agreement.md` among the specification paths; implement and fixers get the agreement path, and
+  fixers also get implement's screen rules and are told to take the evidence again and rerun the
+  comparison check after every change. Comparison findings keep their severity, action and oracle.
+  Cycle commits the reviewer's per-difference judgments into `evidence/` and lists the differences
+  judged outside the agreement in the report. An agreement condition with no screen image goes to
+  a fixer; when implement or a fixer returned that image as one it cannot produce, the reviewer's
+  finding for it is finalized as `record_only`, so the condition stays unverified, the run ends
+  with unverified remaining and is not merged. On convergence, and on unverified remaining when
+  only specification conditions are unverified and the comparison passed, a fixer deletes the
+  agreement path (and the paths outside it in implement's committed list, with the listed changes
+  reverted) in a commit with every project check passing, and the report names the commit before
+  it as where the evidence is; an unverified agreement condition and the other endings keep it
+  until the person accepts the rest, and then the main session makes the same deleting commit,
+  reading the same list. In the merge conditions, a comparison-only run is judged by its findings
+  file. When the conversation holds no one-line declaration as cycle starts, cycle puts one there
+  as a line the person sees.
 - **BREAKING** `ba0918-brainstorm` — a request that adds, changes or removes a GUI or TUI screen
   (not a one-shot command's output) now always asks for the affected screens and the navigation
   between them in rounds, with a flow diagram and a list of what each screen lets the person do,
