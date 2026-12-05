@@ -50,9 +50,11 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   it into the product, but never refers to files under the agreement path, and reuse never skips
   the comparison. Only a condition whose image cannot be produced is returned unverified, with
   why; judging the differences is left to the comparison reviewer. Everything the comparison needs
-  stays in the agreement path or in reported paths, and a list of those paths and of any other
-  lasting change, with how to revert it, is committed in the agreement path, so whoever deletes
-  the comparison later can read it.
+  stays in the agreement path or in reported paths, and `removal.md` is always committed in the
+  agreement path, even when empty, and kept current: under **Created** the paths outside the
+  agreement path created only for the comparison, which the deleting commit removes, and under
+  **Changed** the existing files changed for it, each with how to revert the change. Files the
+  check only reads are never listed.
 - **BREAKING** `ba0918-cycle` — when the branch holds a screen agreement, cycle takes its path
   (the directory holding `agreement.md` and `sample/`, in `visual-check/<name>/` unless the
   project's instructions give another place, looked up there when no path is passed), counts every
@@ -76,18 +78,19 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   `agreement.md` among the specification paths; implement and the fixers sent for findings or
   conditions get the agreement path, and those fixers also get implement's screen rules, so they
   take the evidence again and rerun the comparison check after every change to a screen; the fixer
-  making the deleting commit gets only the path to delete. Comparison findings keep their severity, action and oracle.
+  making the deleting commit gets only the path to delete. Comparison findings keep their
+  severity, action and oracle.
   Cycle commits the reviewer's per-difference judgments into `evidence/` and lists the differences
   judged outside the agreement in the report. An agreement condition with no screen image goes to
   a fixer; when implement or a fixer returned that image as one it cannot produce, the reviewer's
   finding for it is finalized as `record_only`, so the condition stays unverified, the run ends
   with unverified remaining and is not merged. On convergence, and on unverified remaining when
   only specification conditions are unverified and the comparison passed, a fixer deletes the
-  agreement path (and the paths outside it in implement's committed list, with the listed changes
-  reverted) in a commit with every project check passing, and the report names the commit before
+  agreement path (and the paths under **Created** in its `removal.md`, with the changes under
+  **Changed** reverted) in a commit with every project check passing, and the report names the commit before
   it as where the evidence is; an unverified agreement condition and the other endings keep it
   until the person accepts the rest, and then the main session makes the same deleting commit,
-  reading the same list. In the merge conditions, a comparison-only run is judged by its findings
+  reading the same `removal.md`. In the merge conditions, a comparison-only run is judged by its findings
   file. When the conversation holds no one-line declaration as cycle starts, cycle puts one there
   as a line the person sees.
 - **BREAKING** `ba0918-brainstorm` — a request that adds, changes or removes a GUI or TUI screen

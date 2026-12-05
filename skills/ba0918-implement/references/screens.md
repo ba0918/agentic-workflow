@@ -53,6 +53,13 @@ return the condition unverified with why.
 ## Keeping it removable
 
 Everything added for the comparison stays inside the agreement path or in paths you report.
-Commit, inside the agreement path, a list of every path outside it the check needs and of
-any lasting change elsewhere (a dependency added, test configuration) with how to revert it, and
-report the same in your return: whoever deletes the agreement path later reads that list.
+Commit `removal.md` in the agreement path, always, even when both its parts are empty, and keep it
+current with every later change:
+
+- **Created**: each path outside the agreement path created only for the comparison. The deleting
+  commit removes them.
+- **Changed**: each existing file changed for the comparison (a dependency added, test
+  configuration), with how to revert the change.
+
+Files the check only reads are never listed. Report the same in your return: whoever deletes the
+agreement path later reads that file.

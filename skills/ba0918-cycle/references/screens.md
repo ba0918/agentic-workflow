@@ -58,9 +58,10 @@ report then also lists the inherited findings that reviewer evaluated.
 
 ## Deleting the agreement path
 
-The deleting commit removes the agreement path and the paths outside it in the list implement
-committed there, reverts the other lasting changes that list names, and is done only when every
-project check passes afterwards; whoever makes it reads that list.
+Whoever makes the deleting commit reads `removal.md` in the agreement path (the ba0918-implement
+skill's `references/screens.md` defines it). The commit removes the agreement path and the paths
+under **Created**, reverts each change under **Changed** as written there, and is done only when
+every project check passes afterwards.
 
 On ending 1, delegate that commit to a fixer, under its contract, then write the terminal report,
 naming the commit before the deletion as where the evidence is. With unverified remaining this
