@@ -28,7 +28,8 @@ A **small task** meets all four; file count is irrelevant.
 
 1. One reading: the implementer writes the diff without choosing one.
 2. No specification decision: no new input kind, acceptance boundary, or error handling is
-   decided for the first time by this task.
+   decided for the first time by this task. A change to the screen list or the navigation between
+   screens fails this even when made exactly as the person specified.
 3. If a specification exists, no contradiction with it.
 4. The impact is readable: the judgment enumerates every file to change (files to be created included;
    for code, the tests the implementer adds test-first are among them) in a closed list — no "there
@@ -38,7 +39,9 @@ A **small task** meets all four; file count is irrelevant.
 
 Undecidable on 1 or 4: not small. Thirty files in one spelling fix: small. A rename whose callers
 all enumerate and change mechanically: small; four enumerated but one needing a choice on its return
-value: not readable. "Make the error message clearer": one reading only with wording given.
+value: not readable. "Make the error message clearer": one reading only with wording given. "Make
+the settings screen a tab of the project screen" changes navigation: condition 2. "Move the deploy
+button to the top right and make it red", as specified: small when all four hold.
 
 The four conditions are judged here by default: this session already holds the context a judge
 would re-read, so it enumerates the impact itself and records the verdict in one line. Delegate a
@@ -95,6 +98,7 @@ substitutions apply:
 | "run more" re-entering at step 1 when requirements or plan steps remain | always the diff loop |
 | the specification paths and scope in review delegations | the specification paths and the request, both |
 | ending 4 (a hand-back to brainstorm, or the assumption check ending on a contradiction) and its "run more or accept the rest" choice | the destination is the guidance table's; the choice is not offered — the report (as in Out above) adds the hand-back reason and the guidance, and the person restarts with a new request holding their answer |
+| a screen agreement on the branch (the comparison reviewer, the commit deleting `visual-check/`) | applies as written while the branch still holds one |
 | any other word meaning the received specification or scope (building the scope, unplanned changes) | the request (out-of-request changes); sentences about the plan (do not interpret it, a contradiction with it, the commit deleting it) do not apply — there is no plan |
 
 The **implementer** is cycle's fixer contract pasted in full with the two sentences, the request

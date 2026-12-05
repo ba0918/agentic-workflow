@@ -63,6 +63,12 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   together with the specification. After approval the main session adds the agreement and samples
   as the first commit of the work branch, also when the person said "specification only", and
   passes that commit to cycle as an approval commit.
+- **BREAKING** `ba0918-iterate` — a request that changes the screen list or the navigation between
+  screens is no longer a small task, even when the person specified exactly how; it is sent to
+  brainstorm. Changing a screen's layout or appearance exactly as specified still is. On a branch
+  that still holds a screen agreement, iterate runs the comparison reviewer and deletes
+  `visual-check/` on convergence as cycle does, and where the request differs from the agreement
+  the request wins.
 
 ## [0.13.0] - 2026-11-29
 
