@@ -30,7 +30,9 @@ A **small task** meets all four; file count is irrelevant.
 2. No specification decision: no new input kind, acceptance boundary, or error handling is
    decided for the first time by this task. A change to the screen list or the navigation between
    screens fails this even when made exactly as the person specified.
-3. If a specification exists, no contradiction with it.
+3. If a specification exists, no contradiction with it. A change contradicting what the
+   specification says a screen shows (a **shown-content** requirement: wording, data, order, the
+   condition for showing a row or text) fails this, even when made exactly as the person specified.
 4. The impact is readable: the judgment enumerates every file to change (files to be created included;
    for code, the tests the implementer adds test-first are among them) in a closed list — no "there
    may be others"; never a count — and says what changes in each without judgment (attached per
@@ -39,12 +41,28 @@ A **small task** meets all four; file count is irrelevant.
 
 Undecidable on 1 or 4: not small. Thirty files in one spelling fix: small. A rename whose callers
 all enumerate and change mechanically: small; four enumerated but one needing a choice on its return
-value: not readable. "Make the error message clearer": one reading only with wording given. "Make
-the settings screen a tab of the project screen" changes navigation: condition 2. "Move the deploy
-button to the top right and make it red", as specified: small when all four hold.
+value: not readable. "Make the error message clearer": one reading only with wording given, and
+then condition 3 if the specification states the current wording as a requirement. "Make the
+settings screen a tab of the project screen" changes navigation: condition 2. "Move the deploy
+button to the top right and make it red", as specified: small when all four hold. With the
+specification saying rows with a missed clock-in show "Check", changing "Check" to "Missed":
+condition 3, to brainstorm. Wording the specification does not state (the back button's label set
+to "To list") or content it does not state (a "Last clock-in" column) changed or added exactly as
+specified: small when all four hold. Deciding new data to show, or a new condition for showing
+it, is a specification decision: condition 2. "Add some useful column to the list" leaves the
+data to the implementer: not small.
+
+A small task never changes the specification, and neither does a direct edit: only brainstorm
+does. A layout or appearance change made as specified is not written there either (writing the
+deploy button's new position into the specification is a counter-example), and wording or content
+added where the specification is silent lives only in the product's code; when the person wants
+it kept as a requirement, the next brainstorm on that screen writes it. Changing the "Check"
+wording in a small task while rewriting the specification to match is a counter-example.
 
 The four conditions are judged here by default: this session already holds the context a judge
-would re-read, so it enumerates the impact itself and records the verdict in one line. Delegate a
+would re-read, so it enumerates the impact itself and gives the verdict in one line, put in the
+conversation as a line the person sees before the loop starts; starting the loop without it, or
+showing it after implementing, is a counter-example. Delegate a
 read-only **judge** (not an investigation, which starts from a symptom) only when the enumeration
 cannot be closed — condition 4 in doubt — and say so; a judge over a closed enumeration is a
 counter-example. When delegated, the prompt is self-contained: the request; the worktree
@@ -98,7 +116,7 @@ substitutions apply:
 | "run more" re-entering at step 1 when requirements or plan steps remain | always the diff loop |
 | the specification paths and scope in review delegations | the specification paths and the request, both |
 | ending 4 (a hand-back to brainstorm, or the assumption check ending on a contradiction) and its "run more or accept the rest" choice | the destination is the guidance table's; the choice is not offered — the report (as in Out above) adds the hand-back reason and the guidance, and the person restarts with a new request holding their answer |
-| a screen agreement on the branch (the comparison reviewer, the commit deleting the agreement path) | applies as written while the branch still holds one; the implementer (and this session when it implements) gets the agreement path, the `sample/` path in it, and the ba0918-implement skill's `references/screens.md` as a fixer does, and files under the agreement's `evidence/` are outside the enumeration cap; where the request differs from the agreement, the request wins — no contradiction for condition 3 or a hand-back |
+| a screen agreement on the branch (the comparison reviewer, the commit deleting the agreement path) | applies as written while the branch still holds one; the implementer (and this session when it implements) gets the agreement path and the ba0918-implement skill's `references/screens.md` as a fixer does. Only files under the agreement path's `evidence/` are outside the enumeration cap: any other file added for the comparison (the comparison check included) that the enumeration lacks is handed back as a file outside it. The commit deleting the agreement path at convergence is the loop's own step, not counted in the enumeration. Where the request differs from the agreement, the request wins — no contradiction for condition 3 or a hand-back |
 | any other word meaning the received specification or scope (building the scope, unplanned changes) | the request (out-of-request changes); sentences about the plan (do not interpret it, a contradiction with it, the commit deleting it) do not apply — there is no plan |
 
 The **implementer** is cycle's fixer contract pasted in full with the two sentences, the request

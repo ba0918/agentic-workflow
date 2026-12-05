@@ -113,12 +113,19 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   starts is put in the conversation as a line the person sees.
 - **BREAKING** `ba0918-iterate` — a request that changes the screen list or the navigation between
   screens is no longer a small task, even when the person specified exactly how; it is sent to
-  brainstorm. Changing a screen's layout or appearance exactly as specified still is. On a branch
-  that still holds a screen agreement, iterate runs the comparison reviewer and deletes the
-  agreement's directory on convergence as cycle does; its implementer gets the agreement, the
-  samples and implement's screen rules as a fixer does, and may retake the images in `evidence/`
-  without them being in the judgment's file list. Where the request differs from the agreement,
-  the request wins.
+  brainstorm. Changing a screen's layout or appearance exactly as specified still is. A change
+  contradicting what the specification says a screen shows (wording, data, order, the condition
+  for showing it) fails the no-contradiction condition and goes to brainstorm; wording or content
+  the specification does not state, changed or added exactly as specified, stays small when all
+  four conditions hold, and deciding new data or a new display condition is a specification
+  decision. A small task never changes the specification, nor writes a layout or appearance change
+  into it. The verdict line is put in the conversation as a line the person sees before the loop
+  starts. On a branch that still holds a screen agreement, iterate runs the comparison reviewer and
+  deletes the agreement path on convergence as cycle does, that commit not counting against the
+  judgment's file list; its implementer gets the agreement path and implement's screen rules as a
+  fixer does, and only files under the agreement path's `evidence/` may be touched without being in
+  that list, any other file added for the comparison still being handed back. Where the request
+  differs from the agreement, the request wins.
 - **BREAKING** `ba0918-using-workflow` — a change to the screen list or the navigation between
   screens adds brainstorm. Review is no longer never mandatory: when the work branch holds a screen
   agreement, cycle launches the comparison reviewer itself, apart from the one-line declaration,
