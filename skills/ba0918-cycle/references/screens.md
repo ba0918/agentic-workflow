@@ -31,8 +31,9 @@ until those findings are closed.
 
 ## Delegations and findings
 
-- implement and every fixer get the agreement path and the `sample/` path in it; paste into the fixer's
-  prompt the ba0918-implement skill's `references/screens.md` as well.
+- plan (when one is written, the agreement path among the specification paths), implement, and
+  every fixer get the agreement path and the `sample/` path in it; paste into the fixer's prompt
+  the ba0918-implement skill's `references/screens.md` as well.
 - A comparison finding keeps its severity (`warn` or higher), its `fix_and_verify`, and its oracle:
   the forcing in **Judgment stays here** does not apply to it.
 - Write the comparison reviewer's per-difference `judgments` into a list in `evidence/` and commit

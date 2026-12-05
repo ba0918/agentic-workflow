@@ -32,7 +32,7 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   adds a comparison check for each screen agreed to appearance: the product's screen rendered with
   the sample's content and size in the same environment, compared with the sample image by machine,
   with the pixel differences written to `evidence/`. The check reports differences and is not a
-  failing-first test. It then builds the screens and puts an image of every built screen in
+  failing-first test, and comes first whatever order a plan gives. It then builds the screens and puts an image of every built screen in
   `evidence/` (a saved text screen for a TUI), taken again after every change. A condition with no
   image is returned unverified; judging the differences is left to the comparison reviewer. The
   baseline is the sample image the person saw; when re-rendering it here does not match, the
@@ -51,8 +51,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   resume picks its form the same way as a start. In a diff review each open finding is judged by
   the reviewer of its own perspective; a comparison-only resume that inherits open visible
   findings of another perspective adds a reviewer of that perspective to the diff reviews until
-  they are closed. Implement and fixers get the agreement and sample
-  paths, and fixers also get implement's screen rules. Comparison findings keep their severity,
+  they are closed. Plan (when one is written), implement and fixers get the
+  agreement and sample paths, and fixers also get implement's screen rules. Comparison findings keep their severity,
   action and oracle. Cycle commits the reviewer's per-difference judgments into `evidence/` and
   lists the differences judged outside the agreement in the report. An agreement condition with
   no screen image stays unverified, so the run is not merged. On convergence, unless an agreement

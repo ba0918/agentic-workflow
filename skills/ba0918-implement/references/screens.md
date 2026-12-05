@@ -11,6 +11,8 @@ success conditions are in your scope. Each screen in it is agreed to **layout** 
 2. Build the screens.
 3. Put the evidence in `evidence/` in the agreement's directory and commit it.
 
+This order holds whatever order a plan gives.
+
 ## The comparison check
 
 For each screen agreed to appearance: render the product's screen with the same content as its
