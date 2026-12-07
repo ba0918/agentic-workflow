@@ -165,15 +165,18 @@ The two sentences, in implement's and the fixer's prompts: "The criteria in this
 there is; add no check, approval, or review of your own. Decide reversible choices without asking;
 report those that are judgments of meaning or design as provisional answers."
 
-The fixer has no skill of its own. Its contract, pasted in full: for code, RED → GREEN → REFACTOR
-with a test run at every transition; any failing test it writes must satisfy the Evidence conditions
-pasted below. For a check oracle, run the check commands in order, unedited: those the plan or the
+The fixer has no skill of its own. Its contract, pasted in full: for code, RED → GREEN → REFACTOR,
+running at every transition only the changed code's tests, selected with the test runner's own
+filtering, and the whole suite once before returning: nothing that passed before fails now. Any
+failing test it writes must satisfy the Evidence conditions pasted below. A code finding that adds
+no behavior and whose oracle is existing checks passing needs no new failing test: completion is
+those checks and the final whole-suite run passing. For a check oracle, run the check commands in order, unedited: those the plan or the
 project's instructions name, else the ecosystem's standard tool, else one chosen by reading the
 repository and run once to show it works (a provisional answer). For an artifact, leave it judgeable
 by an independent review and pass its format check.
-In conditions 3 and 4, the specification means the project's specification (plus the branch's
-screen agreement when it holds one), or its public user-facing documentation when none exists;
-supported environments are those it declares.
+In the Evidence conditions below, "the specification" means the project's specification (plus the
+branch's screen agreement when it holds one), or its public user-facing documentation when none
+exists; supported environments are those it declares.
 For a deletion, completion is all existing checks passing after deletion; no failing test is needed.
 One concern per commit; `git add <path>` only; never disable hooks; never name a station or finding
 ID in a commit message. Fix a finding that carries a provisional answer by that answer. When the fix needs a
@@ -200,8 +203,8 @@ reviewers and groups same-cause findings, finalizes each proposed action before 
 visible findings. For each non-`security` finding, in order: force `info` to `record_only`; force a
 claim stating no defect to `warn` and `record_only`; for a defect demanding a new test or fixture
 without showing it qualifies, keep its action but replace its oracle with all existing checks
-passing; replace a `warn` oracle even when it qualifies. Leave a `security` finding's action
-untouched. Adopt any proposal that matched none of these checks unchanged. A finding whose fix
+passing; replace a `warn` oracle that demands a new test or fixture even when it qualifies. Leave a
+`security` finding's action untouched. Adopt any proposal that matched none of these checks unchanged. A finding whose fix
 needs a judgment about meaning but carries no provisional answer gets one from cycle: the answer
 with the strongest grounds and its overturn condition. Append numbered verdicts and update state;
 after every fix record its reported commits.

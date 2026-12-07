@@ -100,7 +100,8 @@ APM は、版を固定していない依存に警告を出す。
 これらのコマンドは skill をプロジェクトにコピーする。
 更新は、同じコマンドをもう一度実行して取り込む。
 skill を 1 つ指定するとその skill だけが入り、リポジトリを指定すると全部が入る。
-ワークフローの 5 つの skill はお互いを名前で呼ぶので、まとめて入れる。
+このリポジトリの skill は、セットの中でお互いを読む（たとえば `ba0918-iterate` は `ba0918-cycle`、`ba0918-review`、`ba0918-implement` を読み、`ba0918-brainstorm` と `ba0918-cycle` は `ba0918-using-workflow` と `ba0918-iterate` を参照する）。
+そのため、全部をまとめて入れる。
 
 ```
 gh skill install ba0918/agentic-workflow --agent claude-code --all

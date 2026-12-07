@@ -62,27 +62,36 @@ wording in a small task while rewriting the specification to match is a counter-
 The four conditions are judged here by default: this session already holds the context a judge
 would re-read, so it enumerates the impact itself and gives the verdict in one line, put in the
 conversation as a line the person sees before the loop starts; starting the loop without it, or
-showing it after implementing, is a counter-example. Delegate a
-read-only **judge** (not an investigation, which starts from a symptom) only when the enumeration
-cannot be closed — condition 4 in doubt — and say so; a judge over a closed enumeration is a
-counter-example. When delegated, the prompt is self-contained: the request; the worktree
-path; the specification paths if given, else the duty to search the specification home the project's
-instructions name and report every specification covering the files to change, indexes not counted;
-the four conditions verbatim; the return
-shape (the files and their changes, plus a verdict with grounds per condition); and, in full, these
-restrictions: no editing, creating, overwriting, deleting, moving, or renaming any file, notebooks
-included; allowed — the only commands run — are reading files, listing paths, searching, read-only
-commands (a test only when known to update nothing, in the repo or outside), and following references;
-forbidden, as examples (refuse anything else that changes state): `rm` `rmdir` `mv` `cp` `chmod` `chown`
-`touch` `mkdir` `tee`, output redirection, in-place rewriting, state-changing git; secrets reported as
-existing, never by value; the judge writes no file and never delegates further. Take `git status`
-yourself before and after; a difference is a spreading accident: stop, show the person, ask; never
-revert it. Judging here, search the same way. Found specifications count as given — for condition
-3, review, and the guidance table's "with the existing specification path if any"; none found, go on without; passing
-condition 3 unsearched is a counter-example.
-The verdict is a proposal; the decision is here, as with reviewers in cycle; a test file the implementer
-needs test-first but the enumeration lacks is added here — that gap alone does not fail condition 4. No
-verdict: re-delegate once, then report none was possible and stop.
+showing it after implementing, is a counter-example.
+
+Delegate a read-only **judge** (not an investigation, which starts from a symptom) only when the
+enumeration cannot be closed — condition 4 in doubt — and say so; a judge over a closed
+enumeration is a counter-example. When delegated, the prompt is self-contained:
+
+- the request and the worktree path;
+- the specification paths if given, else the duty to search the specification home the project's
+  instructions name and report every specification covering the files to change, indexes not
+  counted;
+- the four conditions verbatim;
+- the return shape: the files and their changes, plus a verdict with grounds per condition;
+- in full, these restrictions: no editing, creating, overwriting, deleting, moving, or renaming
+  any file, notebooks included; allowed — the only commands run — are reading files, listing
+  paths, searching, read-only commands (a test only when known to update nothing, in the repo or
+  outside), and following references; forbidden, as examples (refuse anything else that changes
+  state): `rm` `rmdir` `mv` `cp` `chmod` `chown` `touch` `mkdir` `tee`, output redirection,
+  in-place rewriting, state-changing git; secrets reported as existing, never by value; the judge
+  writes no file and never delegates further.
+
+Take `git status` yourself before and after; a difference is a spreading accident: stop, show the
+person, ask; never revert it.
+
+Judging here, search the same way. Found specifications count as given — for condition 3, review,
+and the guidance table's "with the existing specification path if any"; none found, go on
+without; passing condition 3 unsearched is a counter-example.
+
+The verdict is a proposal; the decision is here, as with reviewers in cycle. A test file the
+implementer needs test-first but the enumeration lacks is added here — that gap alone does not
+fail condition 4. No verdict: re-delegate once, then report none was possible and stop.
 
 Not small: stop with guidance (the failed condition with grounds, the destination, a ready-to-use
 invocation); never start brainstorm or cycle yourself. Several failed: list all, destination from
@@ -116,7 +125,7 @@ substitutions apply:
 | "run more" re-entering at step 1 when requirements or plan steps remain | always the diff loop |
 | the specification paths and scope in review delegations | the specification paths and the request, both |
 | ending 4 (a hand-back to brainstorm, or the assumption check ending on a contradiction) and its "run more or accept the rest" choice | the destination is the guidance table's; the choice is not offered — the report (as in Out above) adds the hand-back reason and the guidance, and the person restarts with a new request holding their answer |
-| a screen agreement on the branch (the comparison reviewer, the commit deleting the agreement path) | applies as written while the branch still holds one; the implementer (and this session when it implements) gets the agreement path and the ba0918-implement skill's `references/screens.md` as a fixer does. Only files under the agreement path's `evidence/` are outside the enumeration cap: a change adding any other file for the comparison (the comparison check included) is handed back as a file outside it, even though the pasted rules describe adding one. The commit deleting the agreement path at convergence is the loop's own step, not counted in the enumeration. Where the request differs from the agreement, the request wins — no contradiction for condition 3 or a hand-back |
+| a screen agreement on the branch (the comparison reviewer, the commit deleting the agreement path) | applies as written while the branch still holds one; the implementer (and this session when it implements) gets the agreement path and the ba0918-implement skill's `references/screens.md` as a fixer does. Only `removal.md` in the agreement path and the files under its `evidence/` are outside the enumeration cap: a change adding any other file for the comparison (the comparison check included) is handed back as a file outside it, even though the pasted rules describe adding one. The commit deleting the agreement path at convergence is the loop's own step, not counted in the enumeration. Where the request differs from the agreement, the request wins — no contradiction for condition 3 or a hand-back |
 | any other word meaning the received specification or scope (building the scope, unplanned changes) | the request (out-of-request changes); sentences about the plan (do not interpret it, a contradiction with it, the commit deleting it) do not apply — there is no plan |
 
 The **implementer** is cycle's fixer contract pasted in full with the two sentences, the request
@@ -143,7 +152,9 @@ Same branch right after a cycle or a run of this skill: reuse it, never re-cut; 
 there is cycle's resume, a start of this skill being cycle's "start" — deleting or ignoring it is a
 counter-example, and the first review is the inherited max + 1. Unless the person gave a
 comparison base, it is the branch tip at start (already checked); inherited open findings are
-evaluated in the diff review even outside it. No default round-trip limit; one the person set
+evaluated in the diff review even outside it. With no findings file on the branch — commits made
+without review and asked to be reviewed afterwards — the base stays cycle's default, so the
+review covers those commits. No default round-trip limit; one the person set
 counts this run's reviews from when set, not the round numbers, and cycle's ending 2 applies. No
 consecutive-run counter.
 

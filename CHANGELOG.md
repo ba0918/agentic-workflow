@@ -10,6 +10,55 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 
 ## [Unreleased]
 
+### Changed
+
+- **BREAKING** `ba0918-review` — the third evidence condition is tightened to match
+  `ba0918-verification`: the rule an oracle enforces must be stated by the specification for a
+  reason other than giving the oracle something to enforce. A test, check or fixture that only
+  enforces a rule written so that it has something to enforce is no longer evidence, so it is not
+  added, kept in a change under review, or demanded.
+- `ba0918-review` — reviewer prompts put the material that is the same in every review first (the
+  reviewer rules, the Evidence conditions, read restrictions, output shape and profile text, or
+  for the comparison reviewer its own rules and output shape) and this review's inputs after it
+  (target, strength, counterpart, scope, review items, provisional answers, and the known findings
+  of a full review or the open findings of a diff review), so a
+  model's prompt cache can reuse the shared opening. What a reviewer receives is unchanged.
+- **BREAKING** `ba0918-cycle` and `ba0918-iterate` — the fixer follows the same test scope as
+  `ba0918-implement` since 0.15.0: at each step of the test-first cycle it runs only the tests of
+  the changed code, selected with the test runner's own filtering, and runs the whole suite once
+  before returning. A code finding that adds no behavior and whose oracle is existing checks
+  passing (a `warn` cleanup, for example) no longer needs a new failing test; it is complete when
+  those checks and the final whole-suite run pass.
+
+### Fixed
+
+- `ba0918-review` — the both-way conformance rule again says what tracing means: a part of the
+  target traces to a counterpart heading when breaking that part would break the heading's
+  behavior. The sentence had lost its subject and read as if the part's own behavior were meant.
+- `ba0918-cycle` — the fixer's contract no longer points at "conditions 3 and 4" of the Evidence
+  conditions, which are written as one paragraph without numbers; it now says what "the
+  specification" means throughout those conditions.
+- `ba0918-cycle` — when finalizing a `warn` finding, cycle replaces its oracle with all existing
+  checks passing only when the oracle demands a new test or fixture. A `warn` oracle that re-runs
+  an existing test, runs a static check or names what a person reads is kept, as the review skill
+  allows.
+- `ba0918-iterate` — on a branch holding a screen agreement, `removal.md` in the agreement path is
+  outside the implementer's file cap, like the images in `evidence/`. The screen rules require
+  committing and updating that file, so obeying them handed the task back as a file outside the
+  enumeration.
+- `ba0918-iterate` — the comparison base moves to the branch tip at start only when a findings
+  file from an earlier run is on the branch. Run to add review to commits made without one, it
+  keeps the default base, the common ancestor with the parent branch, so those commits are
+  reviewed instead of falling outside the diff.
+- `ba0918-using-workflow` — the one-line declaration must appear in the response text. Written only
+  in the model's internal reasoning, the person never sees it, and it does not count as declared.
+- `ba0918-using-workflow` — the entry table no longer says every row below the first fires only for
+  what the line named. That holds for iterate (review, including the person asking for a reviewed
+  loop) and brainstorm; cycle is entered on an approved specification with requirements not yet
+  implemented even when the line adds nothing, and investigate on a defect or a question that
+  needs reading. Checking that a finished change works is routed to `ba0918-review`'s diagnosis,
+  not to `ba0918-investigate`.
+
 ## [0.15.0] - 2026-12-07
 
 ### Changed

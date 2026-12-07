@@ -45,7 +45,12 @@ fi
 # before its notes are written — and is not a release. The heading is the part
 # a machine can check, and checking it here is what keeps the notes from being
 # written after the fact.
-if ! grep -qF "## [$version]" CHANGELOG.md; then
+# The heading must start the line, as release-notes.sh reads it; a quoted or
+# indented mention would otherwise pass here and leave the notes empty there.
+if ! awk -v heading="## [$version]" '
+  index($0, heading) == 1 { found = 1; exit }
+  END { exit !found }
+' CHANGELOG.md; then
   echo "No '## [$version]' heading in CHANGELOG.md; this push is not a release." >&2
   echo "release=false" >> "$out"
   exit 0
