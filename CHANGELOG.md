@@ -10,6 +10,14 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 
 ## [Unreleased]
 
+### Changed
+
+- **BREAKING** `ba0918-review` — the third evidence condition is tightened to match
+  `ba0918-verification`: the rule an oracle enforces must be stated by the specification for a
+  reason other than giving the oracle something to enforce. A test, check or fixture that only
+  enforces a rule written so that it has something to enforce is no longer evidence, so it is not
+  added, kept in a change under review, or demanded.
+
 ## [0.15.0] - 2026-12-07
 
 ### Changed
