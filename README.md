@@ -102,7 +102,9 @@ APM warns about a dependency without a pin. Pin a release tag
 
 These commands copy the skills into the project, and running them again pulls updates.
 Naming one skill installs only that skill, and naming the repository installs all of them.
-The five workflow skills call each other by name, so install them together.
+The skills in this repository read one another across the set (for example, `ba0918-iterate`
+reads `ba0918-cycle`, `ba0918-review`, and `ba0918-implement`, and `ba0918-brainstorm` and
+`ba0918-cycle` refer to `ba0918-using-workflow` and `ba0918-iterate`), so install all of them together.
 
 ```
 gh skill install ba0918/agentic-workflow --agent claude-code --all
