@@ -45,6 +45,10 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   outside the implementer's file cap, like the images in `evidence/`. The screen rules require
   committing and updating that file, so obeying them handed the task back as a file outside the
   enumeration.
+- `ba0918-iterate` — the comparison base moves to the branch tip at start only when a findings
+  file from an earlier run is on the branch. Run to add review to commits made without one, it
+  keeps the default base, the common ancestor with the parent branch, so those commits are
+  reviewed instead of falling outside the diff.
 
 ## [0.15.0] - 2026-12-07
 

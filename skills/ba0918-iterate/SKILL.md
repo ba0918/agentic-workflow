@@ -152,7 +152,9 @@ Same branch right after a cycle or a run of this skill: reuse it, never re-cut; 
 there is cycle's resume, a start of this skill being cycle's "start" — deleting or ignoring it is a
 counter-example, and the first review is the inherited max + 1. Unless the person gave a
 comparison base, it is the branch tip at start (already checked); inherited open findings are
-evaluated in the diff review even outside it. No default round-trip limit; one the person set
+evaluated in the diff review even outside it. With no findings file on the branch — commits made
+without review and asked to be reviewed afterwards — the base stays cycle's default, so the
+review covers those commits. No default round-trip limit; one the person set
 counts this run's reviews from when set, not the round numbers, and cycle's ending 2 applies. No
 consecutive-run counter.
 
