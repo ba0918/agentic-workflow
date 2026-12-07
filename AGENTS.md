@@ -24,7 +24,7 @@
 | design | ba0918-reuse |
 | diff-review | ba0918-diff-review |
 | document | ba0918-documents |
-| implement | ba0918-tdd |
+| implement | ba0918-testing |
 | release | ba0918-release |
 | review | ba0918-verification |
 | worktree | ba0918-worktree |
