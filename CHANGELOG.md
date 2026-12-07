@@ -17,6 +17,11 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   reason other than giving the oracle something to enforce. A test, check or fixture that only
   enforces a rule written so that it has something to enforce is no longer evidence, so it is not
   added, kept in a change under review, or demanded.
+- `ba0918-review` — reviewer prompts put the material that is the same in every review first (the
+  reviewer rules, the Evidence conditions, read restrictions, output shape and profile text, or
+  for the comparison reviewer its own rules and output shape) and this review's inputs after it
+  (target, strength, counterpart, scope, review items, provisional answers, known findings), so a
+  model's prompt cache can reuse the shared opening. What a reviewer receives is unchanged.
 
 ### Fixed
 
