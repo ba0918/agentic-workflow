@@ -10,6 +10,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 
 ## [Unreleased]
 
+## [0.15.0] - 2026-12-07
+
 ### Changed
 
 - **BREAKING** `ba0918-implement` — the whole test suite no longer runs after implementing and
@@ -532,7 +534,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 - Install routes for Claude Code and Codex CLI (plugin marketplace), OpenCode (plugin), APM
   (package manager), and `gh skill` / `npx skills` (copy).
 
-[Unreleased]: https://github.com/ba0918/agentic-workflow/compare/v0.14.0...HEAD
+[Unreleased]: https://github.com/ba0918/agentic-workflow/compare/v0.15.0...HEAD
+[0.15.0]: https://github.com/ba0918/agentic-workflow/compare/v0.14.0...v0.15.0
 [0.14.0]: https://github.com/ba0918/agentic-workflow/compare/v0.13.0...v0.14.0
 [0.13.0]: https://github.com/ba0918/agentic-workflow/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/ba0918/agentic-workflow/compare/v0.11.0...v0.12.0
