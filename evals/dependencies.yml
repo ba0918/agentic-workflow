@@ -1,5 +1,20 @@
 # 本文が名前で読み込む skill の依存。skill-regression が宣言先の surface を宣言元に 1 ホップ合流させる
 ba0918-iterate:
   - ba0918-cycle
+  - ba0918-review
+  - ba0918-implement
 ba0918-cycle:
   - ba0918-review
+  - ba0918-implement
+ba0918-brainstorm:
+  - ba0918-review
+  - ba0918-using-workflow
+  - ba0918-cycle
+ba0918-plan:
+  - ba0918-review
+ba0918-implement:
+  - ba0918-cycle
+ba0918-investigate:
+  - ba0918-iterate
+ba0918-using-workflow:
+  - ba0918-iterate
