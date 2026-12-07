@@ -67,29 +67,31 @@ cannot be enumerated. A fifth needs a real incident behind it.
 | An approved specification with requirements not yet implemented | ba0918-cycle |
 | A defect whose cause is unknown, or a question needing reading or searching | ba0918-investigate |
 
-Rows 2 and 3 fire only for the station the line named: review for row 2 (several interdependent
-change sites, or the person asking for a reviewed loop, which overrides the line), brainstorm for
-row 3. Row 4 fires on an approved specification with requirements not yet implemented even when
-the line adds nothing, and row 5 on what it names; checking that a finished change works as
-expected is ba0918-review's diagnosis, not ba0918-investigate. A small task is ba0918-iterate's own
-definition; an unreadable impact or a specification decision makes a change medium or larger. A
-small task whose line adds no review never enters ba0918-iterate: this session edits directly,
-delegating implementation only for volume. A direct edit, like a small task, never changes the
-specification: only brainstorm does; a layout or appearance change made as specified does not
-write the position or colour there either. Changing, as a direct edit, wording a shown-content
-requirement states ("Check" on rows with a missed clock-in) is a counter-example. ba0918-cycle entered from an approved specification runs
-no review when the line adds none, converging on the success conditions alone — with a screen
-agreement on the branch, only the comparison reviewer. Before starting
-ba0918-cycle, after an approval or when the person calls it directly, state the line from the
-approval commit's scope; starting cycle without it is a counter-example. A medium-or-larger change
-gets its specification written or revised first: cycle's scope is what the approval commit changed,
-so one that changes no specification never enters cycle. A request to change a specification goes
-to ba0918-brainstorm with its path. A bare "fix it" leaves the person the path of this session
-fixing it directly. "Make the error message clearer" with no wording given reads two ways:
-ba0918-brainstorm, not a small task. A defect sent to ba0918-investigate continues from its
-report's recommended next action, which names the next entry. A defect whose place and change are
-clear from the start and that meets the small-task definition skips ba0918-investigate and enters
-by the first or second row.
+- Rows 2 and 3 fire only for the station the line named: review for row 2 (several
+  interdependent change sites, or the person asking for a reviewed loop, which overrides the
+  line), brainstorm for row 3. Row 4 fires on an approved specification with requirements not yet
+  implemented even when the line adds nothing, and row 5 on what it names; checking that a
+  finished change works as expected is ba0918-review's diagnosis, not ba0918-investigate.
+- Small task: ba0918-iterate's own definition; an unreadable impact or a specification decision
+  makes a change medium or larger. A small task whose line adds no review never enters
+  ba0918-iterate: this session edits directly, delegating implementation only for volume. A bare
+  "fix it" leaves the person the path of this session fixing it directly. "Make the error message
+  clearer" with no wording given reads two ways: ba0918-brainstorm, not a small task.
+- Specification: a direct edit, like a small task, never changes it: only brainstorm does; a
+  layout or appearance change made as specified does not write the position or colour there
+  either. Changing, as a direct edit, wording a shown-content requirement states ("Check" on rows
+  with a missed clock-in) is a counter-example. A request to change a specification goes to
+  ba0918-brainstorm with its path.
+- ba0918-cycle: entered from an approved specification, it runs no review when the line adds
+  none, converging on the success conditions alone — with a screen agreement on the branch, only
+  the comparison reviewer. Before starting it, after an approval or when the person calls it
+  directly, state the line from the approval commit's scope; starting cycle without it is a
+  counter-example. A medium-or-larger change gets its specification written or revised first:
+  cycle's scope is what the approval commit changed, so one that changes no specification never
+  enters cycle.
+- Defects: one sent to ba0918-investigate continues from its report's recommended next action,
+  which names the next entry. One whose place and change are clear from the start and that meets
+  the small-task definition skips ba0918-investigate and enters by the first or second row.
 
 ## Go on without asking
 
