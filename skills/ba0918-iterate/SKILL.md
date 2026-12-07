@@ -62,27 +62,36 @@ wording in a small task while rewriting the specification to match is a counter-
 The four conditions are judged here by default: this session already holds the context a judge
 would re-read, so it enumerates the impact itself and gives the verdict in one line, put in the
 conversation as a line the person sees before the loop starts; starting the loop without it, or
-showing it after implementing, is a counter-example. Delegate a
-read-only **judge** (not an investigation, which starts from a symptom) only when the enumeration
-cannot be closed — condition 4 in doubt — and say so; a judge over a closed enumeration is a
-counter-example. When delegated, the prompt is self-contained: the request; the worktree
-path; the specification paths if given, else the duty to search the specification home the project's
-instructions name and report every specification covering the files to change, indexes not counted;
-the four conditions verbatim; the return
-shape (the files and their changes, plus a verdict with grounds per condition); and, in full, these
-restrictions: no editing, creating, overwriting, deleting, moving, or renaming any file, notebooks
-included; allowed — the only commands run — are reading files, listing paths, searching, read-only
-commands (a test only when known to update nothing, in the repo or outside), and following references;
-forbidden, as examples (refuse anything else that changes state): `rm` `rmdir` `mv` `cp` `chmod` `chown`
-`touch` `mkdir` `tee`, output redirection, in-place rewriting, state-changing git; secrets reported as
-existing, never by value; the judge writes no file and never delegates further. Take `git status`
-yourself before and after; a difference is a spreading accident: stop, show the person, ask; never
-revert it. Judging here, search the same way. Found specifications count as given — for condition
-3, review, and the guidance table's "with the existing specification path if any"; none found, go on without; passing
-condition 3 unsearched is a counter-example.
-The verdict is a proposal; the decision is here, as with reviewers in cycle; a test file the implementer
-needs test-first but the enumeration lacks is added here — that gap alone does not fail condition 4. No
-verdict: re-delegate once, then report none was possible and stop.
+showing it after implementing, is a counter-example.
+
+Delegate a read-only **judge** (not an investigation, which starts from a symptom) only when the
+enumeration cannot be closed — condition 4 in doubt — and say so; a judge over a closed
+enumeration is a counter-example. When delegated, the prompt is self-contained:
+
+- the request and the worktree path;
+- the specification paths if given, else the duty to search the specification home the project's
+  instructions name and report every specification covering the files to change, indexes not
+  counted;
+- the four conditions verbatim;
+- the return shape: the files and their changes, plus a verdict with grounds per condition;
+- in full, these restrictions: no editing, creating, overwriting, deleting, moving, or renaming
+  any file, notebooks included; allowed — the only commands run — are reading files, listing
+  paths, searching, read-only commands (a test only when known to update nothing, in the repo or
+  outside), and following references; forbidden, as examples (refuse anything else that changes
+  state): `rm` `rmdir` `mv` `cp` `chmod` `chown` `touch` `mkdir` `tee`, output redirection,
+  in-place rewriting, state-changing git; secrets reported as existing, never by value; the judge
+  writes no file and never delegates further.
+
+Take `git status` yourself before and after; a difference is a spreading accident: stop, show the
+person, ask; never revert it.
+
+Judging here, search the same way. Found specifications count as given — for condition 3, review,
+and the guidance table's "with the existing specification path if any"; none found, go on
+without; passing condition 3 unsearched is a counter-example.
+
+The verdict is a proposal; the decision is here, as with reviewers in cycle. A test file the
+implementer needs test-first but the enumeration lacks is added here — that gap alone does not
+fail condition 4. No verdict: re-delegate once, then report none was possible and stop.
 
 Not small: stop with guidance (the failed condition with grounds, the destination, a ready-to-use
 invocation); never start brainstorm or cycle yourself. Several failed: list all, destination from
