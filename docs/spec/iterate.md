@@ -296,7 +296,7 @@ iterate が「調べて」で動いて実装まで始めたら、境界の破れ
 - `evals/cases/ba0918-iterate/` に scenario 2 本と、`evals/inputs/ba0918-iterate/` にその入力
   - 仕様書の無い小さいタスクが実装、review、終端報告まで完走する
   - 影響が読めない要求で、commit を作らずに止まって案内を出す
-  - scenario の `exercises` は自分の skill の本文だけを宣言する
+  - scenario の `exercises` は自分の skill の本文と、本文が読み込む cycle の本文を宣言する。cycle の本文を変えたときも iterate の scenario を影響ありとして挙げさせるためである
 - cycle の `SKILL.md`。呼び出して読んだとき読み替えを読み違えさせる文があれば、cycle の約束を変えない言い回しの直しに限って触ってよい。触ったときは `regression-lock.json` の cycle のエントリのハッシュを `accepted-without-run` で取り直す
 
 この仕様書と一緒に承認する物は 2 つある。
@@ -317,7 +317,6 @@ scenario を走らせるかどうかは人が頼んだときだけ決める。
 - brainstorm や cycle の自動起動
 - `regression-lock.json` の iterate のエントリ（scenario を実走したときに skill-regression が書く）
 - `docs/spec/workflow.md` の変更
-- scenario の `exercises` に cycle と review の本文を宣言すること
 
 ## 却下した案
 
