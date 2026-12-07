@@ -67,7 +67,11 @@ cannot be enumerated. A fifth needs a real incident behind it.
 | An approved specification with requirements not yet implemented | ba0918-cycle |
 | A defect whose cause is unknown, or a question needing reading or searching | ba0918-investigate |
 
-Rows below the first fire only for what the line named. A small task is ba0918-iterate's own
+Rows 2 and 3 fire only for the station the line named: review for row 2 (several interdependent
+change sites, or the person asking for a reviewed loop, which overrides the line), brainstorm for
+row 3. Row 4 fires on an approved specification with requirements not yet implemented even when
+the line adds nothing, and row 5 on what it names; checking that a finished change works as
+expected is ba0918-review's diagnosis, not ba0918-investigate. A small task is ba0918-iterate's own
 definition; an unreadable impact or a specification decision makes a change medium or larger. A
 small task whose line adds no review never enters ba0918-iterate: this session edits directly,
 delegating implementation only for volume. A direct edit, like a small task, never changes the

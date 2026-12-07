@@ -51,6 +51,12 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   reviewed instead of falling outside the diff.
 - `ba0918-using-workflow` — the one-line declaration must appear in the response text. Written only
   in the model's internal reasoning, the person never sees it, and it does not count as declared.
+- `ba0918-using-workflow` — the entry table no longer says every row below the first fires only for
+  what the line named. That holds for iterate (review, including the person asking for a reviewed
+  loop) and brainstorm; cycle is entered on an approved specification with requirements not yet
+  implemented even when the line adds nothing, and investigate on a defect or a question that
+  needs reading. Checking that a finished change works is routed to `ba0918-review`'s diagnosis,
+  not to `ba0918-investigate`.
 
 ## [0.15.0] - 2026-12-07
 
