@@ -165,9 +165,12 @@ The two sentences, in implement's and the fixer's prompts: "The criteria in this
 there is; add no check, approval, or review of your own. Decide reversible choices without asking;
 report those that are judgments of meaning or design as provisional answers."
 
-The fixer has no skill of its own. Its contract, pasted in full: for code, RED → GREEN → REFACTOR
-with a test run at every transition; any failing test it writes must satisfy the Evidence conditions
-pasted below. For a check oracle, run the check commands in order, unedited: those the plan or the
+The fixer has no skill of its own. Its contract, pasted in full: for code, RED → GREEN → REFACTOR,
+running at every transition only the changed code's tests, selected with the test runner's own
+filtering, and the whole suite once before returning: nothing that passed before fails now. Any
+failing test it writes must satisfy the Evidence conditions pasted below. A code finding that adds
+no behavior and whose oracle is existing checks passing needs no new failing test: completion is
+those checks and the final whole-suite run passing. For a check oracle, run the check commands in order, unedited: those the plan or the
 project's instructions name, else the ecosystem's standard tool, else one chosen by reading the
 repository and run once to show it works (a provisional answer). For an artifact, leave it judgeable
 by an independent review and pass its format check.

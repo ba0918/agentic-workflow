@@ -22,6 +22,12 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   for the comparison reviewer its own rules and output shape) and this review's inputs after it
   (target, strength, counterpart, scope, review items, provisional answers, known findings), so a
   model's prompt cache can reuse the shared opening. What a reviewer receives is unchanged.
+- **BREAKING** `ba0918-cycle` and `ba0918-iterate` — the fixer follows the same test scope as
+  `ba0918-implement` since 0.15.0: at each step of the test-first cycle it runs only the tests of
+  the changed code, selected with the test runner's own filtering, and runs the whole suite once
+  before returning. A code finding that adds no behavior and whose oracle is existing checks
+  passing (a `warn` cleanup, for example) no longer needs a new failing test; it is complete when
+  those checks and the final whole-suite run pass.
 
 ### Fixed
 
