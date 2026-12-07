@@ -20,7 +20,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 - `ba0918-review` — reviewer prompts put the material that is the same in every review first (the
   reviewer rules, the Evidence conditions, read restrictions, output shape and profile text, or
   for the comparison reviewer its own rules and output shape) and this review's inputs after it
-  (target, strength, counterpart, scope, review items, provisional answers, known findings), so a
+  (target, strength, counterpart, scope, review items, provisional answers, and the known findings
+  of a full review or the open findings of a diff review), so a
   model's prompt cache can reuse the shared opening. What a reviewer receives is unchanged.
 - **BREAKING** `ba0918-cycle` and `ba0918-iterate` — the fixer follows the same test scope as
   `ba0918-implement` since 0.15.0: at each step of the test-first cycle it runs only the tests of
