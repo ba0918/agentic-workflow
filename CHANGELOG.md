@@ -41,6 +41,10 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   checks passing only when the oracle demands a new test or fixture. A `warn` oracle that re-runs
   an existing test, runs a static check or names what a person reads is kept, as the review skill
   allows.
+- `ba0918-iterate` — on a branch holding a screen agreement, `removal.md` in the agreement path is
+  outside the implementer's file cap, like the images in `evidence/`. The screen rules require
+  committing and updating that file, so obeying them handed the task back as a file outside the
+  enumeration.
 
 ## [0.15.0] - 2026-12-07
 
