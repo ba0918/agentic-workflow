@@ -12,12 +12,15 @@ dependencies, permission or network errors, unrelated pre-existing failures. If 
 passes, it tests existing behavior — fix the test.
 
 **GREEN** — write only the code that makes that test pass. Do not change the test. No
-speculative abstraction, no "while I am here" improvements. Run the suite: the new test passes
-and nothing that passed before fails now.
+speculative abstraction, no "while I am here" improvements. Run the tests of the changed code,
+selected with the test runner's own filtering: the new test passes.
 
 **REFACTOR** — only after GREEN. Remove duplication, improve names, extract helpers; add no
-behavior. Run the suite again. If there is nothing to tidy, record what you looked at and why
+behavior. Run the same tests again. If there is nothing to tidy, record what you looked at and why
 no change was needed, then move on — do not rearrange structure just to have refactored.
+
+Do not run the whole suite at every transition. Run it once before handing the work back:
+nothing that passed before fails now.
 
 A mock setup larger than the test logic is a red flag.
 

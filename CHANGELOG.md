@@ -10,6 +10,15 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 
 ## [Unreleased]
 
+### Changed
+
+- **BREAKING** `ba0918-implement` — the whole test suite no longer runs after implementing and
+  after refactoring each behavior. At those transitions only the tests of the changed code run,
+  selected with the test runner's own filtering. The whole suite runs once before the work is
+  handed back, to confirm that nothing that passed before fails now. A project that relied on a
+  whole-suite run at every step to catch a regression early now sees it at the end of the
+  implementation instead.
+
 ## [0.14.0] - 2026-12-06
 
 ### Changed
