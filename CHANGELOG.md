@@ -18,6 +18,19 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   enforces a rule written so that it has something to enforce is no longer evidence, so it is not
   added, kept in a change under review, or demanded.
 
+### Fixed
+
+- `ba0918-review` — the both-way conformance rule again says what tracing means: a part of the
+  target traces to a counterpart heading when breaking that part would break the heading's
+  behavior. The sentence had lost its subject and read as if the part's own behavior were meant.
+- `ba0918-cycle` — the fixer's contract no longer points at "conditions 3 and 4" of the Evidence
+  conditions, which are written as one paragraph without numbers; it now says what "the
+  specification" means throughout those conditions.
+- `ba0918-cycle` — when finalizing a `warn` finding, cycle replaces its oracle with all existing
+  checks passing only when the oracle demands a new test or fixture. A `warn` oracle that re-runs
+  an existing test, runs a static check or names what a person reads is kept, as the review skill
+  allows.
+
 ## [0.15.0] - 2026-12-07
 
 ### Changed

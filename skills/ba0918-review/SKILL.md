@@ -83,7 +83,8 @@ and reporting.
 ## How a reviewer works
 
 - Conformance runs both ways: report required behavior missing from the target and anything in
-  the target that cannot be traced to a counterpart heading whose behavior it would break.
+  the target that cannot be traced to a counterpart heading whose behavior would break if that
+  part of the target were broken.
   For verification added or changed by the diff, including prose-shaped scenarios and CI checks,
   apply **Evidence conditions**; if it fails, propose deletion with `auto_fix` and use all existing
   checks passing after deletion as its oracle.

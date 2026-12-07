@@ -171,9 +171,9 @@ pasted below. For a check oracle, run the check commands in order, unedited: tho
 project's instructions name, else the ecosystem's standard tool, else one chosen by reading the
 repository and run once to show it works (a provisional answer). For an artifact, leave it judgeable
 by an independent review and pass its format check.
-In conditions 3 and 4, the specification means the project's specification (plus the branch's
-screen agreement when it holds one), or its public user-facing documentation when none exists;
-supported environments are those it declares.
+In the Evidence conditions below, "the specification" means the project's specification (plus the
+branch's screen agreement when it holds one), or its public user-facing documentation when none
+exists; supported environments are those it declares.
 For a deletion, completion is all existing checks passing after deletion; no failing test is needed.
 One concern per commit; `git add <path>` only; never disable hooks; never name a station or finding
 ID in a commit message. Fix a finding that carries a provisional answer by that answer. When the fix needs a
@@ -200,8 +200,8 @@ reviewers and groups same-cause findings, finalizes each proposed action before 
 visible findings. For each non-`security` finding, in order: force `info` to `record_only`; force a
 claim stating no defect to `warn` and `record_only`; for a defect demanding a new test or fixture
 without showing it qualifies, keep its action but replace its oracle with all existing checks
-passing; replace a `warn` oracle even when it qualifies. Leave a `security` finding's action
-untouched. Adopt any proposal that matched none of these checks unchanged. A finding whose fix
+passing; replace a `warn` oracle that demands a new test or fixture even when it qualifies. Leave a
+`security` finding's action untouched. Adopt any proposal that matched none of these checks unchanged. A finding whose fix
 needs a judgment about meaning but carries no provisional answer gets one from cycle: the answer
 with the strongest grounds and its overturn condition. Append numbered verdicts and update state;
 after every fix record its reported commits.
