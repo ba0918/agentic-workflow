@@ -317,6 +317,7 @@ scenario を走らせるかどうかは人が頼んだときだけ決める。
 - brainstorm や cycle の自動起動
 - `regression-lock.json` の iterate のエントリ（scenario を実走したときに skill-regression が書く）
 - `docs/spec/workflow.md` の変更
+- scenario の `exercises` に review の本文を宣言すること
 
 ## 却下した案
 
