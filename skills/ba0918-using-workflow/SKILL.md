@@ -21,8 +21,9 @@ environment's own rules. The boundary is the need to read.
 Each station — brainstorm, delegated implementation, the small-task judgment, review, the
 loop — costs a separate-context agent that re-reads the repository. None is added by default;
 adding one needs a reason; a plan is never declared here, as cycle decides on one itself. Put
-the line below in the conversation, as a line the person sees, before acting; acting without it,
-or showing it after editing, is a counter-example. The person overrides it; never wait for
+the line below in the conversation, as a line the person sees, before acting: in the response
+text, never only in internal reasoning, which the person does not see. Acting without it, or
+showing it after editing, is a counter-example. The person overrides it; never wait for
 approval.
 
 ```

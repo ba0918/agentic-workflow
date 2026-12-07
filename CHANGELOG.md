@@ -49,6 +49,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   file from an earlier run is on the branch. Run to add review to commits made without one, it
   keeps the default base, the common ancestor with the parent branch, so those commits are
   reviewed instead of falling outside the diff.
+- `ba0918-using-workflow` — the one-line declaration must appear in the response text. Written only
+  in the model's internal reasoning, the person never sees it, and it does not count as declared.
 
 ## [0.15.0] - 2026-12-07
 
