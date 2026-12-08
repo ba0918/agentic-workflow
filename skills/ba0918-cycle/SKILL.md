@@ -297,7 +297,7 @@ visible findings count; a `record_only` finding near a fix does not. A chain see
 reviews that do not directly follow a fix does not count either.
 
 On ending 1 (unverified remaining included), add a commit on the branch that deletes the change
-agreement and, when one was written, the plan, then write the terminal report: the merge target
+agreement when the branch holds one and the plan when one was written, then write the terminal report: the merge target
 never gets them, and git history keeps them. The permanent documents the approval commit changed
 stay. Other endings keep both for the next run. The agreement path follows `references/screens.md`
 instead; when it is deleted too, the same commit may carry it.
