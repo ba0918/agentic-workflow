@@ -14,16 +14,17 @@ directly.
 
 ## Inputs and outputs
 
-In: the paths of committed specifications, one or several (uncommitted means unapproved — stop
-and say so), the scope when given (plan only its requirements), the work branch, and its worktree
-path; for a rewrite, also the existing plan path and the reason given (a hand-back reason, or a
+In: the committed change agreement path (or, when the branch holds none, the path of a committed
+specification with requirements not yet built) and the governing permanent specification paths,
+one or several (uncommitted means unapproved — stop and say so), the scope when given (plan only
+its requirements), the work branch, and its worktree path; for a rewrite, also the existing plan path and the reason given (a hand-back reason, or a
 replaced assumption with its replacement), and the plan is revised to answer it. Never traverse from an index. You may read the specifications
 they link to, one link deep; list every one a step rests on in the plan, linked ones included.
 Out: one Markdown file, `docs/plans/<name>.md`, committed on the work branch, where `<name>` is
 the name the branch carries; return its path, the provisional answers the plan chose, each with
 what was chosen, why, where the evidence is (a file and line, or a command with a summary of its
 output), and its overturn condition, and the requirements returned as unverified (see
-**Boundaries**), each with its proposed verification.
+**Boundaries**), each with how a person can confirm it or a check that could be added.
 
 ## What a plan is
 
@@ -38,22 +39,23 @@ read it before writing.
 ## Boundaries
 
 - A choice may be left to the implementer only if every option leaves the approved behavior
-  unchanged. A line in the specification's Delegated section that starts with `決定:` or
-  `Decided:` is behavior brainstorm decided without asking, never such a choice: plan it like a
-  requirement. When a step needs a judgment the specification does not make — a new input kind, an
+  unchanged. A line in the change agreement's Delegated section (without one, the specification's)
+  that starts with `決定:` or `Decided:` is behavior brainstorm decided without asking, never such
+  a choice: plan it like a requirement. When a step needs a judgment nothing approved makes — a new input kind, an
   acceptance boundary, error handling — write the answer with the strongest grounds into the plan
   as a provisional answer, list it with its overturn condition (what the person would say to
   overturn it) in the plan's list of provisional answers, and return it to the caller: cycle puts
   it in the terminal report, so do not send it back to brainstorm and wait. Deciding one silently,
   off that list, is a counter-example.
-- A requirement with no qualifying test that the specification does not declare as human or
-  platform inspection is a gap in the specification: do not stop, and do not make up its
-  verification in the plan. Return its success condition as unverified, with a proposed
-  verification to add to the specification.
+- A requirement with no qualifying test that the change agreement (or specification) does not
+  declare as human or platform inspection is a gap in it: do not stop, and do not make up its
+  verification in the plan. Return its success condition as unverified, with how a person can
+  confirm it or a check that could be added.
 - A human check inside a step is written as an ordinary sentence in that step, and only for an
   irreversible operation, a privileged operation, or a dangerous target. A judgment the plan does
   not settle is the implementer's to take as a provisional answer; it hands back only for a
-  contradiction with the approved specification (to brainstorm) or with the plan (to cycle). Acceptance of the result belongs to the end of
+  contradiction with approved content — the change agreement, a specification, the screen
+  agreement — (to brainstorm) or with the plan (to cycle). Acceptance of the result belongs to the end of
   the cycle.
 - When neither the project's instructions nor the ecosystem's standard tool fixes a test
   command, decide it here.
@@ -66,11 +68,11 @@ read it before writing.
 2. Adversarial review, only when the plan's own decisions can contradict each other — steps that
    depend on one another, or one specification heading driving several steps. Say that reason,
    then launch one separate-context agent on the plan's own quality, and a second against the
-   specification only when the match is one no check can make. A plan whose steps stand alone
+   change agreement and specifications only when the match is one no check can make. A plan whose steps stand alone
    gets none. Fix every finding, including those that need a decision; do not ask the person about
    them. Put each decision taken, with its overturn condition, in the plan's list of provisional
-   answers. Only a finding whose fix would contradict the approved specification is not fixed in
-   the plan: hand it back to brainstorm.
+   answers. Only a finding whose fix would contradict approved content (the change agreement, a
+   specification, the screen agreement) is not fixed in the plan: hand it back to brainstorm.
 3. Stage only the plan, commit it on the work branch, and return the path, the provisional
    answers, and the unverified requirements. Showing it to the person and waiting for approval is a counter-example.
 

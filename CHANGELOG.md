@@ -30,6 +30,15 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   test already pinning behavior after its change agreement was deleted is not proposed for
   deletion only because no permanent specification describes it. A direct call also leaves the
   change agreement and the screen agreement unfixed, guiding to brainstorm.
+- **BREAKING** `ba0918-plan` and `ba0918-implement` — they take the committed change agreement
+  plus the governing permanent specification paths (a specification with requirements not yet
+  built only when the branch holds no change agreement). Every `Decided:` line in the change
+  agreement's Delegated section is built as written; without a change agreement, the lines the
+  approval diff added or changed are. A contradiction with any approved content (change
+  agreement, specification, screen agreement) hands back to brainstorm. A requirement with no
+  qualifying oracle is returned as unverified with how a person can confirm it or a check that
+  could be added, no longer with a verification to add to the specification. Resuming reads the
+  plan, else the change agreement or specification, with `git log`.
 
 ## [0.16.0] - 2026-12-07
 

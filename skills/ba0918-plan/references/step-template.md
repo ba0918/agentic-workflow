@@ -28,10 +28,10 @@ Guidance per field:
   irreversible, say that a human runs or confirms it. Name only tests that meet the Evidence
   conditions in the ba0918-review skill's `references/oracle-evidence.md`. Do not add tests for
   conditions already true or match their count to the number of Done conditions; use one test per
-  behavior being implemented. If no test qualifies and the specification does not require human
-  or platform inspection, mark the condition unverified and go on (SKILL.md's Boundaries) — never
-  a provisional answer or a made-up test: an oracle counts only when the specification declares
-  what it enforces, and a plan cannot declare that.
+  behavior being implemented. If no test qualifies and the change agreement (or specification)
+  does not require human or platform inspection, mark the condition unverified and go on
+  (SKILL.md's Boundaries) — never a provisional answer or a made-up test: an oracle counts only
+  when approved content declares what it enforces, and a plan cannot declare that.
 - **Left to the implementer** holds choices delegated for this step; plan-wide ones go in the
   plan-level section. Naming, internal
   structure, and helper extraction usually qualify; input formats, limits, error behavior, and
