@@ -9,9 +9,9 @@ ones), and its success conditions are in the scope.
 
 Every full review and every diff review gets one comparison reviewer (the ba0918-review skill's
 `references/comparison.md`, read before the first review), whatever the caller's reason says: the
-reason does not name it. Give it the agreement path and the path of `evidence/` in it. In a diff
-review the comparison reviewer receives only comparison findings, and the other reviewers never
-receive those.
+reason does not name it. Give it the agreement path, the path of `evidence/` in it, and the latest
+approval commit. In a diff review the comparison reviewer receives only comparison findings, and
+the other reviewers never receive those.
 
 **Comparison-only form**, when the caller's reason added no review: step 2 launches the comparison
 reviewer alone and a findings file is created; its visible findings go through step 3's diff loop,

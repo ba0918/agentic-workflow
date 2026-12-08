@@ -40,10 +40,12 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   deletion findings, and nothing is raised as absent from the specification or proposed for adding
   there, in cycle or in a direct diagnosis. The counterpart of code, plans, skill text and other
   documents is the branch's change agreement plus the governing permanent specifications.
-- **BREAKING** `ba0918-review` — every reviewer except the comparison reviewer is told that the
-  approved documents (change agreement, permanent specifications, glossary, principles, screen
-  agreement and samples) as they stand at the latest approval commit are approved content; only a
-  later change to them is raised, to be reverted. In the Evidence conditions, "the specification"
+- **BREAKING** `ba0918-review` — every reviewer is told that the approved documents (change
+  agreement, permanent specifications, glossary, principles, screen agreement and samples) as they
+  stand at the latest approval commit are approved content; only a later change to them is raised,
+  to be reverted. The comparison reviewer, which also receives the latest approval commit, applies
+  this to the screen agreement and samples and raises such a change as a comparison finding. In
+  the Evidence conditions, "the specification"
   now includes the branch's change agreement (for iterate, the request); a test of a supplement
   supporting a requested requirement or of a reported provisional answer qualifies, and a product
   test already pinning behavior after its change agreement was deleted is not proposed for

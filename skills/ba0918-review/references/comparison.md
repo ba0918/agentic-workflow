@@ -24,6 +24,9 @@ exists in `evidence/` and has been judged).
   are outside the agreement.
 - Compare only with the samples on this branch; an earlier sample in history is never the
   baseline.
+- `agreement.md` and `sample/` as they stand at the latest approval commit in your prompt are
+  approved content and the baseline: never propose fixing or deleting them. A change made to them
+  after that commit is a comparison finding, to be reverted.
 - Compare what was built, not how: the product may reuse a sample's code copied into it. Raising
   that reuse as a finding is a counter-example, and reuse never makes a screen matched without
   its evidence.
