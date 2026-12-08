@@ -5,9 +5,9 @@ description: "Workflow station of the ba0918 workflow that turns approved specif
 
 # Plan
 
-Write the implementation plan for approved specifications. The reader is an LLM that knows
-nothing of this conversation; it gets the plan path, the repository, and nothing else. Anything
-the reader cannot recover from those must be in the plan.
+Write the implementation plan for an approved change agreement (or specifications). The reader is
+an LLM that knows nothing of this conversation; it gets the plan path, the repository, and nothing
+else. Anything the reader cannot recover from those must be in the plan.
 
 ba0918-cycle calls this skill only when it decides a plan is needed; a person may also call it
 directly.
