@@ -12,5 +12,11 @@ reason, only when a fix could spread beyond where it was made. A finding that is
 the person (an exposed secret, a fix needing an irreversible operation) goes to the person
 unfixed. Fix nothing when the person said to only look, when the target is not your own working
 branch (someone else's branch, the merge target), or when the target is a document the person
-approves (principles, glossary, specification) — only brainstorm changes those, so the report adds
-guidance to call it. Handing over the report and asking "shall I fix these?" is a counter-example.
+approves (principles, glossary, specification, change agreement, screen agreement) — only
+brainstorm changes those, so the report adds guidance to call it. Handing over the report and
+asking "shall I fix these?" is a counter-example.
+
+A diagnosis judges conformance as a review inside cycle does: a detail no permanent specification
+describes is never a finding, `record_only` included, and the report never proposes adding it to
+the specification. Once a change agreement is deleted at convergence, the product and its tests
+are canonical for such details.

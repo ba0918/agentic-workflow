@@ -10,6 +10,27 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 
 ## [Unreleased]
 
+### Changed
+
+- **BREAKING** `ba0918-review` — conformance checks two things only, in code, skill text and
+  documents alike: approved content missing or contradicted (the change agreement's requirements
+  and `Decided:` lines, the permanent specifications' external contracts, invariants and
+  prohibitions, what the branch does not build), and changes bundled in that support no requested
+  requirement or verification failing the Evidence conditions. What the implementing side added to
+  make a requested requirement work, and reported provisional answers, are no longer drift or
+  deletion findings, and nothing is raised as absent from the specification or proposed for adding
+  there, in cycle or in a direct diagnosis. The counterpart of code, plans, skill text and other
+  documents is the branch's change agreement plus the governing permanent specifications.
+- **BREAKING** `ba0918-review` — every reviewer except the comparison reviewer is told that the
+  approved documents (change agreement, permanent specifications, glossary, principles, screen
+  agreement and samples) as they stand at the latest approval commit are approved content; only a
+  later change to them is raised, to be reverted. In the Evidence conditions, "the specification"
+  now includes the branch's change agreement (for iterate, the request); a test of a supplement
+  supporting a requested requirement or of a reported provisional answer qualifies, and a product
+  test already pinning behavior after its change agreement was deleted is not proposed for
+  deletion only because no permanent specification describes it. A direct call also leaves the
+  change agreement and the screen agreement unfixed, guiding to brainstorm.
+
 ## [0.16.0] - 2026-12-07
 
 ### Changed
