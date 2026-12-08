@@ -39,6 +39,21 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   qualifying oracle is returned as unverified with how a person can confirm it or a check that
   could be added, no longer with a verification to add to the specification. Resuming reads the
   plan, else the change agreement or specification, with `git log`.
+- **BREAKING** `ba0918-cycle` — it takes the approved change agreement (`docs/changes/<name>.md`
+  by default) and the governing permanent specification paths; its scope is every requirement of
+  the change agreement plus the screen agreement's success conditions. A specification passed
+  without a change agreement still runs on the headings its approval diff added or changed. A
+  missing approval commit is found in the branch's history from the commits adding or changing the
+  change agreement, `agreement.md` or `sample/`. The default comparison base is the first approval
+  commit when it is the branch's first commit, and automatic profile selection leaves out what the
+  approval commits changed in approved documents. Review receives the approval commits and the
+  approved document paths.
+- **BREAKING** `ba0918-cycle` — on ending 1, unverified remaining included, a commit deletes the
+  change agreement together with the plan before the terminal report; the permanent documents the
+  approval changed stay. Endings 2–4 keep it. The terminal report no longer lists rules absent
+  from the specification with proposals to add them there; an unverified condition carries how a
+  person can confirm it or a check that could be added. The fixer's contract counts the change
+  agreement in the Evidence conditions and hands back on a contradiction with any approved content.
 
 ## [0.16.0] - 2026-12-07
 
