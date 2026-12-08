@@ -89,7 +89,8 @@ that section lists.
 ## When to have a plan written
 
 By default no plan: the change agreement (or specification) goes to implement as it is. Have
-ba0918-plan write one only when the work is more than an implementer holds at once, or a person is known to take over
+ba0918-plan write one only when the work is more than an implementer holds at once, or a person is
+known to take over
 midway; state that reason in one line, then delegate as **Delegations** says. The plan comes back
 committed on the branch: go on to implement without approval. Carry the plan's provisional answers
 to the terminal report; a requirement plan returned as unverified stays unverified in **Checking
@@ -142,13 +143,15 @@ so a reported rule is not taken for a change bundled in unasked.
 ## Delegations
 
 - **plan (only when a plan is written):** carry the change agreement and specification paths,
-  scope, branch, and worktree path; for a rewrite, also the existing plan path and its reason — the hand-back reason, or from the
+  scope, branch, and worktree path; for a rewrite, also the existing plan path and its reason — the
+  hand-back reason, or from the
   assumption check the replaced assumption and its replacement. It returns
   the committed plan path, its provisional answers (the four items of the terminal report), and
   the requirements it returns as unverified, each with how a person can confirm it or a check that
   could be added; or a hand-back with its reason.
 - **implement:** carry the change agreement and specification paths, scope, branch, worktree
-  path, the plan path when there is one, and the two sentences below. It returns commits, verification results per success
+  path, the plan path when there is one, and the two sentences below. It returns commits,
+  verification results per success
   condition, provisional answers (the four items), out-of-scope problems it found, and unplanned
   changes with reasons; or a hand-back with its reason; or, when swapping its own assumption did
   not help, its assumption stack.
@@ -162,7 +165,8 @@ so a reported rule is not taken for a change bundled in unasked.
   is absent with its reason.
 - **fixer:** carry visible findings (with no review, the unmet conditions) with their provisional
   answers, change agreement and specification paths and scope (and the plan path when there is
-  one), branch, worktree path, and the contract below; from the assumption check, also the stack and the replacement. It
+  one), branch, worktree path, and the contract below; from the assumption check, also the stack and
+  the replacement. It
   returns commits and which finding each addresses, the verification results of the success
   conditions those findings or conditions touch, out-of-scope problems it found, and provisional
   answers (the four items), or a hand-back. For a finding `still_present` after a fix, also carry
@@ -297,7 +301,8 @@ visible findings count; a `record_only` finding near a fix does not. A chain see
 reviews that do not directly follow a fix does not count either.
 
 On ending 1 (unverified remaining included), add a commit on the branch that deletes the change
-agreement when the branch holds one and the plan when one was written, then write the terminal report: the merge target
+agreement when the branch holds one and the plan when one was written, then write the terminal
+report: the merge target
 never gets them, and git history keeps them. The permanent documents the approval commit changed
 stay. Other endings keep both for the next run. The agreement path follows `references/screens.md`
 instead; when it is deleted too, the same commit may carry it.
@@ -316,7 +321,8 @@ or unverified (with why); how to view the diff; and, last, **look here first**. 
 fixed findings, forwarded observations, reasoned unplanned changes, and open findings; the
 provisional answers plan, implement, fixers, and findings chose; why a plan was written, and that
 it was rewritten; for each assumption-check attempt, its stack, plus the proposed change to the
-approved document when it ended on a contradiction with approved content. When a full review ran optional seats: which attended and which were absent, each
+approved document when it ended on a contradiction with approved content. When a full review ran
+optional seats: which attended and which were absent, each
 absence with its reason. When no review ran at all: "no review was run" and, in one line, why the
 caller's one-line reason added none — in the body, never under **look here first**: that reason
 lives only in the conversation, and the report becomes the pull request's body. Omitting it is a

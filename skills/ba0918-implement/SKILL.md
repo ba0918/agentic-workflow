@@ -49,7 +49,8 @@ no qualifying test exists) is not a reason to stop: build it, and return its suc
 unverified, with how a person can confirm it or a check that could be added.
 
 A product, design, persistence, or technology judgment the plan, the change agreement, and the
-specifications do not settle is not a reason to stop. Take the answer with the strongest grounds as a provisional answer,
+specifications do not settle is not a reason to stop. Take the answer with the strongest grounds as
+a provisional answer,
 go on, and report it with its overturn condition (what the person would say to overturn it).
 Before choosing one, ask whether running something in the worktree would answer the question (what
 a library returns, whether a check passes, how long a command takes). That is a fact, not a
@@ -102,7 +103,8 @@ condition. A standard tool that must be installed first is asked about before in
 - A problem found outside the scope is not fixed and not asked about: list it in the final report.
 - Do not invent verification of verification: tests whose subject is a check or test helper itself,
   and tests pinning workflow prose, are created only when the plan, a finding, the change
-  agreement, or a specification requires them. This does not bar unit tests of product helpers for behavior they support.
+  agreement, or a specification requires them. This does not bar unit tests of product helpers for
+  behavior they support.
 - For a deletion finding, no failing test is needed. Completion evidence is all existing checks
   passing after deletion.
 - Keeping secrets out of commits is your responsibility; nothing scans for you.
@@ -110,7 +112,8 @@ condition. A standard tool that must be installed first is asked about before in
 ## Resuming
 
 There is no progress file. To resume, read the plan (or, without one, the change agreement or the
-specification), `git log`, the working diff, and `git status`, and infer where you are. Work that leaves no trace in git
+specification), `git log`, the working diff, and `git status`, and infer where you are. Work that
+leaves no trace in git
 (check-only steps, external checks) and approved-but-unexecuted human decisions are redone or
 re-asked.
 

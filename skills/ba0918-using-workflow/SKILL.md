@@ -38,7 +38,8 @@ outside reach · interdependent change sites · what would notice a mistake → 
 | the loop | a fix can spread beyond where it was made |
 
 Reviewers are one per perspective: one, or two when a change agreement or specification must be
-matched and no machine check sees that match. A single site, independent changes, and mistakes a machine check
+matched and no machine check sees that match. A single site, independent changes, and mistakes a
+machine check
 catches all take zero. Several interdependent change sites stay the line's only reason for
 review. Apart from the line, ba0918-cycle launches a comparison reviewer itself when the working
 branch holds a screen agreement.
@@ -112,5 +113,6 @@ problem in a function you added this time: fix it without asking.
 An approved change agreement (or an approved specification with requirements not yet
 implemented), or work with in-progress records, is not rewound; it enters from where it left off,
 and its skill's resume rules own the records. "Implement it" on a work branch or specification left
-at "specification only" is ba0918-cycle — implementing by hand there is a counter-example. A skill outside the table fires on its own
+at "specification only" is ba0918-cycle — implementing by hand there is a counter-example. A skill
+outside the table fires on its own
 description.

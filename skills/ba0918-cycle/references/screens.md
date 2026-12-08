@@ -19,7 +19,8 @@ the comparison reviewer looking again after each fix. No quality reviewer (excep
 below), no optional seats, no step 4. Only the agreement's success conditions and comparison
 findings (on the resume below, also the inherited findings of another perspective) use the
 findings file, the diff loop, and the assumption check. The change agreement's (or
-specification's) success conditions take a run with no review's path in full: one unmet goes to a fixer as a
+specification's) success conditions take a run with no review's path in full: one unmet goes to a
+fixer as a
 condition without a finding ID and is confirmed from the fixer's results, the same one unmet twice
 ends the run as no progress at once (ending 3), and "run more" sends it to a fixer again. When
 such a fixer returns commits that took a screen's evidence again, run a diff review with the
@@ -39,7 +40,8 @@ report then also lists the inherited findings that reviewer evaluated.
 ## Delegations and findings
 
 - When a plan is written, plan gets `agreement.md` in the agreement path beside the change
-  agreement and specification paths. implement and every fixer sent for findings or conditions get the agreement path; paste
+  agreement and specification paths. implement and every fixer sent for findings or conditions get
+  the agreement path; paste
   into that fixer's prompt the ba0918-implement skill's `references/screens.md`, whose
   **Evidence** rule sets when evidence is taken again. The fixer making the deleting commit gets
   the fixer contract, the agreement path, and the rule of **Deleting the agreement path** below
@@ -74,5 +76,6 @@ in their own. Every other case
 — unverified remaining with an agreement success condition unverified, or any other ending — keeps
 the agreement path: the report says it remains, and when the person accepts the rest the main
 session makes the deleting commit the same way. Counter-examples: keeping it when only change
-agreement or specification conditions are unverified and the comparison passed; deleting it while an agreement
+agreement or specification conditions are unverified and the comparison passed; deleting it while an
+agreement
 condition is unverified.

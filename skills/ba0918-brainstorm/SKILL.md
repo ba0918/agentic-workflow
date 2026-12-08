@@ -127,7 +127,8 @@ and the files written; for anything else, the call and what comes back. The exam
 decided, so ask it with no recommendation: the person's answer settles it. Edge behavior the example
 does not show (which exit code wins when errors combine, which inputs are errors) is not asked
 and stays delegated. What the person accepts or corrects becomes an external contract, written in
-the permanent specification; what they leave to you stays delegated. Note in the progress file's position that the example was shown. When more
+the permanent specification; what they leave to you stays delegated. Note in the progress file's
+position that the example was shown. When more
 interface is decided after it, in a round or not, ask again the same way before approval. With
 nothing decided without asking, do not ask. Listing an unasked command form only as a delegated
 line and going to approval is a counter-example.
@@ -197,7 +198,8 @@ asks.
    only when the record is long enough that reading it back here would not catch the drift. A
    change of a few standalone requirements gets none. Give reviewers only the change agreement,
    the specifications changed, and those one link away, linking to them or linked from them —
-   never the whole specification home: in a large context, reviewers miss contradictions too. New findings become branches: ask those of
+   never the whole specification home: in a large context, reviewers miss contradictions too. New
+   findings become branches: ask those of
    the three kinds, decide the others and record them as delegated. Putting a split the review
    found between combined rules to the person as it stands is a counter-example.
 2. Ask the usage example (External interfaces) when an interface decided without asking has not
