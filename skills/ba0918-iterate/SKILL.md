@@ -119,12 +119,13 @@ substitutions apply:
 | In cycle's body | Read here as |
 |---|---|
 | the required change agreement (or specification) paths and approval commit, and the scope they set | the request; specification paths only when given |
+| the approval commits and approved document paths (in every review delegation, and left out of automatic profile selection) | only when an earlier run left a change agreement or screen agreement on the branch: this session finds their approval commits in the branch's history as cycle's Inputs describe, passes those commits and the approved document paths to every review delegation, and automatic profile selection leaves out what those commits changed. With neither on the branch, no approval commit is passed |
 | the branch name contains the specification's name | a short name for the request |
 | the received change agreement and specifications as review's counterpart | the given paths, or the specifications the judgment found, plus a change agreement still on the branch |
 | when to have a plan written | never: work that large is not small and already stopped at the judgment |
 | inferring what is done from the plan or specification and `git log`, then delegating the rest to implement | no inference: the request goes to the implementer in one delegation, after the judgment |
-| the implement delegation (specification paths, scope, branch, worktree path) | the implementer delegation (request, the judgment's enumeration, the specification paths if any, branch, worktree path), with the contract's hand-back reasons read as: a file outside the enumeration; a contradiction with the specification |
-| the specification paths and scope in the fixer delegation | the request, and the specification paths if any; the contract's hand-back reason reads as a contradiction with the specification |
+| the implement delegation (specification paths, scope, branch, worktree path) | the implementer delegation (request, the judgment's enumeration, the specification paths if any, branch, worktree path), with the contract's hand-back reasons read as: a file outside the enumeration; a contradiction with the specification or with a change agreement still on the branch |
+| the specification paths and scope in the fixer delegation | the request, and the specification paths if any; the contract's hand-back reason reads as a contradiction with the specification or with a change agreement still on the branch |
 | "every success condition is confirmed" in ending 1 | the request is met; with a specification, also no contradiction with the contracts or prohibitions the request touches, and the success conditions it touches when an existing specification has them |
 | each success condition's state in the terminal report | one line on whether the request was met; when an existing specification has success conditions the request touches, those too |
 | "run more" re-entering at step 1 when requirements or plan steps remain | always the diff loop |

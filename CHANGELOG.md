@@ -85,8 +85,11 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   when needed) from `ba0918-brainstorm` before cycle. A second reviewer is added when a change
   agreement or specification must be matched and no machine check sees it.
 - **BREAKING** `ba0918-iterate` — a change agreement left on the work branch by a cycle that ended
-  without converging counts beside the specifications for condition 3 and review's counterpart,
-  and the leftover change agreement and plan are deleted on ending 1 outside the enumeration cap.
+  without converging counts beside the specifications for condition 3, review's counterpart and
+  the implementer's and fixer's hand-back, and the leftover change agreement and plan are deleted
+  on ending 1 outside the enumeration cap. With a leftover change agreement or screen agreement,
+  their approval commits are found in the branch's history and passed with the approved document
+  paths to every review, and automatic profile selection leaves out what those commits changed.
   A request to build an approved change agreement or specification not yet implemented stops with
   no commit and guides to `ba0918-cycle`, the one case iterate guides there. With a specification,
   ending 1 checks the request against the contracts and prohibitions it touches, and success
