@@ -12,7 +12,7 @@ adds, changes, or removes; the product's other screens are not agreed again.
 | appearance | colour, font, spacing, how controls look; for a TUI, colour, emphasis, borders |
 
 A later level assumes the earlier ones are settled. What a screen shows is in no level: it is
-behavior, written in the specification (Where it is written).
+behavior, written as a contract in the permanent specification (Where it is written).
 
 ## Screens and navigation: always asked
 
@@ -57,18 +57,20 @@ is, when only the list screen changes, is a counter-example.
 
 ## Where it is written
 
-The specification body gets, as requirements, the screens and navigation (verified by a test that
-walks the agreed flow) and the **shown content**: what a screen shows — wording, data, order, and
-the condition for showing a row or text (verified by tests of what is shown, with no sample).
-Write shown content at the granularity the person decided — which data, under which condition,
-and the wording when the person chose it — never every label on the screen.
+The permanent specification gets, as external contracts, the screens and navigation and the
+**shown content**: what a screen shows — wording, data, order, and the condition for showing a row
+or text. The change agreement gets this run's requirements for them with their verification (a
+test that walks the agreed flow; tests of what is shown, with no sample). Write shown content at
+the granularity the person decided — which data, under which condition, and the wording when the
+person chose it — never every label on the screen.
 
 Layout and appearance — where and how things are shown (position, colour, size) — never go in the
 project's specification home: a requirement left there outlives the sample it points to, with no
 way to verify it, and contradicts later small tasks that change a screen as specified. They go in
 the **screen agreement**, written when any screen is agreed to layout or appearance (with screens
-and navigation only, there is none), and are deleted with it at convergence. The specification
-never points at the agreement or a sample path: after convergence it points at nothing.
+and navigation only, there is none), and are deleted with it at convergence. A permanent
+specification never points at the agreement or a sample path: after convergence it points at
+nothing.
 
 | Example | Where |
 |---|---|
@@ -84,7 +86,7 @@ Counter-examples: "this screen looks like the sample in this commit" in a specif
 specification linking to `agreement.md`; every heading, button, and column label copied into the
 specification as requirements.
 
-The screen agreement is approved like a specification but lives only on the working branch, as
+The screen agreement is approved like the change agreement and lives only on the working branch, as
 `agreement.md` in the agreement path (the place the ba0918-cycle skill's **Inputs** defines, the
 same one a later start without a path looks in), beside `sample/` holding the samples' code and
 the images shown. Draft both in `.agents/tmp/` until approval. For each screen:
@@ -111,17 +113,15 @@ the comparison reviewer alone.
 
 ## Approval and the branch
 
-Ask approval for the agreement and the sample images, giving their paths, together with the
-specification diff; what is approved is the content of the files shown. After approval the main
-session creates the branch, adds the agreement and `sample/`, unchanged, at the agreement path as
-the branch's first commit, and passes the agreement path with that commit, an approval commit too,
-to ba0918-cycle. The approval commit on the parent branch never holds them. With "specification
-only", it still creates the branch and that commit, then ends, returning the branch name, that
-commit, and the agreement path beside the specification paths, for a later "implement it" to run
-ba0918-cycle on that branch: a sample left in `.agents/tmp/` is lost to a later "implement it" in
-another session. When a brainstorm after a hand-back changes the agreement or a
-sample, the main session adds a commit replacing them on the existing branch and passes it to
-ba0918-cycle as an approval commit too.
+Stage the agreement and `sample/` at the agreement path on the work branch, beside the change
+agreement and any permanent document changes, and ask approval giving the agreement's and the
+sample images' paths with the rest; what is approved is the staged content. They go into the
+branch's first approval commit, and the agreement path goes to ba0918-cycle with that commit. With
+"specification only", the branch and that commit are made all the same, and the agreement path is
+returned with the rest, for a later "implement it" to run ba0918-cycle on that branch: a sample
+left in `.agents/tmp/` is lost to a later "implement it" in another session. When a brainstorm
+after a hand-back changes the agreement or a sample, the replacement goes into the new approval
+commit on the existing branch.
 
-Right after the commit that adds or replaces the agreement, the main session deletes the drafts
-in `.agents/tmp/`. Keeping them there for the next request to reuse is a counter-example.
+Right after the approval commit, delete the drafts in `.agents/tmp/`. Keeping them there for the
+next request to reuse is a counter-example.

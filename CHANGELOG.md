@@ -12,6 +12,24 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 
 ### Changed
 
+- **BREAKING** `ba0918-brainstorm` — it writes two layers, alike for code, skill text and
+  documents. A permanent specification (`docs/spec/` by default) keeps only what the product cannot
+  show: responsibilities, external contracts and invariants, permanent prohibitions, rejected
+  alternatives and undecided items carried forward; it no longer takes the success condition /
+  counter-example / verification form, this run's scope, or Delegated lines. A **change agreement**
+  on the work branch (`docs/changes/<name>.md` by default) holds the result in one sentence, the
+  requirements with success conditions, counter-examples and verification, built and unbuilt
+  scope, Delegated with every `Decided:` line, and links to the governing permanent
+  specifications. When no permanent item or glossary entry changes, nothing under the
+  specification home is created or changed. An external interface the person accepted or
+  corrected in the usage example goes to the permanent specification as a contract.
+- **BREAKING** `ba0918-brainstorm` — approval happens on the work branch: the main session creates
+  the branch and its worktree first, and the change agreement, changed permanent documents and any
+  screen agreement and samples are committed together as the branch's first commit, never on the
+  parent branch; "specification only" makes that commit too and returns the branch, worktree,
+  approval commit and paths. A revision after a hand-back is a new approval commit on the same
+  branch. A brainstorm with nothing to build writes no change agreement, commits the permanent
+  documents on the current branch and does not start cycle.
 - **BREAKING** `ba0918-review` — conformance checks two things only, in code, skill text and
   documents alike: approved content missing or contradicted (the change agreement's requirements
   and `Decided:` lines, the permanent specifications' external contracts, invariants and
