@@ -16,7 +16,5 @@ approves (principles, glossary, specification, change agreement, screen agreemen
 brainstorm changes those, so the report adds guidance to call it. Handing over the report and
 asking "shall I fix these?" is a counter-example.
 
-A diagnosis judges conformance as a review inside cycle does: a detail no permanent specification
-describes is never a finding, `record_only` included, and the report never proposes adding it to
-the specification. Once a change agreement is deleted at convergence, the product and its tests
-are canonical for such details.
+The report never flags a detail as absent from the permanent specifications, nor proposes adding
+it there.

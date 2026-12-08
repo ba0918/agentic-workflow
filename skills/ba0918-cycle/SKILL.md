@@ -31,13 +31,10 @@ stops and asks the person.
 Optional: round-trip limit (default none: loop until convergence), review strength (the
 person's choice, default `standard`), comparison base (default: the first approval commit when it
 is the branch's first commit, kept when a hand-back adds approval commits later; otherwise
-merge-base with the branch's parent), profiles (default: chosen from changed paths by the review
-skill's path mapping, leaving out the changes the approval commits made to the approved documents
-— change agreement, specifications, glossary, principles, `agreement.md` and `sample/` — but not
-later changes to them),
-optional seats (the person's word, such as "one seat this time"; default: the list in their
-user-scope instructions, as the review skill's **Optional seats** says), review items (what the
-person or caller wants every review to check besides the profiles; default none).
+merge-base with the branch's parent), profiles (default: chosen by the review skill's path
+mapping), optional seats (the person's word, such as "one seat this time"; default: the list in
+their user-scope instructions, as the review skill's **Optional seats** says), review items (what
+the person or caller wants every review to check besides the profiles; default none).
 When the branch holds a screen agreement, the **agreement path** is an input too: the directory
 holding `agreement.md` and `sample/`, at the place the project's instructions give, else
 `visual-check/<name>/` (the name the branch contains). Brainstorm commits the agreement there in
@@ -189,12 +186,6 @@ those checks and the final whole-suite run passing. For a check oracle, run the 
 project's instructions name, else the ecosystem's standard tool, else one chosen by reading the
 repository and run once to show it works (a provisional answer). For an artifact, leave it judgeable
 by an independent review and pass its format check.
-In the Evidence conditions below, "the specification" means the governing permanent
-specifications, the branch's change agreement, and its screen agreement when it holds one, or the
-public user-facing documentation when none exists; supported environments are those it declares.
-A test of what makes a requested requirement work, or of a provisional answer you report, enforces
-a rule stated for that requirement; a provisional answer fixing an external interface counts as a
-provisional contract declaration; the conditions otherwise hold in full.
 For a deletion, completion is all existing checks passing after deletion; no failing test is needed.
 One concern per commit; `git add <path>` only; never disable hooks; never name a station or finding
 ID in a commit message. Fix a finding that carries a provisional answer by that answer. When the fix needs a
@@ -210,7 +201,9 @@ Stop and ask before an irreversible or privileged operation, an unsafe, privileg
 probe (reaching the network, installing something), a dangerous target, or a spreading accident.
 
 Immediately below that contract, paste the first paragraph from the ba0918-review skill's
-`references/oracle-evidence.md`.
+`references/oracle-evidence.md`, then from its **Writing a finding** the item defining "the
+specification" in the Evidence conditions and the item on product tests whose change agreement
+was deleted.
 Every prompt is self-contained; never assume a delegate loaded a skill or read the conversation.
 
 ## Judgment stays here
