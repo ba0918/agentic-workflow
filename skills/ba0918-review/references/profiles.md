@@ -2,6 +2,7 @@
 
 When cycle is the caller and no profile was given, choose from changed paths: `skills/` → Skill;
 `docs/` and top-level explanatory documents → Document; other source and configuration → Code.
+Leave out what the approval commits changed in approved documents; later changes to them count.
 A direct call uses the person's choice. Several kinds → every profile that applies; each finding
 records which one it came from.
 

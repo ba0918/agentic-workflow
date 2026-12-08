@@ -47,7 +47,11 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   supporting a requested requirement or of a reported provisional answer qualifies, and a product
   test already pinning behavior after its change agreement was deleted is not proposed for
   deletion only because no permanent specification describes it. A direct call also leaves the
-  change agreement and the screen agreement unfixed, guiding to brainstorm.
+  change agreement and the screen agreement unfixed, guiding to brainstorm. Review takes the
+  approval commits and approved document paths as an input, and automatic profile selection leaves
+  out what the approval commits changed in approved documents. A given scope no longer limits
+  conformance to its requirements; it only keeps a requirement outside it, left unbuilt, from
+  being a finding.
 - **BREAKING** `ba0918-plan` and `ba0918-implement` — they take the committed change agreement
   plus the governing permanent specification paths (a specification with requirements not yet
   built only when the branch holds no change agreement). Every `Decided:` line in the change

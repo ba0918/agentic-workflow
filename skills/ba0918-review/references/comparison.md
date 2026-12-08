@@ -7,7 +7,8 @@ and what implement put in `evidence/`: an image of each built screen (a TUI: the
 text) and, for a screen agreed to appearance, the pixel differences the comparison check found
 (a TUI: each differing cell with its character, colour, and emphasis differences; "pixel
 differences" below means these for a TUI).
-You check the agreement's success conditions only, never the specification's requirements, and
+You check the agreement's success conditions only, never the change agreement's or a
+specification's requirements, and
 raise only comparison findings. A
 screen with no image in `evidence/` cannot be compared: never judge it matched; raise it as a
 comparison finding (profile `Code`, severity `warn`, action `fix_and_verify`, oracle: the image
