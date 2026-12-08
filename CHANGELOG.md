@@ -72,6 +72,18 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   from the specification with proposals to add them there; an unverified condition carries how a
   person can confirm it or a check that could be added. The fixer's contract counts the change
   agreement in the Evidence conditions and hands back on a contradiction with any approved content.
+- **BREAKING** `ba0918-using-workflow` and `ba0918-investigate` — an approved change agreement on a
+  work branch, like an approved specification with requirements not yet built, enters
+  `ba0918-cycle`; a medium-or-larger change gets a change agreement (and a permanent specification
+  when needed) from `ba0918-brainstorm` before cycle. A second reviewer is added when a change
+  agreement or specification must be matched and no machine check sees it.
+- **BREAKING** `ba0918-iterate` — a change agreement left on the work branch by a cycle that ended
+  without converging counts beside the specifications for condition 3 and review's counterpart,
+  and the leftover change agreement and plan are deleted on ending 1 outside the enumeration cap.
+  A request to build an approved change agreement or specification not yet implemented stops with
+  no commit and guides to `ba0918-cycle`, the one case iterate guides there. With a specification,
+  ending 1 checks the request against the contracts and prohibitions it touches, and success
+  conditions only where an existing specification still has them.
 
 ## [0.16.0] - 2026-12-07
 

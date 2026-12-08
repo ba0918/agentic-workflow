@@ -30,7 +30,8 @@ A **small task** meets all four; file count is irrelevant.
 2. No specification decision: no new input kind, acceptance boundary, or error handling is
    decided for the first time by this task. A change to the screen list or the navigation between
    screens fails this even when made exactly as the person specified.
-3. If a specification exists, no contradiction with it. A change contradicting what the
+3. If a specification exists, no contradiction with it; nor with a change agreement still on the
+   work branch. A change contradicting what the
    specification says a screen shows (a **shown-content** requirement: wording, data, order, the
    condition for showing a row or text) fails this, even when made exactly as the person specified.
 4. The impact is readable: the judgment enumerates every file to change (files to be created included;
@@ -87,7 +88,8 @@ person, ask; never revert it.
 
 Judging here, search the same way. Found specifications count as given — for condition 3, review,
 and the guidance table's "with the existing specification path if any"; none found, go on
-without; passing condition 3 unsearched is a counter-example.
+without; passing condition 3 unsearched is a counter-example. A change agreement an earlier run
+left on the work branch counts as given too, for condition 3 and review.
 
 The verdict is a proposal; the decision is here, as with reviewers in cycle. A test file the
 implementer needs test-first but the enumeration lacks is added here — that gap alone does not
@@ -96,7 +98,10 @@ fail condition 4. No verdict: re-delegate once, then report none was possible an
 Not small: stop with guidance (the failed condition with grounds, the destination, a ready-to-use
 invocation); never start brainstorm or cycle yourself. Several failed: list all, destination from
 the highest row, since a clarified request may change verdicts 2 to 4. Guiding to cycle or
-offering "continue here anyway" is a counter-example.
+offering "continue here anyway" is a counter-example, with one exception: a request to build an
+approved change agreement or specification whose requirements are not yet implemented ("implement
+it" after "specification only") stops before judging, with no commit, and guides to
+`/ba0918-cycle <change agreement or specification path>` with the approval commit.
 
 | Failed | Also handed back for | Destination | Ready-to-use form |
 |---|---|---|---|
@@ -113,20 +118,21 @@ substitutions apply:
 
 | In cycle's body | Read here as |
 |---|---|
-| the required specification paths and approval commit, and the scope they set | the request; specification paths only when given |
+| the required change agreement (or specification) paths and approval commit, and the scope they set | the request; specification paths only when given |
 | the branch name contains the specification's name | a short name for the request |
-| the received specifications as review's counterpart | the given paths, or the specifications the judgment found |
+| the received change agreement and specifications as review's counterpart | the given paths, or the specifications the judgment found, plus a change agreement still on the branch |
 | when to have a plan written | never: work that large is not small and already stopped at the judgment |
 | inferring what is done from the plan or specification and `git log`, then delegating the rest to implement | no inference: the request goes to the implementer in one delegation, after the judgment |
 | the implement delegation (specification paths, scope, branch, worktree path) | the implementer delegation (request, the judgment's enumeration, the specification paths if any, branch, worktree path), with the contract's hand-back reasons read as: a file outside the enumeration; a contradiction with the specification |
 | the specification paths and scope in the fixer delegation | the request, and the specification paths if any; the contract's hand-back reason reads as a contradiction with the specification |
-| "every success condition is confirmed" in ending 1 | the request is met; with a specification, also the success conditions the request touches |
-| each success condition's state in the terminal report | one line on whether the request was met; with a specification, also the success conditions the request touches |
+| "every success condition is confirmed" in ending 1 | the request is met; with a specification, also no contradiction with the contracts or prohibitions the request touches, and the success conditions it touches when an existing specification has them |
+| each success condition's state in the terminal report | one line on whether the request was met; when an existing specification has success conditions the request touches, those too |
 | "run more" re-entering at step 1 when requirements or plan steps remain | always the diff loop |
 | the specification paths and scope in review delegations | the specification paths and the request, both |
 | ending 4 (a hand-back to brainstorm, or the assumption check ending on a contradiction) and its "run more or accept the rest" choice | the destination is the guidance table's; the choice is not offered — the report (as in Out above) adds the hand-back reason and the guidance, and the person restarts with a new request holding their answer |
 | a screen agreement on the branch (the comparison reviewer, the commit deleting the agreement path) | applies as written while the branch still holds one; the implementer (and this session when it implements) gets the agreement path and the ba0918-implement skill's `references/screens.md` as a fixer does. Only `removal.md` in the agreement path and the files under its `evidence/` are outside the enumeration cap: a change adding any other file for the comparison (the comparison check included) is handed back as a file outside it, even though the pasted rules describe adding one. The commit deleting the agreement path at convergence is the loop's own step, not counted in the enumeration. Where the request differs from the agreement, the request wins — no contradiction for condition 3 or a hand-back |
-| any other word meaning the received specification or scope (building the scope, unplanned changes) | the request (out-of-request changes); sentences about the plan (do not interpret it, a contradiction with it, the commit deleting it) do not apply — there is no plan |
+| a change agreement or plan on the branch (review's counterpart, the commit deleting them) | applies only when an earlier run left one: the change agreement joins review's counterpart and condition 3, and on ending 1 the leftover change agreement and plan are deleted, a loop step outside the enumeration cap like the agreement path's deletion |
+| any other word meaning the received change agreement, specification, or scope (building the scope, unplanned changes) | the request (out-of-request changes); other sentences about the plan (do not interpret it, a contradiction with it) do not apply — this run writes no plan |
 
 The **implementer** is cycle's fixer contract pasted in full with the two sentences, the request
 replacing the visible findings; the implement skill is not used. Where the reason did not name delegated implementation,
