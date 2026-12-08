@@ -10,6 +10,91 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
 
 ## [Unreleased]
 
+### Changed
+
+- **BREAKING** `ba0918-brainstorm` — it writes two layers, alike for code, skill text and
+  documents. A permanent specification (`docs/spec/` by default) keeps only what the product cannot
+  show: responsibilities, external contracts and invariants, permanent prohibitions, rejected
+  alternatives and undecided items carried forward; it no longer takes the success condition /
+  counter-example / verification form, this run's scope, or Delegated lines. A **change agreement**
+  on the work branch (`docs/changes/<name>.md` by default) holds the result in one sentence, the
+  requirements with success conditions, counter-examples and verification, built and unbuilt
+  scope, Delegated with every `Decided:` line, and links to the governing permanent
+  specifications. When no permanent item or glossary entry changes, nothing under the
+  specification home is created or changed. An external interface the person accepted or
+  corrected in the usage example goes to the permanent specification as a contract. The
+  finishing review covers the change agreement beside the changed specifications.
+- **BREAKING** `ba0918-brainstorm` — approval happens on the work branch: the main session creates
+  the branch and its worktree first, and the change agreement, changed permanent documents and any
+  screen agreement and samples are committed together as the branch's first commit, never on the
+  parent branch; "specification only" makes that commit too and returns the branch, worktree,
+  approval commit and paths. A revision after a hand-back is a new approval commit on the same
+  branch. A brainstorm with nothing to build writes no change agreement, commits the permanent
+  documents on the current branch and does not start cycle.
+- **BREAKING** `ba0918-review` — conformance checks two things only, in code, skill text and
+  documents alike: approved content missing or contradicted (the change agreement's requirements
+  and `Decided:` lines, the permanent specifications' external contracts, invariants and
+  prohibitions, what the branch does not build), and changes bundled in that support no requested
+  requirement or verification failing the Evidence conditions. What the implementing side added to
+  make a requested requirement work, and reported provisional answers, are no longer drift or
+  deletion findings, and nothing is raised as absent from the specification or proposed for adding
+  there, in cycle or in a direct diagnosis. The counterpart of code, plans, skill text and other
+  documents is the branch's change agreement plus the governing permanent specifications.
+- **BREAKING** `ba0918-review` — every reviewer is told that the approved documents (change
+  agreement, permanent specifications, glossary, principles, screen agreement and samples) as they
+  stand at the latest approval commit are approved content; only a later change to them is raised,
+  to be reverted. The comparison reviewer, which also receives the latest approval commit, applies
+  this to the screen agreement and samples and raises such a change as a comparison finding. In
+  the Evidence conditions, "the specification"
+  now includes the branch's change agreement (for iterate, the request); a test of a supplement
+  supporting a requested requirement or of a reported provisional answer qualifies, and a product
+  test already pinning behavior after its change agreement was deleted is not proposed for
+  deletion only because no permanent specification describes it. A direct call also leaves the
+  change agreement and the screen agreement unfixed, guiding to brainstorm. Review takes the
+  approval commits and approved document paths as an input, and automatic profile selection leaves
+  out what the approval commits changed in approved documents. A given scope no longer limits
+  conformance to its requirements; it only keeps a requirement outside it, left unbuilt, from
+  being a finding.
+- **BREAKING** `ba0918-plan` and `ba0918-implement` — they take the committed change agreement
+  plus the governing permanent specification paths (a specification with requirements not yet
+  built only when the branch holds no change agreement). Every `Decided:` line in the change
+  agreement's Delegated section is built as written; without a change agreement, the lines the
+  approval diff added or changed are. A contradiction with any approved content (change
+  agreement, specification, screen agreement) hands back to brainstorm. A requirement with no
+  qualifying oracle is returned as unverified with how a person can confirm it or a check that
+  could be added, no longer with a verification to add to the specification. Resuming reads the
+  plan, else the change agreement or specification, with `git log`.
+- **BREAKING** `ba0918-cycle` — it takes the approved change agreement (`docs/changes/<name>.md`
+  by default) and the governing permanent specification paths; its scope is every requirement of
+  the change agreement plus the screen agreement's success conditions. A specification passed
+  without a change agreement still runs on the headings its approval diff added or changed. A
+  missing approval commit is found in the branch's history from the commits adding or changing the
+  change agreement, `agreement.md` or `sample/`. The default comparison base is the first approval
+  commit when it is the branch's first commit, and automatic profile selection leaves out what the
+  approval commits changed in approved documents. Review receives the approval commits and the
+  approved document paths.
+- **BREAKING** `ba0918-cycle` — on ending 1, unverified remaining included, a commit deletes the
+  change agreement together with the plan before the terminal report; the permanent documents the
+  approval changed stay. Endings 2–4 keep it. The terminal report no longer lists rules absent
+  from the specification with proposals to add them there; an unverified condition carries how a
+  person can confirm it or a check that could be added. The fixer's contract counts the change
+  agreement in the Evidence conditions and hands back on a contradiction with any approved content.
+- **BREAKING** `ba0918-using-workflow` and `ba0918-investigate` — an approved change agreement on a
+  work branch, like an approved specification with requirements not yet built, enters
+  `ba0918-cycle`; a medium-or-larger change gets a change agreement (and a permanent specification
+  when needed) from `ba0918-brainstorm` before cycle. A second reviewer is added when a change
+  agreement or specification must be matched and no machine check sees it.
+- **BREAKING** `ba0918-iterate` — a change agreement left on the work branch by a cycle that ended
+  without converging counts beside the specifications for condition 3, review's counterpart and
+  the implementer's and fixer's hand-back, and the leftover change agreement and plan are deleted
+  on ending 1 outside the enumeration cap. With a leftover change agreement or screen agreement,
+  their approval commits are found in the branch's history and passed with the approved document
+  paths to every review, and automatic profile selection leaves out what those commits changed.
+  A request to build an approved change agreement or specification not yet implemented stops with
+  no commit and guides to `ba0918-cycle`, the one case iterate guides there. With a specification,
+  ending 1 checks the request against the contracts and prohibitions it touches, and success
+  conditions only where an existing specification still has them.
+
 ## [0.16.0] - 2026-12-07
 
 ### Changed

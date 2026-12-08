@@ -5,7 +5,8 @@ description: "Workflow station of the ba0918 workflow that interviews the person
 
 # Brainstorm
 
-Interview the person until nothing is left implicit, then write the specification. This is
+Interview the person until nothing is left implicit, then write the change agreement and the
+permanent specifications it needs. This is
 domain modeling: the goal is shared understanding, not a document. Compromise is not allowed,
 and the station never ends itself — it ends when the tree is exhausted and the person approves.
 
@@ -15,9 +16,10 @@ In: what the person wants to talk about; when revising, the existing specificati
 index's path when that scope is split). Before the first round, list `.agents/tmp/brainstorm-*.md`
 and resume from a matching progress file; otherwise name it for the topic — a short name for what
 this session discusses, or the index's name when revising a split scope.
-Out: the specifications under the project's specification home (`docs/spec/` in the usual
-layout), approved and committed, plus glossary updates and the list of specification paths
-changed. One session may change several specifications. Progress lives in
+Out: the change agreement and any changed permanent documents (specifications, glossary,
+principles), approved and committed together as the work branch's first commit, plus the paths of
+the governing permanent specifications — those changed now and those unchanged that constrain the
+work. One session may change several specifications. Progress lives in
 `.agents/tmp/brainstorm-<topic>.md` and is deleted after approval.
 
 ## The tree and its rounds
@@ -109,8 +111,10 @@ CI), ask whether it belongs here, in a separate specification, or is not built. 
 Before approval, whoever notices an ambiguous term or a boundary that disagrees with the code asks
 it there (in brainstorm, only when it is one of the three kinds) and records what becomes clear.
 A drift a station finds after approval is not asked there: that station goes on with a provisional
-answer and reports it, and fixing the glossary and specification goes to the next brainstorm.
-Only brainstorm changes them, after the person decides.
+answer and reports it. A detail that contradicts nothing approved stays in the product and its
+tests, never written back; only a glossary entry, or a permanent specification's contract or
+prohibition, that must change goes to the next brainstorm. Only brainstorm changes the glossary,
+specifications, and change agreements, after the person decides.
 
 ### External interfaces
 
@@ -122,8 +126,9 @@ whether it is right: for a command, the command itself, the first lines of outpu
 and the files written; for anything else, the call and what comes back. The example is what was
 decided, so ask it with no recommendation: the person's answer settles it. Edge behavior the example
 does not show (which exit code wins when errors combine, which inputs are errors) is not asked
-and stays delegated. What the person accepts or corrects becomes an agreement; what they leave to
-you stays delegated. Note in the progress file's position that the example was shown. When more
+and stays delegated. What the person accepts or corrects becomes an external contract, written in
+the permanent specification; what they leave to you stays delegated. Note in the progress file's
+position that the example was shown. When more
 interface is decided after it, in a round or not, ask again the same way before approval. With
 nothing decided without asking, do not ask. Listing an unasked command form only as a delegated
 line and going to approval is a counter-example.
@@ -143,7 +148,27 @@ Six kinds, kept in the progress file: agreement, prohibition, undecided (with wh
 delegated (with reason), rejected (with reason), revision (what replaced what). Read
 `references/records.md` for what each holds and the file's layout before writing the file.
 
-## Writing the specification
+## Writing the change agreement and specifications
+
+Two layers, alike for code, skill text, and documents. Fine-grained behavior is owned by the
+working product (code, skill text, document) and its tests and checks. A **permanent
+specification** (under the project's specification home, `docs/spec/` in the usual layout) holds
+only what the product cannot show: responsibilities (purpose and limits); external contracts and
+invariants (external interfaces and, for a screen request, the screens, navigation, and shown
+content); permanent prohibitions; rejected alternatives with reasons; undecided items carried
+forward, with who decides. The **change agreement** — on the work branch at the place the
+project's instructions give, else `docs/changes/<name>.md` with the name the branch carries —
+holds this run: the result in one sentence; heading-addressable requirements, each with an
+observable success condition, a counter-example, and its verification; what this branch builds
+and does not build; Delegated; and links to the governing permanent specifications ("none" when
+there are none). Cycle deletes it at convergence.
+
+Never write this run's requirements, success conditions, verification, built and unbuilt scope,
+or Delegated lines into a permanent specification, and never link from one to `docs/changes/`.
+Permanent specifications do not take the success condition / counter-example / verification
+form; where a boundary reads two ways, state the counter-example or prohibition in plain prose.
+When none of those permanent items nor the glossary changes, create and change nothing under the
+specification home: write the change agreement alone.
 
 Before writing, read `references/spec-documents.md`: whether to add to an existing specification
 or start a new one, where a fact already lives, links, and when to split. Check for drafts,
@@ -156,26 +181,25 @@ Specification silence never means "implementer decides": write every silent poin
 approval. A station after approval that meets a silent point takes a provisional answer, which is
 why one left here reaches the person only in a terminal report.
 
-Each heading-addressable requirement has an observable success condition and a counter-example.
-Test its verification against the Evidence conditions in the ba0918-review skill's
-`references/oracle-evidence.md`; a delegated line that fixes an external interface counts as the
-specification declaring it a contract. On failure, express a non-code requirement as human or
-platform inspection; drop a code behavior into an already reachable generic error path,
-recording it as rejected with its missing conditions. Put agreements in the body, prohibitions in
-what is not built, and rejected / undecided / delegated items in their own sections. Require
-expensive model-running verification only when the person asks.
+Test each change agreement requirement's verification against the Evidence conditions in the
+ba0918-review skill's `references/oracle-evidence.md`. On failure, express a non-code requirement
+as human or platform inspection; drop a code behavior into an already reachable generic error
+path, recording it as rejected with its missing conditions. Sort each record into its layer as
+`references/records.md` says. Require expensive model-running verification only when the person
+asks.
 
 ## Finishing
 
-1. Adversarial review, only when the specification's own requirements can contradict each other —
-   several interdependent requirements, or one the record and the principles could pull apart.
-   Say that reason, then launch one separate-context agent on the specification's own quality,
-   and a second on conformance to the brainstorm record plus the repository's principles document
-   when it keeps one (`docs/principles.md` by convention) — that second one only when the record
-   is long enough that reading it back here would not catch the drift. A specification of a few
-   standalone requirements gets none. Give reviewers only the specifications changed and those
-   one link away, linking to them or linked from them — never the whole specification home: in a
-   large context, reviewers miss contradictions too. New findings become branches: ask those of
+1. Adversarial review, only when the change agreement's and specifications' own requirements can
+   contradict each other — several interdependent requirements, or one the record and the
+   principles could pull apart. Say that reason, then launch one separate-context agent on their
+   own quality, and a second on conformance to the brainstorm record plus the repository's
+   principles document when it keeps one (`docs/principles.md` by convention) — that second one
+   only when the record is long enough that reading it back here would not catch the drift. A
+   change of a few standalone requirements gets none. Give reviewers only the change agreement,
+   the specifications changed, and those one link away, linking to them or linked from them —
+   never the whole specification home: in a large context, reviewers miss contradictions too. New
+   findings become branches: ask those of
    the three kinds, decide the others and record them as delegated. Putting a split the review
    found between combined rules to the person as it stands is a counter-example.
 2. Ask the usage example (External interfaces) when an interface decided without asking has not
@@ -183,19 +207,25 @@ expensive model-running verification only when the person asks.
    handing to cycle: one deliverable (one branch); result in one sentence;
    built and unbuilt scope; stored state and its lifetime decided or confirmed absent; external
    dependencies accepted or rejected; human decision points and what they see; headings to
-   requirements.
-3. Stage the specifications and the glossary change, give the paths, the diff command, the
-   judgment points, and every Delegated line decided without asking, not a selection of them —
-   the person cannot overturn a line they were not shown. Never give the full text, and never a
-   summary as the thing approved. With a screen agreement, also give the paths
-   `references/screens.md` names. The person commits, or says to, on the branch checked out during
-   this brainstorm (the parent); the implementation branch comes after. Then delete the progress
-   file.
-4. Unless the person said "specification only", the main session creates the implementation
-   branch and its worktree (the branch named for the specification, or for the topic when several
-   changed), puts the one-line declaration in ba0918-using-workflow's form, from the approval
-   commit's scope, in the conversation as a line the person sees, and starts ba0918-cycle with the specification paths and the approval commit,
-   without waiting for "implement it"; starting cycle without it is a counter-example. With
-   "specification only", return the specification paths and end. With a screen agreement, the
-   branch also gets its first commit, "specification only" included, and what goes to cycle or is
-   returned follows `references/screens.md`.
+   requirements. A brainstorm with no requirement to build (it only tidies or removes permanent
+   contracts) writes no change agreement and skips the checks only a change agreement needs:
+   built and unbuilt scope, headings to its requirements, its Delegated section.
+3. With requirements to build, the main session first creates the work branch and its worktree
+   (named for the specification, or for the topic). Stage on it the change agreement, the changed
+   permanent documents (specifications, glossary, principles), and, with a screen agreement, what
+   `references/screens.md` names; give the paths, the diff command, the judgment points, and every
+   `決定:` / `Decided:` line in the change agreement's Delegated section, not a selection of them
+   — the person cannot overturn a line they were not shown. Never give the full text, and never a
+   summary as the thing approved. The person commits, or says to, all of them as the branch's
+   first commit, never on the parent branch; a revision after a hand-back is a new approval commit
+   on the existing branch. Then delete the progress file and the drafts in `.agents/tmp/`. With no
+   requirement to build, stage and commit the permanent documents on the branch checked out now,
+   delete the progress file, return the committed paths, and end without cycle.
+4. Unless the person said "specification only", put the one-line declaration in
+   ba0918-using-workflow's form, from the approval commit's scope, in the conversation as a line
+   the person sees, and start ba0918-cycle with the change agreement path, the governing permanent
+   specification paths, the approval commit, and the branch and worktree, without waiting for
+   "implement it"; starting cycle without it is a counter-example. With "specification only", end
+   after the approval commit, returning the branch name, the worktree path, the approval commit,
+   the change agreement path, and the governing permanent specification paths and the agreement
+   path when there are any.

@@ -37,8 +37,9 @@ outside reach · interdependent change sites · what would notice a mistake → 
 | review | several interdependent change sites, so the implementation can contradict itself |
 | the loop | a fix can spread beyond where it was made |
 
-Reviewers are one per perspective: one, or two when a specification must be matched and no
-machine check sees that match. A single site, independent changes, and mistakes a machine check
+Reviewers are one per perspective: one, or two when a change agreement or specification must be
+matched and no machine check sees that match. A single site, independent changes, and mistakes a
+machine check
 catches all take zero. Several interdependent change sites stay the line's only reason for
 review. Apart from the line, ba0918-cycle launches a comparison reviewer itself when the working
 branch holds a screen agreement.
@@ -64,15 +65,16 @@ cannot be enumerated. A fifth needs a real incident behind it.
 | The line added no station | this session edits directly |
 | A small task where the line adds review | ba0918-iterate |
 | A medium-or-larger change, no grounds to judge by, or one that reads two ways | ba0918-brainstorm |
-| An approved specification with requirements not yet implemented | ba0918-cycle |
+| An approved change agreement on a work branch, or an approved specification with requirements not yet implemented | ba0918-cycle |
 | A defect whose cause is unknown, or a question needing reading or searching | ba0918-investigate |
 
 - Rows 2 and 3 fire only for the station the line named: review for row 2 (several
   interdependent change sites, or the person asking for a reviewed loop, which overrides the
-  line), brainstorm for row 3. Row 4 fires on an approved specification with requirements not yet
-  implemented even when the line adds nothing, and row 5 on a defect whose cause is unknown or a
-  question needing reading or searching, whatever the line says; checking that a finished change
-  works as expected is ba0918-review's diagnosis, not ba0918-investigate.
+  line), brainstorm for row 3. Row 4 fires on an approved change agreement on a work branch, or an
+  approved specification with requirements not yet implemented, even when the line adds nothing,
+  and row 5 on a defect whose cause is unknown or a question needing reading or searching,
+  whatever the line says; checking that a finished change works as expected is ba0918-review's
+  diagnosis, not ba0918-investigate.
 - Small task: ba0918-iterate's own definition; an unreadable impact or a specification decision
   makes a change medium or larger. A small task whose line adds no review never enters
   ba0918-iterate: this session edits directly, delegating implementation only for volume. A bare
@@ -83,13 +85,14 @@ cannot be enumerated. A fifth needs a real incident behind it.
   either. Changing, as a direct edit, wording a shown-content requirement states ("Check" on rows
   with a missed clock-in) is a counter-example. A request to change a specification goes to
   ba0918-brainstorm with its path.
-- ba0918-cycle: entered from an approved specification, it runs no review when the line adds
-  none, converging on the success conditions alone — with a screen agreement on the branch, only
-  the comparison reviewer. Before starting it, after an approval or when the person calls it
-  directly, state the line from the approval commit's scope; starting cycle without it is a
-  counter-example. A medium-or-larger change gets its specification written or revised first:
-  cycle's scope is what the approval commit changed, so one that changes no specification never
-  enters cycle.
+- ba0918-cycle: entered from an approved change agreement (or specification), it runs no review
+  when the line adds none, converging on the success conditions alone — with a screen agreement on
+  the branch, only the comparison reviewer. Before starting it, after an approval or when the
+  person calls it directly, state the line from the approval commit's scope; starting cycle
+  without it is a counter-example. A medium-or-larger change gets a change agreement (and a
+  permanent specification when one is needed) from ba0918-brainstorm first: cycle's scope is the
+  change agreement, or the specification headings the approval commit changed, so one with
+  neither never enters cycle.
 - Defects: one sent to ba0918-investigate continues from its report's recommended next action,
   which names the next entry. One whose place and change are clear from the start and that meets
   the small-task definition skips ba0918-investigate and enters by the first or second row.
@@ -107,8 +110,9 @@ problem in a function you added this time: fix it without asking.
 
 ## Exceptions
 
-An approved specification with requirements not yet implemented, or work with in-progress
-records, is not rewound; it enters from where it left off, and its skill's resume rules own the
-records. "Implement it" on a specification left at "specification only" is ba0918-cycle —
-implementing by hand there is a counter-example. A skill outside the table fires on its own
+An approved change agreement (or an approved specification with requirements not yet
+implemented), or work with in-progress records, is not rewound; it enters from where it left off,
+and its skill's resume rules own the records. "Implement it" on a work branch or specification left
+at "specification only" is ba0918-cycle — implementing by hand there is a counter-example. A skill
+outside the table fires on its own
 description.

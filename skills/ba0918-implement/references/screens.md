@@ -1,8 +1,9 @@
 # Screen agreement
 
 Read when you were given an agreement path (the directory holding `agreement.md` and `sample/`).
-The agreement is an approved specification living only on this branch: its success conditions
-are in your scope. Each screen in it is agreed to **layout** or to **appearance**.
+The agreement is approved content living only on this branch, like the change agreement: its
+success conditions are in your scope. Each screen in it is agreed to **layout** or to
+**appearance**.
 
 ## Order
 

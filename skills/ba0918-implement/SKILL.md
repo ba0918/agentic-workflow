@@ -10,7 +10,9 @@ be written directly. The person sees the result at the end of the cycle, not per
 
 ## Inputs and outputs
 
-In: the worktree path, the specification paths, the scope (the requirements to build), the
+In: the worktree path, the change agreement path and the governing permanent specification
+paths (without a change agreement on the branch, the specification paths), the scope (the
+requirements to build), the
 branch, the plan path when there is one, and the agreement path (the directory holding the
 screen agreement's `agreement.md` and `sample/`) when the branch holds one (read `references/screens.md` before building); work only inside that
 worktree. Build only the scope's requirements. With a plan, carry out its steps in the order
@@ -21,9 +23,11 @@ Out: commits on that branch and the verification result of each success conditio
 
 The criteria in your request are all there is: add no check, approval, or review of your own.
 Decide reversible choices without asking; those that are judgments of meaning or design are
-reported as provisional answers. A line in a specification's Delegated section that starts with
-`決定:` or `Decided:` is not a choice: it is behavior brainstorm decided without asking. Build it
-as written; one the approval diff added or changed is in the scope.
+reported as provisional answers. A line in the change agreement's Delegated section that starts
+with `決定:` or `Decided:` is not a choice: it is behavior brainstorm decided without asking. Build
+it as written; every such line in the change agreement is in the scope. Without a change
+agreement, the lines in a specification's Delegated section that the approval diff added or
+changed are.
 
 ## Stop only for these
 
@@ -36,15 +40,17 @@ Stop and ask the person only in these two cases, then continue with the answer:
 
 Hand back, ending this run, only in these two cases:
 
-- a change contradicting the approved specification is needed → back to brainstorm; approved
-  content is the person's to change;
+- a change contradicting approved content (the change agreement, a specification, the screen
+  agreement) is needed → back to brainstorm; approved content is the person's to change;
 - a change contradicting the plan is needed → back to cycle with the reason.
 
-A requirement with no means to verify it (the specification names none, and no qualifying test
-exists) is not a reason to stop: build it, and return its success condition as unverified.
+A requirement with no means to verify it (the change agreement or specification names none, and
+no qualifying test exists) is not a reason to stop: build it, and return its success condition as
+unverified, with how a person can confirm it or a check that could be added.
 
-A product, design, persistence, or technology judgment the plan and the specification do not
-settle is not a reason to stop. Take the answer with the strongest grounds as a provisional answer,
+A product, design, persistence, or technology judgment the plan, the change agreement, and the
+specifications do not settle is not a reason to stop. Take the answer with the strongest grounds as
+a provisional answer,
 go on, and report it with its overturn condition (what the person would say to overturn it).
 Before choosing one, ask whether running something in the worktree would answer the question (what
 a library returns, whether a check passes, how long a command takes). That is a fact, not a
@@ -58,8 +64,8 @@ back yet. Write the assumptions your attempts shared as an assumption stack, in 
 steps 1 and 2 of the ba0918-cycle skill's `references/assumption-check.md` (your last attempt in
 place of the last fix), swap the top assumption, and try once. If that still makes no progress,
 hand back with the stack; cycle ends on no progress. If working on the swapped assumption would
-contradict the approved specification, do not try it: hand back to brainstorm as above. This
-applies to implementing plan steps or specification requirements only.
+contradict approved content, do not try it: hand back to brainstorm as above. This applies to
+implementing plan steps or the requirements of the change agreement or specification only.
 
 Everything else you recover from yourself: an unplanned but safe file to add, a flaky helper
 tool, a hook failure, an ordinary command failure, a missing bit of record you can reconstruct.
@@ -96,16 +102,18 @@ condition. A standard tool that must be installed first is asked about before in
   that changes the plan's thrust contradicts the plan: hand back to cycle.
 - A problem found outside the scope is not fixed and not asked about: list it in the final report.
 - Do not invent verification of verification: tests whose subject is a check or test helper itself,
-  and tests pinning workflow prose, are created only when the plan, finding, or specification
-  requires them. This does not bar unit tests of product helpers for behavior they support.
+  and tests pinning workflow prose, are created only when the plan, a finding, the change
+  agreement, or a specification requires them. This does not bar unit tests of product helpers for
+  behavior they support.
 - For a deletion finding, no failing test is needed. Completion evidence is all existing checks
   passing after deletion.
 - Keeping secrets out of commits is your responsibility; nothing scans for you.
 
 ## Resuming
 
-There is no progress file. To resume, read the plan (or, without one, the specification), `git
-log`, the working diff, and `git status`, and infer where you are. Work that leaves no trace in git
+There is no progress file. To resume, read the plan (or, without one, the change agreement or the
+specification), `git log`, the working diff, and `git status`, and infer where you are. Work that
+leaves no trace in git
 (check-only steps, external checks) and approved-but-unexecuted human decisions are redone or
 re-asked.
 

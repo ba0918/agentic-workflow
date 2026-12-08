@@ -1,6 +1,7 @@
 # Specification documents
 
-Read this before writing a specification. A large specification contradicts itself and hides
+Read this before writing a permanent specification; the change agreement is one file per work
+branch and is not split. A large specification contradicts itself and hides
 it; people and models alike miss contradictions in a large context. So keep each specification
 small and every fact in one place. This lowers the chance of a contradiction; it guarantees
 nothing.
@@ -49,8 +50,8 @@ reaches it the next time a revision touches it.
 - **Index**: one per split specification. It holds only a link to each part with a one-line
   description, and no requirements. People start reading there and a revision of that scope
   starts there; plan does not start from it.
-- **Rejected, undecided, and delegated** items go in the specification of the responsibility they
-  concern, never collected into one document: a rule and the note delegating it must be seen
-  together.
+- **Rejected and undecided** items go in the specification of the responsibility they concern,
+  never collected into one document. This run's delegated items go in the change agreement, not in
+  any permanent specification.
 - **Glossary**: one by default (the repository's `CONTEXT.md`). Split it into a domain's
   directory only when the same term means different things across domains.

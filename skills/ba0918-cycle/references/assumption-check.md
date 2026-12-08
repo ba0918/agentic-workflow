@@ -13,17 +13,18 @@ base means this run already tried: end with ending 3 without trying again.
    each addressed, and the assumptions fixers reported for re-delegated findings. Write the
    assumptions those fixes shared, one sentence per level: the most specific one (where the last
    fix touched) at the bottom, and what the others rest on above it. Mark each level as living in
-   the implementation, or in the plan or specification.
+   the implementation, the plan, or approved content (`specification`: the change agreement, a
+   specification, the screen agreement).
 2. **Swap the top assumption.** Of the assumptions the findings put in doubt, take the topmost.
    Write what replaces it and which findings point there.
 3. **Record the attempt** in `assumption_attempts` before delegating anything.
-4. **Send or end.** If fixing on the replacement does not contradict the approved specification,
+4. **Send or end.** If fixing on the replacement does not contradict approved content,
    give a fixer the visible findings, the stack, and the replacement, to fix from the new
    assumption instead of patching the last finding; the loop continues from the diff review after
    that fix. When the replaced assumption lives in the plan, first have plan rewrite the plan. If
-   it would contradict the specification, do not try: end with ending 4, and the terminal report
-   carries the stack, the change proposed for the specification, and guidance to call brainstorm.
-   Cycle never edits the specification.
+   it would contradict approved content, do not try: end with ending 4, and the terminal report
+   carries the stack, the change proposed for the approved document, and guidance to call
+   brainstorm. Cycle never edits approved documents.
 
 **One try per run**; swapping again would only move the whack-a-mole to the assumption layer. A
 run is one branch's cycle, resume and "run more" included, or one start of iterate; iterate resets
