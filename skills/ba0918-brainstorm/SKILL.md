@@ -189,15 +189,15 @@ asks.
 
 ## Finishing
 
-1. Adversarial review, only when the specification's own requirements can contradict each other —
-   several interdependent requirements, or one the record and the principles could pull apart.
-   Say that reason, then launch one separate-context agent on the specification's own quality,
-   and a second on conformance to the brainstorm record plus the repository's principles document
-   when it keeps one (`docs/principles.md` by convention) — that second one only when the record
-   is long enough that reading it back here would not catch the drift. A specification of a few
-   standalone requirements gets none. Give reviewers only the specifications changed and those
-   one link away, linking to them or linked from them — never the whole specification home: in a
-   large context, reviewers miss contradictions too. New findings become branches: ask those of
+1. Adversarial review, only when the change agreement's and specifications' own requirements can
+   contradict each other — several interdependent requirements, or one the record and the
+   principles could pull apart. Say that reason, then launch one separate-context agent on their
+   own quality, and a second on conformance to the brainstorm record plus the repository's
+   principles document when it keeps one (`docs/principles.md` by convention) — that second one
+   only when the record is long enough that reading it back here would not catch the drift. A
+   change of a few standalone requirements gets none. Give reviewers only the change agreement,
+   the specifications changed, and those one link away, linking to them or linked from them —
+   never the whole specification home: in a large context, reviewers miss contradictions too. New findings become branches: ask those of
    the three kinds, decide the others and record them as delegated. Putting a split the review
    found between combined rules to the person as it stands is a counter-example.
 2. Ask the usage example (External interfaces) when an interface decided without asking has not

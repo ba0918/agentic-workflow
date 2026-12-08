@@ -22,7 +22,8 @@ examples — is a breaking change and is listed under `Changed` with a **BREAKIN
   scope, Delegated with every `Decided:` line, and links to the governing permanent
   specifications. When no permanent item or glossary entry changes, nothing under the
   specification home is created or changed. An external interface the person accepted or
-  corrected in the usage example goes to the permanent specification as a contract.
+  corrected in the usage example goes to the permanent specification as a contract. The
+  finishing review covers the change agreement beside the changed specifications.
 - **BREAKING** `ba0918-brainstorm` — approval happens on the work branch: the main session creates
   the branch and its worktree first, and the change agreement, changed permanent documents and any
   screen agreement and samples are committed together as the branch's first commit, never on the
